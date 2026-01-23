@@ -5,6 +5,7 @@
 ##### Pros:
 1. Default and bundled with Expo
 2. Most popular with react native
+3. Custom markers on map
 
 ##### Cons:
 1. Doesn't allow for offline maps navitation

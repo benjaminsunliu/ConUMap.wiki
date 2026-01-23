@@ -30,9 +30,10 @@ We have access to 3 types of tabs:
 
 ##### Modals
 
-```
-talk about modals
-```
+[Modals](https://reactnative.dev/docs/modal) are essentially customizable popups that can include any other type of component nested into them. Since they are customizable, any content can be put in them, therefore they are most commonly used as notifications in the middle of the screen or as a way to show some information to the user in a structure way since native notifications simply offer a textbox.
 
 #### Map Component
-A map will be needed as it is the main interactive component of our application. Expo is [currently working](https://docs.expo.dev/versions/latest/sdk/maps/) on a core component implementation of maps. However, that component still seems to be alpha which may result in frequent breaking changes. Therefore, a safer option would be to adopt a 3rd party library like [`react-native-maps`](https://docs.expo.dev/versions/latest/sdk/map-view/) which has already been in use for a while.
+A map will be needed as it is the main interactive component of our application. Expo is [currently working](https://docs.expo.dev/versions/latest/sdk/maps/) on a core component implementation of maps. However, that component still seems to be alpha which may result in frequent breaking changes. Therefore, a safer option would be to adopt a 3rd party library like [`react-native-maps`](https://docs.expo.dev/versions/latest/sdk/map-view/) which has already been in use for a while. For pros and cons of different options, look at the [Maps research](./Maps.md).
+
+#### Refresh Component
+The [RefreshControl](https://reactnative.dev/docs/refreshcontrol) components helps handling any type of refresh. This will be useful as we will be having the manual syncing for our data. Thus we can show some kind of feedback to the user that the application is currently doing something in the background and is not frozen.

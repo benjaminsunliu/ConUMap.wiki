@@ -9,3 +9,7 @@
 # Equity
 
 Research on possible user disabilities and ways to create an accommodating UI and UX have been documented in the following document: https://docs.google.com/document/d/10L6B2yZmxZ-YEC60kwEfVfSLpnfk73y8eHhX407BJhY/edit?tab=t.0
+
+# Mockups
+
+Sprint 1 mockups can be found [here](https://www.figma.com/design/24fKAa5jlr8pdVGD0JwhMM/Sprint-1--mockups?node-id=128-2&t=Tzy1bbldV7ecLukp-1). Feature 1 (campus map, toggle between SGW and Loyola campuses, get information about buildings) will be implemented during that sprint.

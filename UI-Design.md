@@ -12,4 +12,9 @@ Research on possible user disabilities and ways to create an accommodating UI an
 
 # Mockups
 
-Sprint 1 mockups can be found [here](https://www.figma.com/design/24fKAa5jlr8pdVGD0JwhMM/Sprint-1--mockups?node-id=128-2&t=Tzy1bbldV7ecLukp-1). Feature 1 (campus map, toggle between SGW and Loyola campuses, get information about buildings) will be implemented during that sprint.
+
+
+| Sprint | Link to Figma + info |
+| ------------- | ------------- |
+| Sprint#1 | Sprint 1 mockups can be found [here](https://www.figma.com/design/24fKAa5jlr8pdVGD0JwhMM/Sprint-1--mockups?node-id=128-2&t=Tzy1bbldV7ecLukp-1). Feature 1 (campus map, toggle between SGW and Loyola campuses, get information about buildings) will be implemented during that sprint. |
+| Sprint#2 | Links & info|

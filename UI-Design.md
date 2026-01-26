@@ -1,7 +1,7 @@
 # Personas
 
 <img width="420" height="224" alt="image" src="./assets/ui-design/martin.svg" />
-<img width="420" height="224" alt="image" src="./assets/ui-design/maria.svg" />
+<img width="420" height="224" alt="image" src="https://github.com/user-attachments/assets/1e1ebb4a-d4ec-47a0-9210-42d30ae5dd48" />
 <img width="420" height="224" alt="image" src="./assets/ui-design/henri.svg" />
 <img width="420" height="224" alt="image" src="./assets/ui-design/anna.svg" />
 <img width="420" height="224" alt="image" src="./assets/ui-design/justin.svg" />

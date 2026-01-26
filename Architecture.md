@@ -10,13 +10,12 @@ Most mobile applications use a [multi-layered approach](https://www.einfochips.c
 
 ### Popular architecture styles
 
-The most popular three layered architectures are 
+The most popular three layered architectures are
 
 - [model-view-viewmodel](https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm)
-    - Recommended by [android](https://developer.android.com/topic/architecture/recommendations#lifecycle) 
+  - Recommended by [android](https://developer.android.com/topic/architecture/recommendations#lifecycle)
 - [model-view-projection](https://learn.microsoft.com/en-us/archive/msdn-magazine/2006/august/design-patterns-model-view-presenter)
 - [model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
-
 
 ### What we should go for
 
@@ -54,9 +53,6 @@ columns 1
 
 </div>
 
-
-
-
 Our React components and screens will be the "View" layer of our architecture. They will hold nothing much besides state that is relevant to UI and they will use the next layer to get most of the domain specific logic and data that they need.
 
 Custom react hooks will function as our "Logic" layer for more complicated domain logic that isn't relevant to the UI. Per our source article, we can see that we can extract even more heavy buisiness logic into [specific domain models](https://itnext.io/the-evolution-of-a-react-application-a28c14496473#d4af). We will apply this as needed within our project.
@@ -75,35 +71,45 @@ To visualise this layered architecture better, here is the folder structure that
   /utils         # Shared utilities
   /constants     # App constants
 ```
+
 based on [this article](https://medium.com/@tusharkumar27864/learn-clean-code-architecture-for-react-native-projects-c0d2dd720dfe#d923)
-
-
 
 ## Our code considerations
 
 We will follow some guidlines to help us develop this application faster and more flexible to changes
+
 - [Clean code](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29)
 - [Result interface pattern](https://medium.com/@asher.garland/result-oriented-interface-pattern-explicit-error-returns-over-exceptions-2a64a7df1b94)
 
-
 ## Our Design Patterns
+
 - [Singleton](https://refactoring.guru/design-patterns/singleton): For maintaing access to locally saved data.
 - [Observer](https://refactoring.guru/design-patterns/observer): for our notification management
 
+## Diagrams
+
+### Domain Model
+
+![Domain Model Diagram](./assets/software-architecture/DomainModel.png)
+
+### Component Diagram
+
+![Component Diagram](./assets/software-architecture/Component%20Diagram.png)
+
 ## Potential Libraries
 
-- Storage: 
-    - [react-native-mmkv](https://github.com/mrousavy/react-native-mmkv?tab=readme-ov-file) great and fast
-    - [react-native-storage](https://react-native-async-storage.github.io/3.0-next/) good but not fast
+- Storage:
+  - [react-native-mmkv](https://github.com/mrousavy/react-native-mmkv?tab=readme-ov-file) great and fast
+  - [react-native-storage](https://react-native-async-storage.github.io/3.0-next/) good but not fast
 - Gestures:
-    - [RN Gesture Handler ](https://docs.swmansion.com/react-native-gesture-handler/)
+  - [RN Gesture Handler ](https://docs.swmansion.com/react-native-gesture-handler/)
 - Accesibility:
-    - [React Native TTS](https://github.com/ak1394/react-native-tts)
-    - [React Native Voice](https://github.com/react-native-voice/voice) 
+  - [React Native TTS](https://github.com/ak1394/react-native-tts)
+  - [React Native Voice](https://github.com/react-native-voice/voice)
 - Animations:
-    - [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
+  - [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
 - Geolocation Service:
-    - [react-native-geolocation-service](https://github.com/Agontuk/react-native-geolocation-service)
+  - [react-native-geolocation-service](https://github.com/Agontuk/react-native-geolocation-service)
 
 ### Maps
 
@@ -120,13 +126,14 @@ We will follow some guidlines to help us develop this application faster and mor
 ##### [mapbox](https://github.com/rnmapbox/maps?tab=readme-ov-file)
 
 ###### Pros:
+
 1. Technically allows for offline map support
 
 ###### Cons:
+
 1. [Pricing](https://www.mapbox.com/pricing) above 1000 requests a month
 2. The react native part of the library isn't maintained by the company
 3. The offline map support doesn't have good documentation
-
 
 #### [The rest](https://dev.to/erenelagz/best-react-native-map-modules-comparison-of-the-most-popular-8-libraries-201b)
 

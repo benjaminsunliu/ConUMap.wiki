@@ -20,7 +20,6 @@ This burndown chart represents the progress of remaining story points over time 
 This Sprint spanned over two weeks, from January 12 2026 to January 25 2026.
 
 ## Velocity
---
 
 For this Sprint, we have planned to accomplish 20 Story Points where most were related to infrastructure tasks. 
 

@@ -8,11 +8,12 @@ During this Sprint, we faced some challenges after meeting with the Product Owne
 
 Due to this sprint being focused on setup, Sprint 1 is composed of infrastructure tasks. The following table shows the infra-tasks and the story points allocated to each task.
 
-![Sprint Summary Table](Images/Sprint%20Sum%20Table.png)
+<img width="1046" height="460" alt="Sprint Sum Table" src="https://github.com/user-attachments/assets/c8f63c40-6fe9-4ca7-ad92-abc5c53d535e" />
 
 ## Burndown Chart
 
-![BurndownChart](Images/chart.png)
+<img width="640" height="480" alt="chart" src="https://github.com/user-attachments/assets/31f0c376-a49a-4d52-8dab-038046de756e" />
+
 
 This burndown chart represents the progress of remaining story points over time throughout Sprint 1. 
 

@@ -1,4 +1,5 @@
-# Project Overview: The Campus Guide
+# Introduction
+## Project Overview: The Campus Guide
 
 Navigating a university environment shouldn't feel like a gauntlet. Whether it’s sprinting between the SGW and Loyola campuses or trying to locate a specific lab tucked away on the fourth floor of a sprawling building, the "where" is often just as stressful as the "what."
 

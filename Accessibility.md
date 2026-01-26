@@ -47,7 +47,7 @@ According to the World Health Organization, around 50 million people worldwide h
 - Literal instructions: Use direct, unambiguous language and simple sentences in the instructions (e.g., "Go to the red door").
 
 ## LIBRARIES
-*Note: These libraries are re-referenced in Libraries.md*
+*Note: These libraries are re-referenced in [Libraries](https://github.com/benjaminsunliu/ConUMap/wiki/Architecture#potential-libraries)*
 
 # 1. Motor Impairments / Restricted Mobility 	
 [RN Gesture Handler ](https://docs.swmansion.com/react-native-gesture-handler/)

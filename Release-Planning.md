@@ -8,11 +8,11 @@ During this Sprint, we faced some challenges after meeting with the Product Owne
 
 Due to this sprint being focused on setup, Sprint 1 is composed of infrastructure tasks. The following table shows the infra-tasks and the story points allocated to each task.
 
-<img width="1046" height="460" alt="Sprint Sum Table" src="https://github.com/user-attachments/assets/c8f63c40-6fe9-4ca7-ad92-abc5c53d535e" />
+<img width="1046" height="460" alt="Sprint Sum Table" src="https://github.com/user-attachments/assets/3d38760d-3750-4c2e-89ef-ab096d857cc7" />
 
 ## Burndown Chart
 
-<img width="640" height="480" alt="chart" src="https://github.com/user-attachments/assets/31f0c376-a49a-4d52-8dab-038046de756e" />
+<img width="640" height="480" alt="chart" src="https://github.com/user-attachments/assets/295c9026-3535-4495-abeb-942c80c28a03" />
 
 
 This burndown chart represents the progress of remaining story points over time throughout Sprint 1.
@@ -23,9 +23,9 @@ This Sprint spanned over two weeks, from January 12 2026 to January 25 2026.
 
 For this Sprint, we have planned to accomplish 20 Story Points where most were related to infrastructure tasks. 
 
-At the end of the Sprint, we have accomplished 18 Story Points, meaning our velocity was really good for this Sprint. The 2 remaining Story points are related to the static analysis and code coverage workflows. It is finished, but it still needs to be reviewed by team members. The task has been pushed to the next Sprint, technically making this sprint unsuccessful.
+At the end of the Sprint, we have accomplished all 20 Story Points, meaning our velocity was fantastic for this Sprint and we should keep it like that.
 
-Contrarily indicated by the burndown chart, our plan for this Sprint was executed really well. In reality, the "open" line should be closer to the ideal line, but due to the repository still being fully set up to meet the proper standards at the beginning, the Github Issues could not be closed at their completion date.
+Contrarily to the slope shown by the burndown chart, our plan for this Sprint was executed really well. In reality, the "open" line should be closer to the ideal line, but due to the repository still being fully set up to meet the proper standards at the beginning, the Github Issues could not be closed at their completion date.
 
 ## Sprint 1 Retrospective
 Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/3)
@@ -63,5 +63,5 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Post key updates in designated channels only
 - Pin critical messages
 - Tag responsible roles and avoid "FYI for everyone"
-- Define PRs explicetly
+- Define PRs explicitly
 - Assign PRs to relevant reviewers

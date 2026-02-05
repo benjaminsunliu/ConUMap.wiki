@@ -7,7 +7,9 @@
 - [US5.02 - Show directions to a selected outdoor point of interest](https://github.com/benjaminsunliu/ConUMap/issues/14)
 
 # In Progress
-- [US2.01 - Select start & destination buildings](https://github.com/benjaminsunliu/ConUMap/issues/10)
-- [US2.01 - Select start & destination buildings](https://github.com/benjaminsunliu/ConUMap/issues/10)
+- [US1.01 - Support both SGW and Loyola campus maps](https://github.com/benjaminsunliu/ConUMap/issues/5)
+- [US1.02 - Distinguish campus buildings from city buildings](https://github.com/benjaminsunliu/ConUMap/issues/6)
+- [US1.03 - Show my current building](https://github.com/benjaminsunliu/ConUMap/issues/8)
+- [US1.04 - Show pop-up additional building information](https://github.com/benjaminsunliu/ConUMap/issues/9)
 
 # Completed

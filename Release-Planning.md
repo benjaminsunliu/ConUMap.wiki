@@ -82,6 +82,8 @@ Tests were developed late, due to the people we gave the task to needing to wait
 
 The following table illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
 
+<img width="877" height="658" alt="Screenshot 2026-02-08 235054" src="https://github.com/user-attachments/assets/4410171f-5ae5-45ff-9ccb-a36d979c34af" />
+
 ## Burndown Chart
 
 <img width="640" height="480" alt="chart" src="https://github.com/user-attachments/assets/53212325-4dd0-4b3d-bb9b-8308fb3da3bf" />

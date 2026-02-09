@@ -84,6 +84,8 @@ The following table illustrates the tasks and the Story Points we assigned to th
 
 ## Burndown Chart
 
+<img width="640" height="480" alt="chart" src="https://github.com/user-attachments/assets/53212325-4dd0-4b3d-bb9b-8308fb3da3bf" />
+
 This burndown chart represents the progress of remaining story points over time throughout Sprint 2.
 
 This Sprint spanned over two weeks, from January 26 2026 to February 8 2026.
@@ -100,7 +102,7 @@ Notable areas on the chart are the following:
 
 2- The huge drop is the completion of 2 major tasks (Load and render SGW + Loyola Campus (10 SP)) Their completion initiated the start of the next tasks
 
-3- The end shows incomplete tasks. A feature (Nearest building) needed to be refactored (Requested by PO) due to it not being exactly like the project requirements. It was pushed to next sprint.
+3- The end shows incomplete tasks. A feature (Nearest building) needed to be refactored (Requested by PO) due to it not being exactly like the project requirements. It was pushed to next sprint. Also, we added some story points to some acceptance tests as requested by the PO, which explains the spike at the end. We were not able to finish all of them in time.
 
 ## Sprint 2 Retrospective
 

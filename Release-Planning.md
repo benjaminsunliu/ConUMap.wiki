@@ -94,7 +94,7 @@ This Sprint spanned over two weeks, from January 26 2026 to February 8 2026.
 
 ## Velocity
 
-During Sprint 2, we had a total of [] Story points and we completed [].
+During Sprint 2, we had a total of 35 Story points and we completed 27.
 
 Our velocity was good this sprint and overall was planned well. We however seemed to have overestimated our tasks near the end of the Sprint.
 
@@ -118,6 +118,7 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Not context-switching across too many Discord messages and channels
 ### Start doing
 - Setting reminders for team meetings
+- Updating sub-team managers on what we are working on so nothing is forgotten
 ### Stop doing
 - Leaving too much work for the last few days of the sprint
 - Not responding to any messages for many days
@@ -129,8 +130,10 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Making sure people know what to work on next
 ### Do less of
 - Trying to merge PRs with small mistakes since it is easier
+- Forgetting to resolve comments on PRs which delays merging even more
 ### Action Items
 - Have a dedicated updates channel for people to post progress
 - Add unit testing to every PR, so we don't leave it to the end
 - Set a reminder for 24h in advance of a team meeting
 - Start daily text checkups to make sure people have a task that they can work on
+- Create a reminders channel specifically for meeting reminders

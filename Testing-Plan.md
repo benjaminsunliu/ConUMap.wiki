@@ -23,6 +23,12 @@ milestone indicates the Sprint (typically acceptance tests should be done in the
 For each end-2-end test, you will record the test execution as a video or GIF, as shown in this link 
 You will add the recording under this section, and provide a link.*
 
+Acceptance Test 1 recording
+
+https://drive.google.com/file/d/19y17Ycw3I1Pc2WvzKyPA8Wt2P2ci0N3q/view?usp=gmail
+
+
+
 # Usability Testing
 **TO BE UPDATED**
 

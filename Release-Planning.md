@@ -65,3 +65,43 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Tag responsible roles and avoid "FYI for everyone"
 - Define PRs explicitly
 - Assign PRs to relevant reviewers
+
+# Sprint Summary - Sprint 2
+
+Sprint 2 was focused on implementing the features of Epic #1. Before the start of the sprint, we did a meeting to add estimated Story Points to the issues and we assigned people to them.
+
+During this Sprint, tasks were properly being completed, but we ran into organization/planning issues. Despite prior planning, some of us were uncertain of the tasks we had to accomplish during the Sprint, which lead to some slight delays. A reunion during the weekend was required to fix this problem. 
+
+In the second half of the Sprint, 3 team members went to a competition and were unavailable for that time. We were shorter on hands, but they completed their task and communicated with the rest of the team before leaving.
+
+During the PO meeting, the product owner pointed out a discrepancy between an app requirement and a developing app feature, where he requested changes. Instead of highlighting the Concordia building nearest to the user, it was required to highlight the Concordia building the user is currently in if he is in one. Due to the lack of time, the delivery of the feature was pushed to the next Sprint. 
+
+Tests were developed late, due to the people we gave the task to needing to wait for the features to be delivered and the unfamiliarity with the technology. To resolve this issue, we plan on delivering tests alongside the features for future Sprints.
+
+## Tasks and Story Point Allocation
+
+The following table illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
+
+## Burndown Chart
+
+This burndown chart represents the progress of remaining story points over time throughout Sprint 2.
+
+This Sprint spanned over two weeks, from January 26 2026 to February 8 2026.
+
+## Velocity
+
+During Sprint 2, we had a total of [] Story points and we completed [].
+
+Our velocity was good this sprint and overall was planned well. We however seemed to have overestimated our tasks near the end of the Sprint.
+
+Notable areas on the chart are the following:
+
+1- The small spike at the start was due to adding a task (Set up SonarQube) during the sprint that was not initially documented at the start of the sprint. 
+
+2- The huge drop is the completion of 2 major tasks (Load and render SGW + Loyola Campus (10 SP)) Their completion initiated the start of the next tasks
+
+3- The end shows incomplete tasks. A feature (Nearest building) needed to be refactored (Requested by PO) due to it not being exactly like the project requirements. It was pushed to next sprint.
+
+## Sprint 2 Retrospective
+
+ 

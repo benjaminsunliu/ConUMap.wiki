@@ -105,5 +105,30 @@ Notable areas on the chart are the following:
 3- The end shows incomplete tasks. A feature (Nearest building) needed to be refactored (Requested by PO) due to it not being exactly like the project requirements. It was pushed to next sprint. Also, we added some story points to some acceptance tests as requested by the PO, which explains the spike at the end. We were not able to finish all of them in time.
 
 ## Sprint 2 Retrospective
+Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/77)
 
- 
+### Keep doing
+- Mentioning the specific people with an @ that will reviewing a given pr
+- Working together to solve difficult bugs
+- In-depth reviews of PRs
+- Fixed weekly meetings of maximum 30mins (Saturdays after 6pm)
+- Creating Threads in Discord for short term discussion
+- Not context-switching across too many Discord messages and channels
+### Start doing
+- Setting reminders for team meetings
+### Stop doing
+- Leaving too much work for the last few days of the sprint
+- Not responding to any messages for many days
+- Leaving testing on the backburner
+- Leaving Wiki documentation to the end
+### Do more of
+- Asking for clarifications from the PO earlier on
+- Smaller sub-team meetings to know what is going on
+- Making sure people know what to work on next
+### Do less of
+- Trying to merge PRs with small mistakes since it is easier
+### Action Items
+- Have a dedicated updates channel for people to post progress
+- Add unit testing to every PR, so we don't leave it to the end
+- Set a reminder for 24h in advance of a team meeting
+- Start daily text checkups to make sure people have a task that they can work on

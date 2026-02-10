@@ -1,10 +1,39 @@
 # Unit Testing
-**TO BE UPDATED**
 
-*Discuss how you will be conducting unit testing (the tools) and what are the relevant units to test. If a component or method cannot be tested with unit tests, explain why not and how else you can test it. At the end of each Sprint include a report with the number of unit tests*
+
+
+Unit testing was conducted using Jest. The tests cover the main interactive components of the app:
+* **MapViewer** - renders the map, markers, clusters and polygons and also handles interactions like pressing and dragging the map.
+* **LocationModal** - displayed when the location settings are not enabled
+* **LocationButton** - allows the user to center or request location
+* **CampusToggle** - switches between the SGW and Loyola campuses
+* **BuildingInfoPopup** - displays information on the selected building
+
+The renderCluster function could not be unit-tested directly because it is defined within the MapViewer component and is not exported. The behaviour was verified manually and indirectly by testing the MapViewer component.
+
+The total number of tests is shown below.
+
+<img width="289" height="77" alt="Screenshot 2026-02-09 at 2 37 24 PM" src="https://github.com/user-attachments/assets/ace8620a-06ce-498c-8650-355e6b9267f4" />
+
+
+
+
 # Test Code Coverage
-**TO BE UPDATED**
-*Add a screenshot from the tool you use for computing test code coverage. The report should include statement/line coverage, branch coverage, function/method coverage.*
+
+
+**Line coverage:**
+
+<img width="1566" height="580" alt="Screenshot 2026-02-09 at 2 41 10 PM" src="https://github.com/user-attachments/assets/4c78b28f-650d-4504-84c7-cc5648f2de4a" />
+
+**Branch coverage:**
+
+<img width="595" height="109" alt="Screenshot 2026-02-09 at 2 58 51 PM" src="https://github.com/user-attachments/assets/48a091cf-19e8-46b1-a82d-b08e3a36d861" />
+
+**Function coverage:**
+
+<img width="263" height="103" alt="Screenshot 2026-02-09 at 2 53 21 PM" src="https://github.com/user-attachments/assets/874e1bd3-ccd3-47dd-9342-2c68e6d68f5c" />
+
+
 
 # Acceptance Testing
 **TO BE UPDATED**
@@ -18,15 +47,15 @@ is indicates the status of the acceptance test (open or closed)
 milestone indicates the Sprint (typically acceptance tests should be done in the last sprint of each release)*
 
 # End-2-End Tests
-**TO BE UPDATED**
-*Discuss what automation tools you will use to develop your end-2-end tests. Here you will be testing individual features by interacting with the system itself. Develop a set of steps that will test the full functionality of a feature (user story).
-For each end-2-end test, you will record the test execution as a video or GIF, as shown in this link 
-You will add the recording under this section, and provide a link.*
 
-Acceptance Test 1 recording
+End-to-end testing was conducted using Maestro. The user acceptance flow and acceptance criteria are defined in the corresponding Acceptance Test issues. The recordings below show the execution of our end-to-end tests.
 
-https://drive.google.com/file/d/19y17Ycw3I1Pc2WvzKyPA8Wt2P2ci0N3q/view?usp=gmail
 
+## US1.01 Support both SGW and Loyola campus maps
+
+[AT1.01.01](https://github.com/benjaminsunliu/ConUMap/issues/82)
+
+https://github.com/user-attachments/assets/c41cc0ff-0793-4b75-a403-c034e27e7203
 
 
 # Usability Testing

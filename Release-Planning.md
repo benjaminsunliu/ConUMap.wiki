@@ -119,6 +119,7 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 ### Start doing
 - Setting reminders for team meetings
 - Updating sub-team managers on what we are working on so nothing is forgotten
+- Properly reporting bugs with the correct github issues template
 ### Stop doing
 - Leaving too much work for the last few days of the sprint
 - Not responding to any messages for many days
@@ -128,6 +129,7 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Asking for clarifications from the PO earlier on
 - Smaller sub-team meetings to know what is going on
 - Making sure people know what to work on next
+- Keeping on top of documentation requirements
 ### Do less of
 - Trying to merge PRs with small mistakes since it is easier
 - Forgetting to resolve comments on PRs which delays merging even more
@@ -137,3 +139,5 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Set a reminder for 24h in advance of a team meeting
 - Start daily text checkups to make sure people have a task that they can work on
 - Create a reminders channel specifically for meeting reminders
+- Add [Refactoring] tags to commits for easier documentation of them
+- Start reporting bugs with github issues

@@ -148,10 +148,17 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 
 ## Tasks and Story Point Allocation
 
+The following table illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
+
 <img width="617" height="747" alt="image" src="https://github.com/user-attachments/assets/58bf121c-f7ed-4e34-b5a5-c1cf14209a61" />
 
 ## Burndown Chart
+
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/5547079a-a284-46b1-9363-4240b9610786" />
+
+This burndown chart represents the progress of remaining story points over time throughout Sprint 3.
+
+This Sprint spanned over two weeks, from February 8 2026 to February 22 2026.
 
 
 

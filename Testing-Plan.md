@@ -59,13 +59,20 @@ https://github.com/user-attachments/assets/c41cc0ff-0793-4b75-a403-c034e27e7203
 
 
 # Usability Testing
-**TO BE UPDATED**
+In this stage of our project, we are still investigating the ways we can conduct usability tests.
+So far, research has shown that semi-moderated guerrilla-type tests would be best due to the nature of ConUMaps. Indeed, we plan on having students on campus test our prototype in real time and reflect on their experience. This should provide enough data to later analyze and improve our app to reflect user demand and accessibility.
 
 ## Metrics
 *List the metrics that you will use along with a description/definition.*
+- Measure the time it takes for a user to find directions
+- Measure the amount of crashes and lags that happen while the user is navigating
+- To be continued
 
 ## Tools
 *Discuss the research you did on tools and justify the selection of the tool(s) you will use.*
+Lyssna - TBA
+Maze - TBA
+Google Forms and Miro - TBA
 
 ## User group characteristics/Load characteristics
 *For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user group. If the test users are not the actual end-users, show that the characteristics of the test users are similar to those of the intended end-users.*

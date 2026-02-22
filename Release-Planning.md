@@ -141,3 +141,17 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Create a reminders channel specifically for meeting reminders
 - Add [Refactoring] tags to commits for easier documentation of them
 - Start reporting bugs with github issues
+
+
+# Sprint Summary - Sprint 3
+
+
+## Tasks and Story Point Allocation
+
+<img width="617" height="747" alt="image" src="https://github.com/user-attachments/assets/58bf121c-f7ed-4e34-b5a5-c1cf14209a61" />
+
+## Burndown Chart
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/5547079a-a284-46b1-9363-4240b9610786" />
+
+
+

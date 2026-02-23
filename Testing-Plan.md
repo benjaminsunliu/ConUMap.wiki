@@ -1,7 +1,6 @@
 # Unit Testing
 
-
-
+## Sprint 1 & 2
 Unit testing was conducted using Jest. The tests cover the main interactive components of the app:
 * **MapViewer** - renders the map, markers, clusters and polygons and also handles interactions like pressing and dragging the map.
 * **LocationModal** - displayed when the location settings are not enabled
@@ -15,11 +14,19 @@ The total number of tests is shown below.
 
 <img width="289" height="77" alt="Screenshot 2026-02-09 at 2 37 24 PM" src="https://github.com/user-attachments/assets/ace8620a-06ce-498c-8650-355e6b9267f4" />
 
+## Sprint 3
+We continued using jest with typescript for our unit testing:
+* **BuildingSelection** - Allows the user to enter a start and end location for navigation
+* **HighlightUserBuilding** - Testing the specific functionality that highlight the building the user is currently in
+* **GetBuildingPolygons** - Tests a utility functions that queries our data to get the outlines of buildings
 
+The total number of tests is shown below:
 
+<img src="./assets/testing/sprint3-total-tests.png" height="77"/>
 
 # Test Code Coverage
 
+## Sprint 1 & 2
 
 **Line coverage:**
 
@@ -33,7 +40,11 @@ The total number of tests is shown below.
 
 <img width="263" height="103" alt="Screenshot 2026-02-09 at 2 53 21 PM" src="https://github.com/user-attachments/assets/874e1bd3-ccd3-47dd-9342-2c68e6d68f5c" />
 
+## Sprint 3
 
+Coverage Report:
+
+<img src="./assets/testing/sprint3-coverage-report.png" />
 
 # Acceptance Testing
 **TO BE UPDATED**

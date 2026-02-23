@@ -164,9 +164,44 @@ This burndown chart represents the progress of remaining story points over time 
 This Sprint spanned over two weeks, from February 8 2026 to February 22 2026.
 
 ## Velocity
-During this sprint, we performed at a terrible velocity. We completed 6 user story points out of a total of 46, leaving us with 40 story points to push to the next sprint. We have severely overestimated our tasks and we hope to resolve this in this next sprint.
+During this sprint, we performed at a terrible velocity. We completed 6 user story points out of a total of 46, leaving us with 40 story points to push to the next sprint. We have severely overestimated the amount of tasks we could complete during midterm season and we hope to resolve this in this next sprint since we will have the reading week.
 
 A notable part on our graph, other than the task overestimation, is the spike seen near the start of the sprint. We have forgotten to add story points to our acceptance tests at the start of the sprint.
 
 
+## Sprint 3 Retrospective
+Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/102)
 
+### Keep doing
+- Mentioning the specific people with an @ that will reviewing a given pr
+- Working together to solve difficult bugs
+- In-depth reviews of PRs
+- Fixed weekly meetings of maximum 30mins (Saturdays after 6pm)
+- Creating Threads in Discord for short term discussion
+- Not context-switching across too many Discord messages and channels
+- Setting reminders for team meetings
+- Properly reporting bugs with the correct github issues template
+- Keeping on top of documentation requirements
+- Using [Refactoring] tags to commits for easier documentation of them
+### Start doing
+- Updating sub-team managers on what we are working on so nothing is forgotten
+- Taking into consideration other life events when planning the sprints
+- Start showing which tasks block others
+### Stop doing
+- Leaving too much work for the last few days of the sprint
+- Not responding to any messages for many days
+### Do more of
+- Adding to the wiki throughout the sprint
+- Asking for clarifications from the PO earlier on
+- Smaller sub-team meetings to know what is going on
+- Making sure people know what to work on next
+- Using the sprint planning channels that we had previously
+- Giving more UI/UX feedback earlier
+### Do less of
+- Waiting for other tasks to be fully complete before starting on others
+- Disregarding the UI mockups when implementing features
+### Action Items
+- Have a dedicated updates channel for people to post progress
+- Start daily text checkups to make sure people have a task that they can work on
+- Have a schedule of everyone's upcoming deadlines to plan around them
+- Create a task concurrency breakdown

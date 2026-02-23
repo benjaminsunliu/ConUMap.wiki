@@ -92,9 +92,14 @@ We will follow some guidlines to help us develop this application faster and mor
 
 ![Domain Model Diagram](./assets/software-architecture/DomainModel.png)
 
+The catalogs blocks found in the domain model are a way to represent a faster indexing method where the system can search the related catalog directly from the Map instead of needing to go through the various layers of nesting.
 ### Component Diagram
 
 ![Component Diagram](./assets/software-architecture/Component%20Diagram.png)
+
+### Class Diagram
+
+![Class Diagram](./assets/software-architecture/ClasssDiagram.png)
 
 ## Potential Libraries
 

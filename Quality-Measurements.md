@@ -41,3 +41,7 @@ Finally, create a chart showing the evolution of each metric over the Sprints.*
     - 12 maintainability issues
 - Current Complexity: Listed above
 Check for all metrics & details: https://sonarcloud.io/summary/overall?id=benjaminsunliu_ConUMap&branch=master
+
+## Sprint 3
+
+No new issues were merged into master and no issues in master were fixed either so the statistics are the same as above. Specific issues were addressed during PR reviews and never made it to master.

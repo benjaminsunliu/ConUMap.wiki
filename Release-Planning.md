@@ -145,6 +145,9 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 
 # Sprint Summary - Sprint 3
 
+For Sprint 3, the team's plan was to tackle and implement the tasks related to Epic 2 (Outdoor Directions).
+
+During this Sprint, we had severe planning problems, so we did not complete many tasks. We heavily overestimated the weight of the school workload during the midterm period, which resulted in many of us having no time to focus on the project. We were forced to push our tasks to the next sprint and to rely on the upcoming reading week to double our efforts. All of these issues were made known to the PO during the meeting.
 
 ## Tasks and Story Point Allocation
 
@@ -159,6 +162,11 @@ The following table illustrates the tasks and the Story Points we assigned to th
 This burndown chart represents the progress of remaining story points over time throughout Sprint 3.
 
 This Sprint spanned over two weeks, from February 8 2026 to February 22 2026.
+
+## Velocity
+During this sprint, we performed at a terrible velocity. We completed 6 user story points out of a total of 46, leaving us with 40 story points to push to the next sprint. We have severely overestimated our tasks and we hope to resolve this in this next sprint.
+
+A notable part on our graph, other than the task overestimation, is the spike seen near the start of the sprint. We have forgotten to add story points to our acceptance tests at the start of the sprint.
 
 
 

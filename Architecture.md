@@ -99,8 +99,9 @@ The catalogs blocks found in the domain model are a way to represent a faster in
 
 ### Class Diagram
 
-![Class Diagram](./assets/software-architecture/ClasssDiagram.png)
+![Class Diagram](./assets/software-architecture/ClassDiagram.drawio.png)
 
+As can be seen in the class diagram,the Transportation interface shows an example of abstraction and polymorphism that allows various different transport types while allowing the sharing of common behaviour. Components like the LoginManager and TransportManager serve the role of coordinators for application state. Most state updates between components are handled through React's state management and hooks, which follows  similar principles to the Observer pattern by allowing components to respond automatically to changes in application state.
 ## Potential Libraries
 
 - Storage:

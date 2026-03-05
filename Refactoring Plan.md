@@ -48,6 +48,55 @@
 </table>
 
 # Sprint 3
+
+<table style="width: 100%;">
+  <thead>
+    <tr>
+      <th style="width: 30%;">Refactoring Type</th>
+      <th style="width: 35%;">Reason</th>
+      <th style="width: 35%;">Commit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Implement Testing Pattern</td>
+      <td>Changed tests to adopt the Arrange Act Assert pattern for unit tests</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR22</a></td>
+    </tr>
+    <tr>
+      <td>Rename Variable</td>
+      <td>Rename variable to prevent a test from always passing</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/81/changes/7420c65ef36ea2f7caa9a57b7f26cca9e536549b#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dR320</a></td>
+    </tr>
+    <tr>
+      <td>Remove Dead Code</td>
+      <td>Removed unused code in tests to increase readability</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/81/changes/fbf581982c46f775b3034d0a7ee98d3cfaf087e9#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL353</a></td>
+    </tr>
+    <tr>
+      <td>Move Definition</td>
+      <td>Moved the definition of helper functions to a util file to be used in other parts of the code</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/81/changes/9ec1b5572c7776a50911ad35c3b0c7370efe1bef#diff-5b029b62a6d748ecf2fbe8a9227047656989a0aa1ffd061d338617e66db5fe6bR1</a></td>
+    </tr>
+    <tr>
+      <td>Remove Duplicate Code</td>
+      <td>Replaced code that duplicated a function in the same file</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/98/changes/fff7918a574af573ab14390c25c4eccf67a972dd#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R250</a></td>
+    </tr>
+    <tr>
+      <td>Improve Performance</td>
+      <td>Memoized functions to improve performance</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/98/changes/93c3836dbb5f9a93bc9cc46e61947d9013170062#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R39</a></td>
+    </tr>
+    <tr>
+      <td>Move Definition</td>
+      <td>Moved type definition to type file to be used in many places</td>
+      <td><a>https://github.com/benjaminsunliu/ConUMap/pull/98/changes/b14454e2c4ca24505cf6a664de4262449808e638#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L8</a></td>
+    </tr>
+  </tbody>
+</table>
+
+
 **TO BE UPDATED**
 
 *For each Sprint, list the commits containing refactoring information. The commit links should point exactly to the lines where the refactoring took place, as shown in the Table below. You should also provide a brief explanation about the reason(s) you performed each refactoring.

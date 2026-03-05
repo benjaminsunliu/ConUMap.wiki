@@ -1,3 +1,15 @@
+# Sprint 1 & 2
+
+No bugs found
+
+# Sprint 3
+
+Two bugs were found that were not closed:
+
+Bug 1: Location button not finding user location [here](https://github.com/benjaminsunliu/ConUMap/issues/97)
+
+Bug 2: Cannot deselect building search bar [here](https://github.com/benjaminsunliu/ConUMap/issues/99)
+
 **TO BE UPDATED**
 
 *For each release you will include 3 links with the bug reports for each Sprint.

@@ -70,28 +70,101 @@ https://github.com/user-attachments/assets/c41cc0ff-0793-4b75-a403-c034e27e7203
 
 
 # Usability Testing
-In this stage of our project, we are still investigating the ways we can conduct usability tests.
-So far, research has shown that semi-moderated guerrilla-type tests would be best due to the nature of ConUMaps. Indeed, we plan on having students on campus test our prototype in real time and reflect on their experience. This should provide enough data to later analyze and improve our app to reflect user demand and accessibility.
+There exist many types of Usability Testing, moderated, semi-moderated, and non-moderated, for example. According to research, it has been shown that moderated usability testing, that is, usability testing conducted with a user in the presence of a moderator who notes down comments, pain points, and any other user interaction that is noticed, is generally regarded as the best way to sense if a product will be successful with future users. For instance,  according to people in the industry, moderated usability testing is one of the strongest tools a UX Designer can have [1]. Unlike with non-moderated testing, UX Designers can go deep into user research and get a glimpse of their thinking at each task. Even though un-moderated testing is more scalable and easier to perform, it doesn’t offer as many insights and makes it harder to adapt one’s product to the intended population [1]. Therefore, it is logical for us to plan for a moderated testing setting and find ways to do so.
+
+During our last PO meeting, our Product Owner encouraged us to look into Online Usability Testing and explore the option. Hence, we have found multiple online tools that support online Usability Testing. Below are the best tools we have discovered (ranked best by popularity and positive reviews). Each will be briefly introduced, have its pros and cons presented, and lastly, an overall conclusion on the tool to be used will be made.
+
+[1] ]B. Krawczyk, “Moderated usability testing: All you need to know - LogRocket Blog,” LogRocket Blog, Aug. 05, 2024. https://blog.logrocket.com/ux-design/moderated-usability-testing/ 
+
+* **Lyssna**
+<img width="702" height="306" alt="image" src="https://github.com/user-attachments/assets/932a3300-959e-4dd8-8850-8971bf1275db" />
+Lyssna is a popular usability testing tool used by startups. It supports moderated online usability testing. Besides Testing, it has a Recruitment feature, where testers are found and recruited on the site.
+<img width="649" height="262" alt="image" src="https://github.com/user-attachments/assets/f3a0c020-297d-46d1-81eb-35ba437d1c52" />
+<img width="672" height="593" alt="image" src="https://github.com/user-attachments/assets/5d0b108f-b21e-4018-84f1-4a8ff2163c9f" />
+
+* **Maze**
+<img width="80" height="34" alt="image" src="https://github.com/user-attachments/assets/3d1ae9d7-32b9-49cb-b0e4-f55c638f070e" />
+<img width="592" height="465" alt="image" src="https://github.com/user-attachments/assets/3b72280e-a3fd-4601-95d3-2f0aafcc69ac" />
+Maze is another Research and Usability Platform, which, unlike Lyssna, provides services up-to-date with current technologies— namely with its Maze AI service. Similar to the previous platform, a free tier is indeed offered, yet it is even more restricted and doesn’t allow moderated usability testing (the latter is only available for Enterprise plans). One of its best marketed points is that it’s a rapid testing platform which supports various UI&UX tools such as Figma, Adobe, etc and provides Maze Experiments, survey-styled follow-ups created with the platform’s Maze AI.
+
+<img width="638" height="293" alt="image" src="https://github.com/user-attachments/assets/2d466132-13cb-4ad9-8a65-e2bdaca6da89" />
+<img width="657" height="389" alt="image" src="https://github.com/user-attachments/assets/92c66a0a-be64-407b-a8a9-a2f5e8d4a134" />
+
+* **UseBerry**
+<img width="540" height="307" alt="image" src="https://github.com/user-attachments/assets/efc75753-14de-483d-b96a-2ef37632bed8" />
+UseBerry is a platform similar to Lyssna. A main difference it has is that it offers mostly unmoderated testing. Besides testing, the platform offers Five-Second-Tests, tests that last five seconds in order to better assess the tested product's visual clarity and the user’s intuition in using it.
+<img width="642" height="196" alt="image" src="https://github.com/user-attachments/assets/f1fbaa65-333f-48a0-9e7a-9d410a93206c" />
+<img width="650" height="228" alt="image" src="https://github.com/user-attachments/assets/e753a496-38f8-4d91-93a1-5623e643b093" />
+
+Conclusion:
+Due to the nature of our product, that is, it being a campus navigation app, purely relying on a Figma clickable prototype for usability testing will not be truly representative of the experience and frustrations our users might experience while using ConUMaps.
+
+Interestingly, companies like Apple have conducted active moderated usability testing with an early version of their Maps app, having a small set of testers test pre-planned paths on the app [2]. Due to its similarity to our app, that is, both utilize map navigation, it would be best to adopt a similar approach as opposed to testing static map frames created on Figma. Instead of playing pretend with a clickable prototype, it would greatly benefit our team to have users test our app at its earliest stage with ExpoGo, since this would help us track app crashes, bugs, and monitor the users’ navigation tasks and feedback before sending our product to production.
+
+We will be performing Usability Tests in two waves: Exploratory Usability Testing and Full Usability Testing. In both, the moderator will start an instance and have the tester download the ExpoGo app and scan a QR code to begin testing.
+
+[2] “Achieving Greater Accuracy for Map Software with In-market Raters,” Appen.com, 2020. https://www.appen.com/case-studies/greater-map-software-accuracy 
+
+**--> We will conduct two waves of active guerilla-type semi-moderated and moderated testing respectively**
+
+## Planning
+
+We have the privilege to have access to @Hack CTF’s participant base of 1000 students from various universities across all provinces. Testing with such a user base is really interesting since the competition participants are required to navigate from one campus building to another, and some, not knowing how to navigate, could greatly benefit by using ConUMaps, actually testing it in real time to reach a goal. Missing out on such an opportunity would be disappointing. This is why we plan on having two separate sets of usability tests.
+
+<img width="662" height="64" alt="image" src="https://github.com/user-attachments/assets/014281f7-5276-4e6c-b353-ddf73746484a" />
+The following will be a semi-moderated usability test conducted during the @Hack CTF competition. Users will be encouraged to download ExpoGo, scan the QR code, and explore the app. They will be prompted for feedback on the layout and design, and will be encouraged to use it during the event. Each user will have to fill out a survey about their experience and will be given an email to reach out to if they notice any bugs.
+This preliminary usability testing will help us gather insight and help us improve and prepare our app for the full, thorough usability testing (2nd Wave).
+
+*By filling out the survey, the testers will also inform us of their intent to participate in our second set of usability tests. This will help us recruit future testers and potential users. It is important to note that this first set of tests will target a larger audience, as opposed to the last set of usability tests, which would select a few participants.
+
+### User Group Characteristics- 1st Wave of testing
+Students from Canadian universities (Concordia, UofT, etc) of different genders and ages (19-25). The latter are @Hack CTF attendees, based on past statistics, 80% of participants are Concordia University students. Nevertheless, we expect not all participants to be familiar with Concordia's campus as detailed in the Research section above.
+
+<img width="458" height="49" alt="image" src="https://github.com/user-attachments/assets/0280620b-9684-46c5-a64b-c4eaa92cf10c" />
+
+This one is the rigorous part of our Usability Testing endeavors. Selected users from the first wave of tests will be scheduled for moderated tests in which they will be tasked with specific tasks to perform. The moderator will be taking note of how well the user performs the tasks independently as well as any remarks and observations.
+
+Later, all data will be mapped into Miro and analyzed for analytics.
+Some tasks the users will be prompted to perform will be as follows:
+Switch from the Loyola campus to the SGW campus
+Find the Hall Building
+View the Hall Building opening hours
+Get directions to the Hall building
+Select the walking navigation option
+Select the Concordia Shuttle navigation option
+Select the Accessibility Navigation parameter
+Start the navigation
+
+Open the Class Schedule in the app
+View the directions to your next class
+
+Search for the following classroom: MB 3.210
+View navigation routes
+Select the Bus navigation option
+Start the classroom navigation
+*at this stage, the moderator will follow the user and observe how they use the app to navigate indoors and outdoors
+
+### User Group Characteristics- 2nd Wave of testing
+During the first wave of testing, participants filled out a survey where they indicated whether they were a Concordia student and if they wished to partake in further tests.
+For this stage of testing, a small sample of Concordia students (survey responders) will be selected. In-person meetings will later be scheduled for monitored usability testing.
 
 ## Metrics
 *List the metrics that you will use along with a description/definition.*
 - Measure the time it takes for a user to find directions
 - Measure the amount of crashes and lags that happen while the user is navigating
-- To be continued
+- Overall user satisfaction at each stage of the task at hand
+- Overall task success rate across participants
+- User’s ability to perform tasks autonomously (track the number of times they ask questions or require assistance– note down the question as well)
 
-## Tools
-*Discuss the research you did on tools and justify the selection of the tool(s) you will use.*
-Lyssna - TBA
-Maze - TBA
-Google Forms and Miro - TBA
+### Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment)  *testing will happen in person
 
-## User group characteristics/Load characteristics
-*For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user group. If the test users are not the actual end-users, show that the characteristics of the test users are similar to those of the intended end-users.*
 
 ## Test results
+TBC
 *Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-clicks, engagement time, time to complete a task, user errors).
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.*
 
 ## Analysis and actions
+TBC
 *Analyze the reports and explain the actions you will take for UI improvements.
 In Release #3, include pull requests implementing the actions for UI improvements.*

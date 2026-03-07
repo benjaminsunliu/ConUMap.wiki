@@ -66,7 +66,27 @@ End-to-end testing was conducted using Maestro. The user acceptance flow and acc
 
 [AT1.01.01](https://github.com/benjaminsunliu/ConUMap/issues/82)
 
-https://github.com/user-attachments/assets/c41cc0ff-0793-4b75-a403-c034e27e7203
+https://github.com/user-attachments/assets/ccb85178-019f-4cbe-bdab-2f33a5571aca
+
+## US1.02 Distinguish campus buildings from city buildings
+
+[AT1.02.01](https://github.com/benjaminsunliu/ConUMap/issues/83)
+
+https://github.com/user-attachments/assets/872a1968-f722-478a-9ae3-5ee79ad98946
+
+## US1.03 Show my current building
+
+[AT1.03.01](https://github.com/benjaminsunliu/ConUMap/issues/84)
+
+https://github.com/user-attachments/assets/bf9c8f00-1019-44bf-9e1a-bc4da8ae42f8
+
+## US1.04 Show pop-up additional building information 
+
+
+[AT1.04.01](https://github.com/benjaminsunliu/ConUMap/issues/85)
+
+https://github.com/user-attachments/assets/1c142e8c-de9e-4945-99d1-8032fae4060e
+
 
 
 # Usability Testing

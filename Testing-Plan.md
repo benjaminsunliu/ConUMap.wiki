@@ -47,15 +47,37 @@ Coverage Report:
 <img src="./assets/testing/sprint3-coverage-report.png" />
 
 # Acceptance Testing
-**TO BE UPDATED**
-*For each acceptance test you will make an issue and the issue will be labeled as “acceptance test”. The acceptance test will clearly describe the acceptance criteria. When you demo a feature to your product owner, you will go through the acceptance criteria step by step. If the product owner is satisfied with the feature, he/she can sign-off by adding a comment to the issue with his/her account. If the product owner is not satisfied with the feature, he/she should add comments explaining his/her concerns and suggesting changes.
-For each release, you should provide a link with the acceptance tests signed-off or commented by the product owner for further improvements.
-In GitHub you can simply add the following suffix to your project url
-issues?q=label%3Aacceptance-test+is%3Aclosed+milestone%3A"Sprint+3"
 
-where label indicates the label you use for acceptance tests (typically acceptance-test)
-is indicates the status of the acceptance test (open or closed)
-milestone indicates the Sprint (typically acceptance tests should be done in the last sprint of each release)*
+Acceptance testing is used to verify that implemented features meet the requirements defined by the Product Owner.                         
+
+For each feature, an acceptance test issue is created and labelled as an acceptance test. Each issue clearly describes the user acceptance flow and acceptance criteria that must be satisfied for the feature to be considered complete.
+
+### Release 1 Acceptance Tests
+The list of acceptance tests signed off by the product owner for Release 1 can be accessed through the following GitHub filter:
+
+https://github.com/benjaminsunliu/ConUMap/issues?q=label%3A%22acceptance%20test%22+is%3Aclosed+milestone%3A%22Release%201%22
+
+This link shows all issues that:
+
+* are labelled acceptance test
+
+* are closed
+
+* belong to the Release 1 milestone
+
+### Release 2 Acceptance Tests
+The list of acceptance tests signed off by the product owner for Release 2 can be accessed through the following GitHub filter:
+
+https://github.com/benjaminsunliu/ConUMap/issues?q=label%3A%22acceptance%20test%22+is%3Aclosed+milestone%3A%22Release%202%22
+
+This link shows all issues that:
+
+* are labelled acceptance test
+
+* are closed
+
+* belong to the Release 2 milestone
+
 
 # End-2-End Tests
 

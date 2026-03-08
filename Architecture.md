@@ -109,18 +109,18 @@ Observer patterns are prevalent in various areas of the code since it is built i
 
 
 **[Strategy](https://refactoring.guru/design-patterns/strategy)**: The various different transportation methods each compose a unique strategy. With the Strategy pattern, we are able to switch out different strategies at runtime for showing routes.
-The example can be found in the following [PR](https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-8f2854bc5b227684a6db53b203cc26d0a4db17342b5b5e73dfd9ccd8c87e9845R38).
+The example can be found in the following [PR](https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10).
 
 
 ### Creational
 
-**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found in the following [PR](https://github.com/benjaminsunliu/ConUMap/commit/96c55137dcb0842fd3236d442ddc5c7395f21ffe#diff-568e4384276c5ff9f92eb2080cb4526a2be29423623c4bad5a589537dacb3366R7).
+**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found in the following [PR](https://github.com/benjaminsunliu/ConUMap/pull/124/changes#diff-568e4384276c5ff9f92eb2080cb4526a2be29423623c4bad5a589537dacb3366R7).
 
 ### Structural
 
 **[Composite](https://refactoring.guru/design-patterns/composite)**: The entiriry of React is an example of the Composite pattern since it uses hierarchical structure to manage the nesting of components. An exampleof this is the `map-viewer.ts` file which contains many UI components nested within each other as can be seen in this [PR](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/map-viewer.tsx).
 
-**[Facade](https://refactoring.guru/design-patterns/facade)**: We use the Facade design patern to obfuscates some more complex logic. For example, it was used in `fetchDirections()` which is a utils functions that returns the direction from Google depending on the transport method. it hides the HTTP request setup, the API response parsing and validation, the timeout management with AbortController and error handling and logging. The link to the PR can be found [here](https://github.com/benjaminsunliu/ConUMap/commit/96c55137dcb0842fd3236d442ddc5c7395f21ffe#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR288).
+**[Facade](https://refactoring.guru/design-patterns/facade)**: We use the Facade design patern to obfuscates some more complex logic. For example, it was used in `fetchDirections()` which is a utils functions that returns the direction from Google depending on the transport method. it hides the HTTP request setup, the API response parsing and validation, the timeout management with AbortController and error handling and logging. The link to the PR can be found [here](https://github.com/benjaminsunliu/ConUMap/pull/124/changes#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR288).
 
 
 ## Potential Libraries

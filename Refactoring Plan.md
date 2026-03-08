@@ -110,67 +110,67 @@
   <tr>
     <td>Replace Inline Code with Function Call</td>
     <td>Replaced usage of replace with replaceAll when using the global regex flag to ensure correct global replacements</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R80</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R78</a></td>
   </tr>
   <tr>
     <td>Encapsulate Variable</td>
     <td>Added readonly to component props to prevent unintended mutation and improve code safety</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R34</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R34</a></td>
   </tr>
   <tr>
     <td>Replace Primitive with Object</td>
     <td>Added type declarations for previously untyped modules to improve type safety and maintainability</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-9efb80932fa01dbeb52d8a75aa0ecaa1cfbab21ae8cbee7fec50c68b2e3284a4R3</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-9efb80932fa01dbeb52d8a75aa0ecaa1cfbab21ae8cbee7fec50c68b2e3284a4R3</a></td>
   </tr>
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed an unnecessary theme provider wrapper to simplify component hierarchy</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-a297596ca5a79abd3db7509592a07106f1c27c02ee55895a4dee8bcce9f7da57L17</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-a297596ca5a79abd3db7509592a07106f1c27c02ee55895a4dee8bcce9f7da57L17</a></td>
   </tr>
   <tr>
     <td>Substitute Algorithm</td>
     <td>Simplified the useTheme hook implementation to reduce unnecessary abstraction</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-28c290fe06385671440d3138fcf3bfded7a7ebdaa920cb1e972db256fa2e8ebcL16</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-28c290fe06385671440d3138fcf3bfded7a7ebdaa920cb1e972db256fa2e8ebcL16</a></td>
   </tr>
   <tr>
     <td>Replace Magic Number with Symbolic Constant</td>
     <td>Renamed magic constants and replaced them with an enum to improve readability and maintainability</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R14</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R14</a></td>
   </tr>
   <tr>
     <td>Extract Class</td>
     <td>Merged building information and reorganized building definitions into separate files for better modularity</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-6dc4d7d314d4b2eb123c3c9df370aa0224e2b80416dd43a6a1eb0367e1823632R71</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-6dc4d7d314d4b2eb123c3c9df370aa0224e2b80416dd43a6a1eb0367e1823632R71</a></td>
   </tr>
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed unnecessary tests that did not provide additional coverage or value</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL258</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL78</a></td>
   </tr>
   <tr>
     <td>Substitute Algorithm</td>
     <td>Refactor building filter to add prioritization for current building</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/bb5f56744414d5aabe3c676f677d4820b953376c#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R71</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/115/changes#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R71</a></td>
   </tr>
   <tr>
     <td>Extract Class</td>
     <td>Extracted popup to create a generic popup component to be able to reuse</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR23</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR23</a></td>
   </tr>
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed duplicate style sheet</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L287</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L287</a></td>
   </tr>
   <tr>
     <td>Extract Class</td>
     <td>Extracted type definition to seperate file</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10</a></td>
   </tr>
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed unused imports</td>
-    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-259219dd39aaa2b263cbec1d4dd69fee0d75bd65a305ef07bcbd3dc25340bb09L3</a></td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-259219dd39aaa2b263cbec1d4dd69fee0d75bd65a305ef07bcbd3dc25340bb09L3</a></td>
   </tr>
 </tbody>
 </table>

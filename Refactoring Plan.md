@@ -147,6 +147,31 @@
     <td>Removed unnecessary tests that did not provide additional coverage or value</td>
     <td><a>https://github.com/benjaminsunliu/ConUMap/commit/fac82b33c9bf45b43430d4b2767aef72c03d30db#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL258</a></td>
   </tr>
+  <tr>
+    <td>Substitute Algorithm</td>
+    <td>Refactor building filter to add prioritization for current building</td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/bb5f56744414d5aabe3c676f677d4820b953376c#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R71</a></td>
+  </tr>
+  <tr>
+    <td>Extract Class</td>
+    <td>Extracted popup to create a generic popup component to be able to reuse</td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR23</a></td>
+  </tr>
+  <tr>
+    <td>Remove Dead Code</td>
+    <td>Removed duplicate style sheet</td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L287</a></td>
+  </tr>
+  <tr>
+    <td>Extract Class</td>
+    <td>Extracted type definition to seperate file</td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10</a></td>
+  </tr>
+  <tr>
+    <td>Remove Dead Code</td>
+    <td>Removed unused imports</td>
+    <td><a>https://github.com/benjaminsunliu/ConUMap/commit/eedb3c36eac1bd1fa0e45adf80a94f65f2bb5f04#diff-259219dd39aaa2b263cbec1d4dd69fee0d75bd65a305ef07bcbd3dc25340bb09L3</a></td>
+  </tr>
 </tbody>
 </table>
 

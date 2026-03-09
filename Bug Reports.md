@@ -10,6 +10,15 @@ Bug 1: Location button not finding user location [here](https://github.com/benja
 
 Bug 2: Cannot deselect building search bar [here](https://github.com/benjaminsunliu/ConUMap/issues/99)
 
+
+# Sprint 4
+
+Bugs from Sprint 3 were closed
+
+One bug was found this sprint and closed
+
+Bug 1: Swapping directions on the search bar resets to your current location instead of the original destination [here](https://github.com/benjaminsunliu/ConUMap/issues/134)
+
 **TO BE UPDATED**
 
 *For each release you will include 3 links with the bug reports for each Sprint.

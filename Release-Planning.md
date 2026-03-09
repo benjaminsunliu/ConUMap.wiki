@@ -205,3 +205,38 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Start daily text checkups to make sure people have a task that they can work on
 - Have a schedule of everyone's upcoming deadlines to plan around them
 - Create a task concurrency breakdown
+
+# Sprint Summary - Sprint 4
+
+For Sprint 4, the team's plan was to catch up on our unfinished Epic 2 tasks and tackle Epic 3 at the same time.
+
+During this Sprint, near the start, we had some small organization issues due to midterms so we had an initial slow pace. We overestimated our planned tasks this Sprint, but a lot of progress was done. Although we still pushed many tasks to the next Sprint, a huge amount of them are almost complete or are nearly 100% finished and under active review in a pull request.
+
+## Tasks and Story Point Allocation
+
+The following table illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
+
+<img width="687" height="540" alt="image" src="https://github.com/user-attachments/assets/a485ad26-47a3-4844-b067-a49f4ac8d390" />
+<img width="681" height="459" alt="image" src="https://github.com/user-attachments/assets/7b852495-b627-46e2-97fa-c4794bbed9e0" />
+<img width="681" height="401" alt="image" src="https://github.com/user-attachments/assets/36035527-abd8-4c2f-a671-c032a2b30c59" />
+
+
+## Burndown Chart
+
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/8e70a5a4-ae41-4d23-8cfd-17894b8b0b6b" />
+
+This burndown chart represents the progress of remaining story points over time throughout Sprint 4.
+
+This Sprint spanned over two weeks, from February 23 2026 to March 8th 2026.
+
+## Velocity
+During this sprint, we performed at a not so good, but acceptable velocity considering we had almost had 2 entire sprints worth of User Story Points. We completed 26 user story points out of a total of 68, leaving us with 42 story points to push to the next sprint. 
+
+We have overestimated the amount of tasks we could complete for this sprint. However, It is not as bad as last Sprint, due to us actually having most of the unfinished features in pull requests that are actively being reviewed and refined. Some of those pull requests can close 5 to 8 story points by themselves.
+
+A notable part on our graph is the constant line at the beginning. The burndown chart shows inactivity for the first few days, however, features were worked on and even finished and under review in a pull request. However, since a lot of us still had midterms, proper reviews for certain pull requests took a long time to be done.
+
+
+## Sprint 4 Retrospective
+Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/132)
+

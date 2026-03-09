@@ -212,3 +212,29 @@ In Release #3 you will add the reports after your UI improvements and compare wi
 TBC
 *Analyze the reports and explain the actions you will take for UI improvements.
 In Release #3, include pull requests implementing the actions for UI improvements.*
+
+# Performance Testing
+### Purpose
+Evaluate the speed, responsiveness, and stability of the mobile application during user interactions such as building search, route generation, and navigation between campuses.
+Tools Researched
+React Native Performance Monitor
+React Developer Tools
+Firebase Performance Monitoring
+### Selected Tools
+React Native Performance Monitor and React Developer Tools (Profiler)
+These tools were selected because they provide real-time monitoring of UI performance and component rendering behaviour during user interactions.
+### Metrics Evaluated
+* UI Frame Rate (FPS)
+  Measures the smoothness of UI updates and reflects the performance of both the JavaScript thread and UI thread.
+* React Component Rendering Time
+  Measured using the React DevTools Profiler to analyze how long components take to render during user interactions.
+* Layout and Passive Effects Execution Time
+  Evaluates the cost of layout updates and side effects during the rendering process.
+
+<img width="1077" height="544" alt="Screenshot 2026-03-08 at 8 02 34 PM" src="https://github.com/user-attachments/assets/236ac31e-fd6a-4e09-8204-348bb2c12412" />
+
+Building Selection Interaction
+* Render duration: 12.4ms
+* Layout effects duration: 0.1ms
+* Passive effects duration: 0.8ms
+This results indicates efficient component rendering and responsive UI performance

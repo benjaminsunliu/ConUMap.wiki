@@ -10,16 +10,16 @@ Finally, create a chart showing the evolution of each metric over the Sprints._
 ## Birds Eye View
 
 ### Official Documentation Size
+
 ![alt text](./assets/quality-measurements/image-1.png)
 
 ### Size & Duplication on new code
-![alt text](./assets/quality-measurements/image.png)
 
+![alt text](./assets/quality-measurements/image.png)
 
 ### Internal Documentation Size
 
 ![alt text](./assets/quality-measurements/image-3.png)
-
 
 ### Code convention violations
 
@@ -33,8 +33,8 @@ Finally, create a chart showing the evolution of each metric over the Sprints._
 
 ![alt text](./assets/quality-measurements/image-5.png)
 
-
 ## Sprint 1 & 2
+
 1. Core Metrics (From SonarQube)
 
 - Size: 22 493
@@ -74,8 +74,14 @@ Finally, create a chart showing the evolution of each metric over the Sprints._
 - Current Complexity: Listed above
   Check for all metrics & details: https://sonarcloud.io/summary/overall?id=benjaminsunliu_ConUMap&branch=master
 
-
-
 ## Sprint 3
 
 No new issues were merged into master and no issues in master were fixed either so the statistics are the same as above. Specific issues were addressed during PR reviews and never made it to master.
+
+| Improvement Effort | Reference |
+| ------------------ | --------- |
+| Fix technical debt of catastrophic backtracking vulnerability | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/a525d276547bd3d61e2f3688edf6e0f39703f35f) |
+| Remove dead code | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/431db5da68426f9c10e9483bba24d30e21939d3e) |
+| Update package depedancies to keep vulnerabilities up to date | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/60da9f3d7df0814fcfd31e61cce86f3f4492fa3a) |
+| Address cognitive complexity in ternary operator | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/c62c62f142a3fe11d93cec01b6ef522dc15a97ba) |
+| Remove mutability of objects code dept | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/124/changes/6ece32e1de45e98d82640f97f0efed58e588435c) |

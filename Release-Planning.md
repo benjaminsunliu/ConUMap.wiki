@@ -240,3 +240,35 @@ A notable part on our graph is the constant line at the beginning. The burndown 
 ## Sprint 4 Retrospective
 Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/132)
 
+### Keep doing
+- In-depth reviews of PRs
+- Keeping everybody up-to-date with what you are doing **each** day
+- Making sure people know what to work on next
+- Testing everything that we push with various unit/integration tests
+- Coordinating tasks and delegating when blocked/unable to work
+- Maintaining our higher velocity
+- Using the sprint planning channels that we had previously
+- Giving more UI/UX feedback earlier
+- Not waiting for other tasks to be fully complete before starting on others
+### Start doing
+- Clarifying requirements with the PO earlier and **more frequently**
+- Splitting large tasks into smaller ones that can be completed in parallel
+- Completing blocking tasks earlier rather than later
+- Adding more descriptions of what is expected for each task/issue
+- Tagging reviewers and checking PR statuses daily
+### Stop doing
+- Leaving PRs open for a long time
+- Having issues without a clear description
+- Leaving large tasks for later in the sprint
+### Do more of
+- Adding to the wiki throughout the sprint
+- Asking for clarifications from the PO earlier 
+- Proper regression testing to catch breaking features
+
+### Do less of
+- Accidentally breaking features during merge conflicts
+### Action Items
+- Split ATs into E2E tests (with story points) and what the PO signs
+- Review PRs within 12 hours of opening and tag the reviewers to remind them
+- Break large tasks into smaller ones
+- Set clearer roadmap timelines 

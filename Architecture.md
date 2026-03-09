@@ -114,7 +114,7 @@ The example can be found in the following [PR](https://github.com/benjaminsunliu
 
 ### Creational
 
-**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found in the following [PR](https://github.com/benjaminsunliu/ConUMap/pull/124/changes#diff-568e4384276c5ff9f92eb2080cb4526a2be29423623c4bad5a589537dacb3366R7).
+**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found `map.ts` where the constant `CAMPUS_BUILDING` behaves as a. The code can be found in this [PR](https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-7628e13ae7d12116760e5cf33696d79d4e864b8b0cf3c43f9ac1ce35a051cb4dR64).
 
 ### Structural
 

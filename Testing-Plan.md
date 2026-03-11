@@ -123,8 +123,14 @@ We have explored the following methods for running maestro tests:
 - Run Maestro CLI inside GitHub Actions
 >This is a more realistic next step if we want CI automation without adopting cloud infrastructure right away. In this setup, GitHub Actions would build the app, boot an emulator or simulator, then run maestro test as part of the pipeline and upload artifacts. This keeps everything inside our existing CI, but it also means that we have to manage device setup and the extra complexity that comes with mobile runners. Currently we have not found an acceptable way to do this.
 
+[Maestro Workflows](https://github.com/mobile-dev-inc/Maestro/tree/main/.github/workflows)
+
+[Maestro CLI](https://docs.maestro.dev/maestro-cli)
+
 - Use GitHub Actions to trigger Maestro Cloud
-> A better option to automate our maestro tests would be to use Maestro Cloud. This is probably the most realistic option. The workflow would still build the React Native app in GitHub Actions, but instead of running tests on self-managed emulators, it would upload the app and flows to Maestro Cloud for execution. The problem with this is that it seems to be paid. However, there is a free trial option that we can try just to show the automation.
+> A simpler option to automate our maestro tests would be to use Maestro Cloud. The workflow would still build the React Native app in GitHub Actions, but instead of running tests on self-managed emulators, it would upload the app and flows to Maestro Cloud for execution. The problem with this is that it seems to be paid. However, there is a free trial option that we can try just to show the automation.
+
+[Maestro Cloud](https://maestro.dev/cloud)
 
 ## US1.01 Support both SGW and Loyola campus maps
 

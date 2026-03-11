@@ -24,6 +24,19 @@ The total number of tests is shown below:
 
 <img src="./assets/testing/sprint3-total-tests.png" height="77"/>
 
+## Sprint 4
+We added jest unit tests alongside our new features for navigation:
+- **building-info-popup.tsx** - Popup showing building, info. Functionalities to set building as start and destination were added and tested
+- **building-selection.tsx** - Building selection for navigation were added and tested
+- **routes-info-popup.tsx** - Navigation popup for directions of different modes was added and tested
+- **decodePolyline.ts** - Polyline decoding was added to display the line on the map
+- **directions.ts** - Use Google Routes API V2 to get directions
+- **map-viewer.tsx** - Many functionalities relating to map start and destination markers, mode change nodes and polyline were added and tested
+
+The total number of tests is shown below:
+
+<img width="268" height="87" alt="image" src="https://github.com/user-attachments/assets/51e80222-6cc7-49a0-af6b-55d83d4bab62" />
+
 # Test Code Coverage
 
 ## Sprint 1 & 2
@@ -45,6 +58,25 @@ The total number of tests is shown below:
 Coverage Report:
 
 <img src="./assets/testing/sprint3-coverage-report.png" />
+
+## Sprint 4
+
+Coverage Report:
+
+<img width="1018" height="577" alt="image" src="https://github.com/user-attachments/assets/ea3cfbc5-2423-4150-9b70-9d1505cd21e6" />
+
+<img width="798" height="111" alt="image" src="https://github.com/user-attachments/assets/5a1c8a57-d9d8-4300-bc57-957e3d9bc18b" />
+
+<img width="704" height="230" alt="image" src="https://github.com/user-attachments/assets/ac8ac0c5-8407-468d-b7c8-f80d30ef5750" />
+
+- Statement Coverage: 94.38%
+- Branch Coverage: 83.8%
+- Function Coverage: 94.73%
+- Line Coverage: 94.6%
+- Total Number of Unit Tests: 173
+
+
+Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and external integrations
 
 # Acceptance Testing
 

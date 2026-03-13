@@ -114,13 +114,20 @@ The example can be found in the following [PR](https://github.com/benjaminsunliu
 
 ### Creational
 
-**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found `map.ts` where the constant `CAMPUS_BUILDING` behaves as a. The code can be found in this [PR](https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-7628e13ae7d12116760e5cf33696d79d4e864b8b0cf3c43f9ac1ce35a051cb4dR64).
+**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found in `map.ts` where the constant `CAMPUS_BUILDING` behaves as a. The code can be found in this [PR](https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-7628e13ae7d12116760e5cf33696d79d4e864b8b0cf3c43f9ac1ce35a051cb4dR64).
+
+For a more traditional example there is the AuthenticationStore class which is an implementation of the classic Singleton Pattern. The code can be found on this [PR](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-48946ea1e28c0e46086f4b5dbff98079b6f4dd69d82cb06da3c7eddc065813c6R6) and is pictured below.
+![Singleton Example](assets/software-architecture/singleton-example.png)
 
 ### Structural
 
 **[Composite](https://refactoring.guru/design-patterns/composite)**: The entiriry of React is an example of the Composite pattern since it uses hierarchical structure to manage the nesting of components. An exampleof this is the `map-viewer.ts` file which contains many UI components nested within each other as can be seen in this [PR](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/map-viewer.tsx).
 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: We use the Facade design patern to obfuscates some more complex logic. For example, it was used in `fetchDirections()` which is a utils functions that returns the direction from Google depending on the transport method. it hides the HTTP request setup, the API response parsing and validation, the timeout management with AbortController and error handling and logging. The link to the PR can be found [here](https://github.com/benjaminsunliu/ConUMap/pull/124/changes#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR288).
+
+Another example is in the Calendar component where the login module serves as the interface while AuthContextProvider and AuthenticationStore are the different strategies. The code can be found [here](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-b77a1417c9044688a9b8aa1726737369564cf4c81e407997c1d9e8042375d39bR7)
+
+![Facade Example](assets/software-architecture/facade-example.png)
 
 
 ## Potential Libraries

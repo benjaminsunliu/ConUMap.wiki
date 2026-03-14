@@ -107,9 +107,10 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. There's no private constructor or `getInstance()` method required since the module cache handles it. 
 
 **Links**
- [PR](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-48946ea1e28c0e46086f4b5dbff98079b6f4dd69d82cb06da3c7eddc065813c6R6) and is pictured below.
+ [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
 
 **UML**
+![Singleton uml](/assets/software-architecture/Singleton.drawio.png)
 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: 
 The Facade pattern was implemented to streamline how the CalendarScreen handles authentication. Instead of having the component directly control the `AuthContextProvider` or `AuthenticationStore` components, that logic is hidden behind a module interface exposed through `use-login.ts` modules. This file acts as the Facade, providing three focused methods: `useIsLoggedIn`, `useLogin`, and `useLogout`.
@@ -125,7 +126,7 @@ The Facade pattern was implemented to streamline how the CalendarScreen handles 
 
 **UML**
 
-![facade uml](assets/software-architecture/Facade.drawio.png)
+![Facade uml](/assets/software-architecture/Facade.drawio.png)
 
 
 

@@ -98,13 +98,13 @@ The catalogs blocks found in the domain model are a way to represent a faster in
 
 As can be seen in the class diagram,the Transportation interface shows an example of abstraction and polymorphism that allows various different transport types while allowing the sharing of common behaviour. Components like the LoginManager and TransportManager serve the role of coordinators for application state. Most state updates between components are handled through React's state management and hooks, which follows  similar principles to the Observer pattern by allowing components to respond automatically to changes in application state.
 
-## Our Design Patterns
+## Design Patterns
 
 
 
 **[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton pattern is used so that only one instance of the authentication store exists across the entire app. Rather than instantiating `AuthenticationStore` every time it's needed, a single instance is created and exported as `AuthStore` from `AuthenticationStore.ts`, and every file that needs it imports that same object.
 
-Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. There's no private constructor or `getInstance()` method required since the module cache handles it. 
+Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. Unlike traditional Java applications, there's no private constructor or `getInstance()` method required since the module cache handles it.
 
 An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both imports `AuthStore` from `AuthenticationStore.ts`. When `useIsLoggedIn` is called, it calls `AuthStore.getLoggedInData()`. Because `AuthStore` is a Singleton, this is guaranteed to be the same instance that `AuthContextProvider` uses to save and clear login data.
 

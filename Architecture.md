@@ -100,8 +100,6 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 
 ## Design Patterns
 
-
-
 **[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton pattern is used so that only one instance of the authentication store exists across the entire app. Rather than instantiating `AuthenticationStore` every time it's needed, a single instance is created and exported as `AuthStore` from `AuthenticationStore.ts`, and every file that needs it imports that same object.
 
 Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. Unlike traditional Java applications, there's no private constructor or `getInstance()` method required since the module cache handles it.
@@ -110,13 +108,13 @@ An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both 
 
 **Links**
 
-- [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
-- Example Usage
+- [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23) (Lines 6-23)
+- Example Uses:
 
-  - [Import in use-login.ts](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/hooks/use-login.ts#L2-L8)
-  - [Import in AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/components/authentication/AuthContextProvider.tsx#L1)
-  - [Usage in use-login.ts](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/hooks/use-login.ts#L16)
-  - [Usage in AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/components/authentication/AuthContextProvider.tsx#L22)
+  - [Import in use-login.ts](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/hooks/use-login.ts#L2-L8) (Lines 2-8)
+  - [Import in AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/components/authentication/AuthContextProvider.tsx#L1) (Line 1)
+  - [Usage in use-login.ts](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/hooks/use-login.ts#L16) (Line 16)
+  - [Usage in AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/components/authentication/AuthContextProvider.tsx#L22) (Line 22)
 
 **UML**
 

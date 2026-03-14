@@ -162,7 +162,7 @@
     <td>Redistribution of Building Data</td>
     <td>Merge different building information and divide buildings into files</td>
     <td>
-      Extraction of data merge logic to a script: <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-6dc4d7d314d4b2eb123c3c9df370aa0224e2b80416dd43a6a1eb0367e1823632R21">Addition</a>, <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-c364cd27c8b468a3875bda1341ed1e2e9c7856649f05b42b46a31a6a160f5c3cL4">Removal</a>. <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0">New data under <code>data/buildings/&lt;building_code&gt;.json</code></a>
+      Extraction of data merge logic to a script: <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-7628e13ae7d12116760e5cf33696d79d4e864b8b0cf3c43f9ac1ce35a051cb4dR64">Addition</a>, <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-c364cd27c8b468a3875bda1341ed1e2e9c7856649f05b42b46a31a6a160f5c3cL4">Removal</a>. <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0">New data under <code>data/buildings/&lt;building_code&gt;.json</code></a>
     </td>
   </tr>
   <tr>

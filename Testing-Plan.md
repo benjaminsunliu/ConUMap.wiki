@@ -17,7 +17,7 @@ The total number of tests is shown below.
 <img width="289" height="77" alt="Screenshot 2026-02-09 at 2 37 24 PM" src="https://github.com/user-attachments/assets/ace8620a-06ce-498c-8650-355e6b9267f4" />
 
 ## Sprint 3
-We continued using jest with typescript for our unit testing:
+We continued using Jest with Typescript for our unit testing. Testing was expanded to cover the components:
 * **BuildingSelection** - Allows the user to enter a start and end location for navigation
 * **HighlightUserBuilding** - Testing the specific functionality that highlight the building the user is currently in
 * **GetBuildingPolygons** - Tests a utility functions that queries our data to get the outlines of buildings

@@ -15,6 +15,7 @@ Research on possible user disabilities and ways to create an accommodating UI an
 
 Our UI team constantly keeps evolving our design and leaves all of the progression and design history visible. Due to the free-tier collaborative version of Figma we are using, we are limited to a maximum of 5 pages, which we have divided into features and overall PO feedback (because of this limitation, Features 4 and 5 share the same page). Some elements of the design become deprecated and are marked accordingly, following this is a Refactoring section illustrating the design replacing the deprecated one.
 
+## Mockups each Sprint 
 
 | Sprint | Link to Figma + info |
 | ------------- | ------------- |

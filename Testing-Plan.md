@@ -27,7 +27,7 @@ The total number of tests is shown below:
 <img src="./assets/testing/sprint3-total-tests.png" height="77"/>
 
 ## Sprint 4
-We added jest unit tests alongside our new features for navigation:
+The unit tests we added matched the components used in the newly-implemented features this sprint. They were:
 - **building-info-popup.tsx** - Popup showing building, info. Functionalities to set building as start and destination were added and tested
 - **building-selection.tsx** - Building selection for navigation were added and tested
 - **routes-info-popup.tsx** - Navigation popup for directions of different modes was added and tested

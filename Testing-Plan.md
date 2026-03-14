@@ -2,7 +2,7 @@
 
 We will provide the description of unit testing activities and the testing report on a sprint-by-sprint basis to maintain a timeline of how testing has evolved over the course of development.
 
-## Sprint 1 & 2
+## Sprints 1 & 2
 Unit testing was conducted using Jest. The tests cover the main interactive components of the app:
 * **MapViewer** - renders the map, markers, clusters and polygons and also handles interactions like pressing and dragging the map.
 * **LocationModal** - displayed when the location settings are not enabled

@@ -63,7 +63,7 @@
       <td>Changed tests to adopt the <a href="https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/#the-pattern" target="_blank">Arrange Act Assert pattern</a> for unit tests</td>
       <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR22">Change</a>, Example:
       <ul>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR17-R20">Arrange</a></li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR8-R10">Arrange</a></li>
         <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR22">Act</a></li>
         <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR24">Assert</a></li>
       </ul>

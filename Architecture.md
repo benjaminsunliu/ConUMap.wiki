@@ -110,6 +110,7 @@ Singletons work slightly differntly in JavaScript/TypeScript than traditional OO
  [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
 
 **UML**
+
 ![Singleton uml](assets/software-architecture/Singleton.drawio.png)
 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: 

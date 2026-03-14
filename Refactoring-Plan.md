@@ -35,7 +35,7 @@
       <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/138b89a96c4373e67dbce65517d103535b3034e8#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L2">Change</a></td>
     </tr>
     <tr>
-      <td>Change value to reference</td>
+      <td>Extracted value to common color pallete</td>
       <td>To unify styles across our app so changes only need to be made in a single location</td>
       <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/39d6f4442bb655be402f5f3b0c67d474bf3b318d#diff-e266bec56ac932c8c0a110dbe572b7552bf0ca146d5033572074018d1b61033a">Extraction</a> & <a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/39d6f4442bb655be402f5f3b0c67d474bf3b318d#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L33-L40">Removal</a></td>
     </tr>
@@ -63,7 +63,7 @@
       <td>Changed tests to adopt the <a href="https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/#the-pattern" target="_blank">Arrange Act Assert pattern</a> for unit tests</td>
       <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR22">Change</a>, Example:
       <ul>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR17-R20">Arrange</a></li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR8-R10">Arrange</a></li>
         <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR22">Act</a></li>
         <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/81/changes/0c894c216caa824e9e7c03b0a1e5a97337bfbc54#diff-39ea860face432d7f577e6b427dd59a75472b530781b74142e89f5526d1e9e5dR24">Assert</a></li>
       </ul>

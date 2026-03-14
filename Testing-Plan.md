@@ -220,26 +220,26 @@ Students from Canadian universities (Concordia, UofT, etc) of different genders 
 
 <img width="458" height="49" alt="image" src="https://github.com/user-attachments/assets/0280620b-9684-46c5-a64b-c4eaa92cf10c" />
 
-This one is the rigorous part of our Usability Testing endeavors. Selected users from the first wave of tests will be scheduled for moderated tests in which they will be tasked with specific tasks to perform. The moderator will be taking note of how well the user performs the tasks independently as well as any remarks and observations.
+This one is the rigorous part of our Usability Testing endeavors. Selected users from the first wave of tests will be scheduled for moderated tests in which they will be tasked with specific tasks to perform. The moderator will be taking note of how well the user performs the tasks independently as well as any remarks and observations. Multiple metrics will be analyzed such as heatmaps, error-rates, etc. It will be equally possible, to use the Maze platform in parallel to the tools used for the Second Wave due to project requirements-- this will also help us go into depth with our analysis and gain more insights on static UI designs as users may be focused with functionalities and tasks during the active guerilla tests we plan to conduct.
 
 Later, all data will be mapped into Miro and analyzed for analytics.
-Some tasks the users will be prompted to perform will be as follows:
-Switch from the Loyola campus to the SGW campus
-Find the Hall Building
-View the Hall Building opening hours
-Get directions to the Hall building
-Select the walking navigation option
-Select the Concordia Shuttle navigation option
-Select the Accessibility Navigation parameter
-Start the navigation
+Some tasks the users will be prompted to perform will be as follows:<br>
+* Switch from the Loyola campus to the SGW campus
+* Find the Hall Building
+* View the Hall Building opening hours
+* Get directions to the Hall building
+* Select the walking navigation option
+* Select the Concordia Shuttle navigation option
+* Select the Accessibility Navigation parameter
+* Start the navigation
 
-Open the Class Schedule in the app
-View the directions to your next class
+* Open the Class Schedule in the app
+* View the directions to your next class
 
-Search for the following classroom: MB 3.210
-View navigation routes
-Select the Bus navigation option
-Start the classroom navigation
+* Search for the following classroom: MB 3.210
+* View navigation routes
+* Select the Bus navigation option
+* Start the classroom navigation
 *at this stage, the moderator will follow the user and observe how they use the app to navigate indoors and outdoors
 
 ### User Group Characteristics- 2nd Wave of testing

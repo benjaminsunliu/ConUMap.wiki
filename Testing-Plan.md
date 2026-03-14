@@ -172,22 +172,22 @@ During our last PO meeting, our Product Owner encouraged us to look into Online 
 * **Lyssna**
 <img width="702" height="306" alt="image" src="https://github.com/user-attachments/assets/932a3300-959e-4dd8-8850-8971bf1275db" />
 Lyssna is a popular usability testing tool used by startups. It supports moderated online usability testing. Besides Testing, it has a Recruitment feature, where testers are found and recruited on the site.
-<img width="649" height="262" alt="image" src="https://github.com/user-attachments/assets/f3a0c020-297d-46d1-81eb-35ba437d1c52" />
-<img width="672" height="593" alt="image" src="https://github.com/user-attachments/assets/5d0b108f-b21e-4018-84f1-4a8ff2163c9f" />
+<img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/f3a0c020-297d-46d1-81eb-35ba437d1c52" />
+<img width="336" height="296" alt="image" src="https://github.com/user-attachments/assets/5d0b108f-b21e-4018-84f1-4a8ff2163c9f" />
 
 * **Maze**
 <img width="80" height="34" alt="image" src="https://github.com/user-attachments/assets/3d1ae9d7-32b9-49cb-b0e4-f55c638f070e" />
 <img width="592" height="465" alt="image" src="https://github.com/user-attachments/assets/3b72280e-a3fd-4601-95d3-2f0aafcc69ac" />
 Maze is another Research and Usability Platform, which, unlike Lyssna, provides services up-to-date with current technologies— namely with its Maze AI service. Similar to the previous platform, a free tier is indeed offered, yet it is even more restricted and doesn’t allow moderated usability testing (the latter is only available for Enterprise plans). One of its best marketed points is that it’s a rapid testing platform which supports various UI&UX tools such as Figma, Adobe, etc and provides Maze Experiments, survey-styled follow-ups created with the platform’s Maze AI.
 
-<img width="638" height="293" alt="image" src="https://github.com/user-attachments/assets/2d466132-13cb-4ad9-8a65-e2bdaca6da89" />
-<img width="657" height="389" alt="image" src="https://github.com/user-attachments/assets/92c66a0a-be64-407b-a8a9-a2f5e8d4a134" />
+<img width="319" height="146" alt="image" src="https://github.com/user-attachments/assets/2d466132-13cb-4ad9-8a65-e2bdaca6da89" />
+<img width="328" height="194" alt="image" src="https://github.com/user-attachments/assets/92c66a0a-be64-407b-a8a9-a2f5e8d4a134" />
 
 * **UseBerry**
 <img width="540" height="307" alt="image" src="https://github.com/user-attachments/assets/efc75753-14de-483d-b96a-2ef37632bed8" />
 UseBerry is a platform similar to Lyssna. A main difference it has is that it offers mostly unmoderated testing. Besides testing, the platform offers Five-Second-Tests, tests that last five seconds in order to better assess the tested product's visual clarity and the user’s intuition in using it.
-<img width="642" height="196" alt="image" src="https://github.com/user-attachments/assets/f1fbaa65-333f-48a0-9e7a-9d410a93206c" />
-<img width="650" height="228" alt="image" src="https://github.com/user-attachments/assets/e753a496-38f8-4d91-93a1-5623e643b093" />
+<img width="320" height="98" alt="image" src="https://github.com/user-attachments/assets/f1fbaa65-333f-48a0-9e7a-9d410a93206c" />
+<img width="325" height="114" alt="image" src="https://github.com/user-attachments/assets/e753a496-38f8-4d91-93a1-5623e643b093" />
 
 Conclusion:
 Due to the nature of our product, that is, it being a campus navigation app, purely relying on a Figma clickable prototype for usability testing will not be truly representative of the experience and frustrations our users might experience while using ConUMaps.
@@ -202,9 +202,10 @@ We will be performing Usability Tests in two waves: Exploratory Usability Testin
 
 ## Planning
 
-We have the privilege to have access to @Hack CTF’s participant base of 1000 students from various universities across all provinces. Testing with such a user base is really interesting since the competition participants are required to navigate from one campus building to another, and some, not knowing how to navigate, could greatly benefit by using ConUMaps, actually testing it in real time to reach a goal. Missing out on such an opportunity would be disappointing. This is why we plan on having two separate sets of usability tests.
+We have the privilege to have access to @Hack CTF’s participant base of 1008 students from various universities across all provinces. Testing with such a user base is really interesting since the competition participants are required to navigate from one campus building to another, and some, not knowing how to navigate, could greatly benefit by using ConUMaps, actually testing it in real time to reach a goal. Missing out on such an opportunity would be disappointing. This is why we plan on having two separate sets of usability tests.<br><img width="625" height="347" alt="image" src="https://github.com/user-attachments/assets/3255c969-9594-40b1-8966-29fdc1df4a9d" /> <br><br>
 
-<img width="662" height="64" alt="image" src="https://github.com/user-attachments/assets/014281f7-5276-4e6c-b353-ddf73746484a" />
+
+<img width="662" height="64" alt="image" src="https://github.com/user-attachments/assets/014281f7-5276-4e6c-b353-ddf73746484a" /><br>
 The following will be a semi-moderated usability test conducted during the @Hack CTF competition. Users will be encouraged to download ExpoGo, scan the QR code, and explore the app. They will be prompted for feedback on the layout and design, and will be encouraged to use it during the event. Each user will have to fill out a survey about their experience and will be given an email to reach out to if they notice any bugs.
 This preliminary usability testing will help us gather insight and help us improve and prepare our app for the full, thorough usability testing (2nd Wave).
 
@@ -251,6 +252,13 @@ For this stage of testing, a small sample of Concordia students (survey responde
 
 ### Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment)  *testing will happen in person
 
+## Test results- First Wave of Usability Testing
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+## Analysis and actions- First Wave of Usability Testing
+TBC
+*Analyze the reports and explain the actions you will take for UI improvements.
+In Release #3, include pull requests implementing the actions for UI improvements.*
 
 ## Test results
 TBC

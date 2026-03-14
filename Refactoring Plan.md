@@ -82,7 +82,7 @@
     <tr>
       <td>Remove Duplicate Code</td>
       <td>Replaced code that duplicated a function in the same file</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/98/changes/93c3836dbb5f9a93bc9cc46e61947d9013170062#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R39">Change</a> & <a href="https://github.com/benjaminsunliu/ConUMap/pull/98/changes/fff7918a574af573ab14390c25c4eccf67a972dd#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3L73-L77">Existing Code</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/98/changes/fff7918a574af573ab14390c25c4eccf67a972dd#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3L250-R250">Change</a> & <a href="https://github.com/benjaminsunliu/ConUMap/blob/fff7918a574af573ab14390c25c4eccf67a972dd/components/map/map-viewer.tsx#L73-L77">Existing Code</a></td>
     </tr>
     <tr>
       <td>Improve Performance</td>
@@ -116,7 +116,7 @@
     <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L148-R150">Change</a></td>
   </tr>
   <tr>
-    <td>Encapsulate Variable</td>
+    <td>Restrict Modification Permissions to Component Props</td>
     <td>Added readonly to component props to prevent unintended mutation and improve code safety</td>
     <td>
       <ul>
@@ -128,7 +128,7 @@
     </td>
   </tr>
   <tr>
-    <td>Replace Primitive with Object</td>
+    <td>Incomplete Library Type Definition</td>
     <td>Added type declarations for previously untyped modules to improve type safety and maintainability</td>
     <td>
       <ul>
@@ -141,14 +141,14 @@
     <td>Remove Dead Code</td>
     <td>Removed an unnecessary theme provider wrapper to simplify component hierarchy</td>
     <td>
-      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967">Change</a> &
+      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#diff-a297596ca5a79abd3db7509592a07106f1c27c02ee55895a4dee8bcce9f7da57L17">Change</a> &
       <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#r2875183163">Justification</a>
     </td>
   </tr>
   <tr>
-    <td>Substitute Algorithm</td>
-    <td>Simplified the useTheme hook implementation to reduce unnecessary abstraction</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-28c290fe06385671440d3138fcf3bfded7a7ebdaa920cb1e972db256fa2e8ebcL16">Change</a></td>
+    <td>Moving Logic</td>
+    <td>Simplified the useTheme hook implementation to reduce unnecessary usage of <code>?? "light"</code> in multiple places</td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-501fc4d7c71de5e2fc8392c3a7bc5f5edf7c806919b8174acd383d0ee7576086L1-R6">Wrap useColorScheme</a> to simplify code such as <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L23-R23">this</a></td>
   </tr>
   <tr>
     <td>Replace Magic Number with Symbolic Constant</td>
@@ -171,15 +171,15 @@
     <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/files#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL258-L289">Removal due to addressed</a> : <a href="https://github.com/benjaminsunliu/ConUMap/pull/100#discussion_r2814141129">comment</a></td>
   </tr>
   <tr>
-    <td>Substitute Algorithm</td>
-    <td>Refactor building filter to add prioritization for current building</td>
+    <td>Logic Extraction</td>
+    <td>Extract current building prioritization of current building logic</td>
     <td>
-    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R71">Change</a> |
-    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R22">Logic</a>
+    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes/6a2c6d513a5e742dc45e2c4e77dcf8bfdbed8a17#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L49-L58">Removal</a> |
+    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes/6a2c6d513a5e742dc45e2c4e77dcf8bfdbed8a17#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R22-R38">Extraction</a>
     </td>
   </tr>
   <tr>
-    <td>Extract Class</td>
+    <td>Move definition</td>
     <td>Extracted popup to create a generic popup component to be able to reuse</td>
     <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR23">Change</a> & Usages Examples:
     <ul>

@@ -82,7 +82,7 @@
     <tr>
       <td>Remove Duplicate Code</td>
       <td>Replaced code that duplicated a function in the same file</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/98/changes/93c3836dbb5f9a93bc9cc46e61947d9013170062#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R39">Change</a> & <a href="https://github.com/benjaminsunliu/ConUMap/pull/98/changes/fff7918a574af573ab14390c25c4eccf67a972dd#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3L73-L77">Existing Code</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/98/changes/fff7918a574af573ab14390c25c4eccf67a972dd#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3L250-R250">Change</a> & <a href="https://github.com/benjaminsunliu/ConUMap/blob/fff7918a574af573ab14390c25c4eccf67a972dd/components/map/map-viewer.tsx#L73-L77">Existing Code</a></td>
     </tr>
     <tr>
       <td>Improve Performance</td>

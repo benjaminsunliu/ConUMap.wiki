@@ -141,7 +141,7 @@
     <td>Remove Dead Code</td>
     <td>Removed an unnecessary theme provider wrapper to simplify component hierarchy</td>
     <td>
-      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967">Change</a> &
+      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#diff-a297596ca5a79abd3db7509592a07106f1c27c02ee55895a4dee8bcce9f7da57L17">Change</a> &
       <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#r2875183163">Justification</a>
     </td>
   </tr>

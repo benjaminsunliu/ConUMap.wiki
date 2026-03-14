@@ -41,6 +41,8 @@ The total number of tests is shown below:
 
 # Test Code Coverage
 
+As above, the code coverage report is delivered sprint-by-sprint.
+
 ## Sprint 1 & 2
 
 **Line coverage:**

@@ -201,7 +201,7 @@
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed unused imports</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-259219dd39aaa2b263cbec1d4dd69fee0d75bd65a305ef07bcbd3dc25340bb09L3">Change</a></td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes/1347858bde4d0e999c9eb1da97a1c96fb69bc26c#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L6">Change</a></td>
   </tr>
 </tbody>
 </table>

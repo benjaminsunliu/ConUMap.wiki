@@ -110,7 +110,7 @@ Singletons work slightly differntly in JavaScript/TypeScript than traditional OO
  [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
 
 **UML**
-![Singleton uml](/assets/software-architecture/Singleton.drawio.png)
+![Singleton uml](assets/software-architecture/Singleton.drawio.png)
 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: 
 The Facade pattern was implemented to streamline how the CalendarScreen handles authentication. Instead of having the component directly control the `AuthContextProvider` or `AuthenticationStore` components, that logic is hidden behind a module interface exposed through `use-login.ts` modules. This file acts as the Facade, providing three focused methods: `useIsLoggedIn`, `useLogin`, and `useLogout`.
@@ -126,7 +126,7 @@ The Facade pattern was implemented to streamline how the CalendarScreen handles 
 
 **UML**
 
-![Facade uml](/assets/software-architecture/Facade.drawio.png)
+![Facade uml](assets/software-architecture/Facade.drawio.png)
 
 
 

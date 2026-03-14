@@ -101,8 +101,15 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 ## Our Design Patterns
 
 
-**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which ensure that future import and use of the exported function. An AuthenticationStore class which is an implementation of the classic Singleton Pattern. The code can be found on this [PR](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-48946ea1e28c0e46086f4b5dbff98079b6f4dd69d82cb06da3c7eddc065813c6R6) and is pictured below.
-![Singleton Example](assets/software-architecture/singleton-example.png)
+
+**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton pattern is used so that only one instance of the authentication store exists across the entire app. Rather than instantiating `AuthenticationStore` every time it's needed, a single instance is created and exported as `AuthStore` from `AuthenticationStore.ts`, and every file that needs it imports that same object.
+
+Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. There's no private constructor or `getInstance()` method required since the module cache handles it. 
+
+**Links**
+ [PR](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-48946ea1e28c0e46086f4b5dbff98079b6f4dd69d82cb06da3c7eddc065813c6R6) and is pictured below.
+
+**UML**
 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: 
 The Facade pattern was implemented to streamline how the CalendarScreen handles authentication. Instead of having the component directly control the `AuthContextProvider` or `AuthenticationStore` components, that logic is hidden behind a module interface exposed through `use-login.ts` modules. This file acts as the Facade, providing three focused methods: `useIsLoggedIn`, `useLogin`, and `useLogout`.

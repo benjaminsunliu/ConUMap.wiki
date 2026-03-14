@@ -106,11 +106,17 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 
 Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. There's no private constructor or `getInstance()` method required since the module cache handles it. 
 
+An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both imports `AuthStore` from `AuthenticationStore.ts`. When `useIsLoggedIn` runs on mount, it calls `AuthStore.getLoggedInData()`. Because `AuthStore` is a Singleton, this is guaranteed to be the same instance that `AuthContextProvider` uses to save and clear login data.
+
 **Links**
 
 - [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
-- [Import of instance in Login Module](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/hooks/use-login.ts#L2)
-- [Usage in Login Module](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/hooks/use-login.ts#L16)
+- Example Usage
+
+  - [Import in use-login.ts](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/hooks/use-login.ts#L2-L8)
+  - [Import in AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/components/authentication/AuthContextProvider.tsx#L1)
+  - [Usage in use-login.ts](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/hooks/use-login.ts#L16)
+  - [Usage in AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/f24f352ca22148e6a4341bc2f902a9bd13bdc736/components/authentication/AuthContextProvider.tsx#L22)
 
 **UML**
 

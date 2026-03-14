@@ -123,27 +123,24 @@ An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: 
 The Facade pattern was implemented to streamline how the CalendarScreen handles authentication. Instead of having the component directly control the `AuthContextProvider` or `AuthenticationStore` components, that logic is hidden behind a module interface exposed through `use-login.ts` modules. This file acts as the Facade, providing three focused methods: `useIsLoggedIn`, `useLogin`, and `useLogout`.
 
-`AuthContextProvider.tsx` manages the authentication state using React context, showing either a `LoggedInContext` or LoggedOutContext depending on session state. `AuthenticationStore.ts` handles persistence with the use of Expo's `SecureS`tore with `getLoggedInData`, `setLoggedInData`, and `clearLogin`. The Facade uses these two components internally and exposes the results across the three methods, each extracting only its relevant information. From the point of view of the client, authentication is a simple module interface of three clean methods with no awareness of context providers, secure storage, or the types the subsystem uses internally.
+`AuthContextProvider.tsx` manages the authentication state using React context, showing either a `LoggedInContext` or LoggedOutContext depending on session state. `AuthenticationStore.ts` handles persistence with the use of Expo's `SecureStore` with `getLoggedInData`, `setLoggedInData`, and `clearLogin`. The Facade uses these two components internally and exposes the results across the three methods, each extracting only its relevant information. From the client's point of view, authentication is a simple module interface of three clean methods with no awareness of context providers, secure storage, or the types the subsystem uses internally.
 
 **Links**
 
-- [AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/components/authentication/AuthContextProvider.tsx#L18-L50)
-- [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
-- [Login Module with 3 hooks](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/hooks/use-login.ts#L7-L53)
-- [Implementation of Facade hooks in Calendar](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/app/(tabs)/calendar.tsx#L11-L13)
+- [AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/components/authentication/AuthContextProvider.tsx#L18-L50) (Lines 18-50)
+- [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23) (Lines 6-23)
+- [Login Module with 3 hooks](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/hooks/use-login.ts#L7-L53) (Lines 7-53)
+- [Implementation of Facade hooks in Calendar](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/app/(tabs)/calendar.tsx#L11-L13) (Lines 11-13)
 
 **UML**
 
 ![Facade uml](assets/software-architecture/Facade.drawio.png)
 
-
-
-
 ## Potential Libraries
 
 - Storage:
-  - [react-native-mmkv](https://github.com/mrousavy/react-native-mmkv?tab=readme-ov-file) great and fast
-  - [react-native-storage](https://react-native-async-storage.github.io/3.0-next/) good but not fast
+  - [react-native-mmkv](https://github.com/mrousavy/react-native-mmkv?tab=readme-ov-file) (Great and fast)
+  - [react-native-storage](https://react-native-async-storage.github.io/3.0-next/) (Good, but not fast)
 - Gestures:
   - [RN Gesture Handler ](https://docs.swmansion.com/react-native-gesture-handler/)
 - Accesibility:

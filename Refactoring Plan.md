@@ -194,7 +194,7 @@
     <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L287">Removal</a> due to extraction to <a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR114">General Info Popup</a></td>
   </tr>
   <tr>
-    <td>Extract Class</td>
+    <td>Extract Type</td>
     <td>Extracted type definition to seperate file</td>
     <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10">Change</a></td>
   </tr>

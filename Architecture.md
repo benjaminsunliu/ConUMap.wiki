@@ -19,7 +19,7 @@ The most popular three layered architectures are
 
 ### What we will aim for
 
-We will use the three-layered approach (View, Logic, Data) for our mobile application and map it specifically to our needs. More specifically, we will take inspiration from the style of the three-layered approach and adapt it to our react needs using [this article](https://medium.com/@tusharkumar27864/learn-clean-code-architecture-for-react-native-projects-c0d2dd720dfe) and [this article](https://itnext.io/the-evolution-of-a-react-application-a28c14496473) as our main inspirations.
+We will use the three-layered approach (View, Logic, Data) for our mobile application and map it specifically to our needs. We will be using [this article](https://medium.com/@tusharkumar27864/learn-clean-code-architecture-for-react-native-projects-c0d2dd720dfe) and [this article](https://itnext.io/the-evolution-of-a-react-application-a28c14496473) as our main source of inspiration for adapting this architecture to our app.
 
 #### Structure
 

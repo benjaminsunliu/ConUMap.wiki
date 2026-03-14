@@ -106,7 +106,7 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 
 Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. There's no private constructor or `getInstance()` method required since the module cache handles it. 
 
-An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both imports `AuthStore` from `AuthenticationStore.ts`. When `useIsLoggedIn` runs on mount, it calls `AuthStore.getLoggedInData()`. Because `AuthStore` is a Singleton, this is guaranteed to be the same instance that `AuthContextProvider` uses to save and clear login data.
+An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both imports `AuthStore` from `AuthenticationStore.ts`. When `useIsLoggedIn` is called, it calls `AuthStore.getLoggedInData()`. Because `AuthStore` is a Singleton, this is guaranteed to be the same instance that `AuthContextProvider` uses to save and clear login data.
 
 **Links**
 

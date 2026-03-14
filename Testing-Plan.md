@@ -24,6 +24,19 @@ The total number of tests is shown below:
 
 <img src="./assets/testing/sprint3-total-tests.png" height="77"/>
 
+## Sprint 4
+We added jest unit tests alongside our new features for navigation:
+- **building-info-popup.tsx** - Popup showing building, info. Functionalities to set building as start and destination were added and tested
+- **building-selection.tsx** - Building selection for navigation were added and tested
+- **routes-info-popup.tsx** - Navigation popup for directions of different modes was added and tested
+- **decodePolyline.ts** - Polyline decoding was added to display the line on the map
+- **directions.ts** - Use Google Routes API V2 to get directions
+- **map-viewer.tsx** - Many functionalities relating to map start and destination markers, mode change nodes and polyline were added and tested
+
+The total number of tests is shown below:
+
+<img width="268" height="87" alt="image" src="https://github.com/user-attachments/assets/51e80222-6cc7-49a0-af6b-55d83d4bab62" />
+
 # Test Code Coverage
 
 ## Sprint 1 & 2
@@ -45,6 +58,25 @@ The total number of tests is shown below:
 Coverage Report:
 
 <img src="./assets/testing/sprint3-coverage-report.png" />
+
+## Sprint 4
+
+Coverage Report:
+
+<img width="1018" height="577" alt="image" src="https://github.com/user-attachments/assets/ea3cfbc5-2423-4150-9b70-9d1505cd21e6" />
+
+<img width="798" height="111" alt="image" src="https://github.com/user-attachments/assets/5a1c8a57-d9d8-4300-bc57-957e3d9bc18b" />
+
+<img width="704" height="230" alt="image" src="https://github.com/user-attachments/assets/ac8ac0c5-8407-468d-b7c8-f80d30ef5750" />
+
+- Statement Coverage: 94.38%
+- Branch Coverage: 83.8%
+- Function Coverage: 94.73%
+- Line Coverage: 94.6%
+- Total Number of Unit Tests: 173
+
+
+Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and external integrations
 
 # Acceptance Testing
 
@@ -83,6 +115,22 @@ This link shows all issues that:
 
 End-to-end testing was conducted using Maestro. The user acceptance flow and acceptance criteria are defined in the corresponding Acceptance Test issues. The recordings below show the execution of our end-to-end tests.
 
+## Running Maestro Tests / Automation Research
+We have explored the following methods for running maestro tests:
+- Run Maestro locally on a developer machine:
+>This is the simplest way of running the maestro tests. A developer runs the React Native app on an emulator or simulator and executes Maestro flows with the CLI. It is useful for initial experimentation, debugging and acceptable for our current requirements of just uploading videos of the tests, but it is not automated at the team level yet.
+
+- Run Maestro CLI inside GitHub Actions
+>This is a more realistic next step if we want CI automation without adopting cloud infrastructure right away. In this setup, GitHub Actions would build the app, boot an emulator or simulator, then run maestro test as part of the pipeline and upload artifacts. This keeps everything inside our existing CI, but it also means that we have to manage device setup and the extra complexity that comes with mobile runners. Currently we have not found an acceptable way to do this.
+
+[Maestro Workflows](https://github.com/mobile-dev-inc/Maestro/tree/main/.github/workflows)
+
+[Maestro CLI](https://docs.maestro.dev/maestro-cli)
+
+- Use GitHub Actions to trigger Maestro Cloud
+> A simpler option to automate our maestro tests would be to use Maestro Cloud. The workflow would still build the React Native app in GitHub Actions, but instead of running tests on self-managed emulators, it would upload the app and flows to Maestro Cloud for execution. The problem with this is that it seems to be paid. However, there is a free trial option that we can try just to show the automation.
+
+[Maestro Cloud](https://maestro.dev/cloud)
 
 ## US1.01 Support both SGW and Loyola campus maps
 
@@ -109,6 +157,7 @@ https://github.com/user-attachments/assets/bf9c8f00-1019-44bf-9e1a-bc4da8ae42f8
 
 https://github.com/user-attachments/assets/1c142e8c-de9e-4945-99d1-8032fae4060e
 
+## US2.02 Use current building as start
 
 [AT2.02.01](https://github.com/benjaminsunliu/ConUMap/issues/93)
 
@@ -212,3 +261,36 @@ In Release #3 you will add the reports after your UI improvements and compare wi
 TBC
 *Analyze the reports and explain the actions you will take for UI improvements.
 In Release #3, include pull requests implementing the actions for UI improvements.*
+
+# Performance Testing
+Performance testing is used to evaluate the speed, responsiveness, and stability of the mobile application during user interactions such as building search, route generation, and navigation between campuses.
+
+Tools Researched
+
+* React Native Performance Monitor
+* React Developer Tools
+* Firebase Performance Monitoring
+
+### Selected Tools
+React Native Performance Monitor and React Developer Tools (Profiler)
+
+These tools were selected because they provide real-time monitoring of UI performance and component rendering behaviour during user interactions.
+### Metrics Evaluated
+* UI Frame Rate (FPS)
+
+  Measures the smoothness of UI updates and reflects the performance of both the JavaScript thread and UI thread.
+* React Component Rendering Time
+
+  Measured using the React DevTools Profiler to analyze how long components take to render during user interactions.
+* Layout and Passive Effects Execution Time
+
+  Evaluates the cost of layout updates and side effects during the rendering process.
+
+<img width="1077" height="544" alt="Screenshot 2026-03-08 at 8 02 34 PM" src="https://github.com/user-attachments/assets/236ac31e-fd6a-4e09-8204-348bb2c12412" />
+
+Building Selection Interaction
+* Render duration: 12.4ms
+* Layout effects duration: 0.1ms
+* Passive effects duration: 0.8ms
+
+These results indicate efficient component rendering and responsive UI performance.

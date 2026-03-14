@@ -112,8 +112,8 @@
   <tbody>
   <tr>
     <td>Replace Inline Code with Function Call</td>
-    <td>Replaced usage of replace with replaceAll when using the global regex flag to ensure correct global replacements</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R148">Change</a></td>
+    <td>Replaced usage of <code>replace</code> with <code>replaceAll</code> when using the global regex flag to ensure correct global replacements</td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L148-R150">Change</a></td>
   </tr>
   <tr>
     <td>Encapsulate Variable</td>

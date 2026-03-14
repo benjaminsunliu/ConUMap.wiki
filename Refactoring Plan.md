@@ -147,7 +147,7 @@
   </tr>
   <tr>
     <td>Moving Logic</td>
-    <td>Simplified the useTheme hook implementation to reduce unnecessary usage of <code>?? "light"</code> in multiple places</td>
+    <td>Simplified the useColorScheme hook implementation to reduce unnecessary usage of <code>?? "light"</code> in multiple places</td>
     <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-501fc4d7c71de5e2fc8392c3a7bc5f5edf7c806919b8174acd383d0ee7576086L1-R6">Wrap useColorScheme</a> to simplify code such as <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L23-R23">this</a></td>
   </tr>
   <tr>
@@ -201,7 +201,7 @@
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed unused imports</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-259219dd39aaa2b263cbec1d4dd69fee0d75bd65a305ef07bcbd3dc25340bb09L3">Change</a></td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes/1347858bde4d0e999c9eb1da97a1c96fb69bc26c#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L6">Change</a></td>
   </tr>
 </tbody>
 </table>

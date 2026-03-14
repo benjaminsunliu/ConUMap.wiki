@@ -100,34 +100,27 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 
 ## Our Design Patterns
 
-### Behavioral 
 
-
-**[Observer](https://refactoring.guru/design-patterns/observer)**:
-Observer patterns are prevalent in various areas of the code since it is built in to react with hooks like useState which encapsulates the same beahviour. This can be found in almost all components in the project.
-
-
-
-**[Strategy](https://refactoring.guru/design-patterns/strategy)**: The various different transportation methods each compose a unique strategy. With the Strategy pattern, we are able to switch out different strategies at runtime for showing routes.
-The example can be found in the following [PR](https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10).
-
-
-### Creational
-
-**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which means that subsequent imports won't return different data or functions. An example of this can be found in `map.ts` where the constant `CAMPUS_BUILDING` behaves as a. The code can be found in this [PR](https://github.com/benjaminsunliu/ConUMap/pull/100/changes#diff-7628e13ae7d12116760e5cf33696d79d4e864b8b0cf3c43f9ac1ce35a051cb4dR64).
-
-For a more traditional example there is the AuthenticationStore class which is an implementation of the classic Singleton Pattern. The code can be found on this [PR](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-48946ea1e28c0e46086f4b5dbff98079b6f4dd69d82cb06da3c7eddc065813c6R6) and is pictured below.
+**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton patterns lets us ensure that there is only a single instance of a class. This works slightly differently in javascript/typescript where the module system lets us create singleton without needing the traditional OOP methodology. The ES6 modules use a cache which ensure that future import and use of the exported function. An AuthenticationStore class which is an implementation of the classic Singleton Pattern. The code can be found on this [PR](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-48946ea1e28c0e46086f4b5dbff98079b6f4dd69d82cb06da3c7eddc065813c6R6) and is pictured below.
 ![Singleton Example](assets/software-architecture/singleton-example.png)
 
-### Structural
+**[Facade](https://refactoring.guru/design-patterns/facade)**: 
+The Facade pattern was implemented to streamline how the CalendarScreen handles authentication. Instead of having the component directly control the `AuthContextProvider` or `AuthenticationStore` components, that logic is hidden behind a module interface exposed through `use-login.ts` modules. This file acts as the Facade, providing three focused methods: `useIsLoggedIn`, `useLogin`, and `useLogout`.
 
-**[Composite](https://refactoring.guru/design-patterns/composite)**: The entiriry of React is an example of the Composite pattern since it uses hierarchical structure to manage the nesting of components. An exampleof this is the `map-viewer.ts` file which contains many UI components nested within each other as can be seen in this [PR](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/map-viewer.tsx).
+`AuthContextProvider.tsx` manages the authentication state using React context, showing either a `LoggedInContext` or LoggedOutContext depending on session state. `AuthenticationStore.ts` handles persistence with the use of Expo's `SecureS`tore with `getLoggedInData`, `setLoggedInData`, and `clearLogin`. The Facade uses these two components internally and exposes the results across the three methods, each extracting only its relevant information. From the point of view of the client, authentication is a simple module interface of three clean methods with no awareness of context providers, secure storage, or the types the subsystem uses internally.
 
-**[Facade](https://refactoring.guru/design-patterns/facade)**: We use the Facade design patern to obfuscates some more complex logic. For example, it was used in `fetchDirections()` which is a utils functions that returns the direction from Google depending on the transport method. it hides the HTTP request setup, the API response parsing and validation, the timeout management with AbortController and error handling and logging. The link to the PR can be found [here](https://github.com/benjaminsunliu/ConUMap/pull/124/changes#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR288).
+**Links**
 
-Another example is in the Calendar component where the login module serves as the interface while AuthContextProvider and AuthenticationStore are the different strategies. The code can be found [here](https://github.com/benjaminsunliu/ConUMap/pull/126/changes#diff-b77a1417c9044688a9b8aa1726737369564cf4c81e407997c1d9e8042375d39bR7)
+- [AuthContextProvider.tsx](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/components/authentication/AuthContextProvider.tsx#L18-L50)
+- [AuthenticationStore.ts](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/globals/AuthenticationStore.ts#L6-L23)
+- [Login Module with 3 hooks](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/hooks/use-login.ts#L7-L53)
+- [Implementation of Facade hooks in Calendar](https://github.com/benjaminsunliu/ConUMap/blob/26e242b793b6293e20f8fcfe6344bf7e585dea53/app/(tabs)/calendar.tsx#L11-L13)
 
-![Facade Example](assets/software-architecture/facade-example.png)
+**UML**
+
+![facade uml](assets/software-architecture/Facade.drawio.png)
+
+
 
 
 ## Potential Libraries
@@ -250,5 +243,3 @@ Cons:
 1. Rendering too many layers can cause the phone to heat up and/or lag.
 2. Google *might charge fees* if the app hits a very high number of map loads.
 3. Styling the map (like using "Dark Mode") requires a JSON style object that can be annoying to maintain.
-
-

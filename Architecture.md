@@ -105,7 +105,8 @@ As can be seen in the class diagram,the Transportation interface shows an exampl
 
 ## Design Patterns
 
-**[Singleton](https://refactoring.guru/design-patterns/singleton)**: The Singleton pattern is used so that only one instance of the authentication store exists across the entire app. Rather than instantiating `AuthenticationStore` every time it's needed, a single instance is created and exported as `AuthStore` from `AuthenticationStore.ts`, and every file that needs it imports that same object.
+**[Singleton](https://refactoring.guru/design-patterns/singleton)**: 
+The Singleton pattern is used so that only one instance of the authentication store exists across the entire app. Rather than instantiating `AuthenticationStore` every time it's needed, a single instance is created and exported as `AuthStore` from `AuthenticationStore.ts`, and every file that needs it imports that same object.
 
 Singletons work slightly differntly in JavaScript/TypeScript than traditional OOP. The ES6 (a Javascript specification that introduced modules) module system caches exports the first time they're imported, meaning that any future import of `AuthStore` gets the exact same instance back. Unlike traditional Java applications, there's no private constructor or `getInstance()` method required since the module cache handles it.
 
@@ -124,6 +125,23 @@ An example would be in `use-login.ts` and `AuthContextProvider.tsx`, which both 
 **UML**
 
 ![Singleton uml](assets/software-architecture/Singleton.drawio.png)
+
+**[Strategy](https://refactoring.guru/design-patterns/strategy)**:
+The Strategy pattern is used in `directions.ts` to encapsulate the route-fetching logic for each transportation mode into separate strategy classes. Instead of having one large function with conditionals for walking, transit, driving, bicycling, and shuttle, each mode is represented by its own class implementing the same `RouteStrategy` interface.
+
+The shared behavior for Google Routes API requests is placed in the abstract `GoogleRoutesStrategy` class. This base class handles the common logic such as building the request, calling the API, applying the field mask, handling timeouts, and normalizing the response. Concrete strategies like `WalkingRouteStrategy`, `TransitRouteStrategy`, `DrivingRouteStrategy`, and `BicyclingRouteStrategy` only define their specific travelMode. `ShuttleRouteStrategy` is separate because shuttle directions are not fetched from Google Routes API and are instead handled through the Concordia shuttle schedule.
+
+This makes the code easier to extend and maintain. If a new transportation mode is added later, a new strategy can be created without changing the main direction fetching logic. It also avoids large conditional blocks and keeps each transportation-specific behavior isolated.
+
+We are also using a [simple factory pattern](https://refactoring.guru/design-patterns/factory-comparison#:~:text=Simple%20factory%20pattern&text=describes%20a%20class%20that%20has,of%20the%20creational%20design%20patterns.) with `RouteStrategyFactory`, which acts as the selector for the correct strategy. When `fetchDirections` is called, it asks the factory for the strategy matching the requested `TransportationMode`, then delegates the work to that strategy’s `fetch()` method. This means the rest of the app does not need to know the implementation details of how each mode retrieves its routes.
+
+**Links**
+- [directions.ts Strategy Pattern Commit](https://github.com/benjaminsunliu/ConUMap/commit/6597180ddcc4412dad5b55a910e1c30c4c2953b5#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR377-R425) (Lines 291, 377-425)
+
+**UML**
+
+![Strategy UML](assets/software-architecture/strategyDirections.drawio.png)
+
 
 **[Facade](https://refactoring.guru/design-patterns/facade)**: 
 The Facade pattern was implemented to streamline how the CalendarScreen handles authentication. Instead of having the component directly control the `AuthContextProvider` or `AuthenticationStore` components, that logic is hidden behind a module interface exposed through `use-login.ts` modules. This file acts as the Facade, providing three focused methods: `useIsLoggedIn`, `useLogin`, and `useLogout`.

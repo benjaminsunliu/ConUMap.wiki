@@ -12,10 +12,15 @@ Most mobile applications use a [multi-layered approach](https://www.einfochips.c
 
 The most popular three layered architectures are
 
-- [model-view-viewmodel](https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm)
-  - Recommended by [android](https://developer.android.com/topic/architecture/recommendations#lifecycle)
-- [model-view-projection](https://learn.microsoft.com/en-us/archive/msdn-magazine/2006/august/design-patterns-model-view-presenter)
-- [model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+##### [model-view-viewmodel](https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm)
+This one is recommended by [android](https://developer.android.com/topic/architecture/recommendations#lifecycle) and really has the separation of concerns between components built into the architecture. However, it doesn't suit well with react because the "model" in react, which is the state, is directly embedded with the "view" component. We could separate everything into other hooks but react was built to have the logic of state right with the rendering of the state to have better understanding of how things are rendered.
+
+#### [model-view-projection](https://learn.microsoft.com/en-us/archive/msdn-magazine/2006/august/design-patterns-model-view-presenter)
+Similar to the model-view-viewmodel, it really separates the concerns between the components. Still, the separation between the model and the view using the presenter as a mediator is against the philosophy of react which wouldn't fit our needs.
+
+#### [model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+
+This architecture design really blends will with the philosophy of react because having the controller be all handled by hook functions would significantly separate the concerns of the rendering and the *how* a component behaves based on action. However, we still have a better option with the 3 layered approach.
 
 ### What we will aim for
 

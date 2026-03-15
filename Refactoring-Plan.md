@@ -12,7 +12,7 @@
     <tr>
       <td>Change value to reference</td>
       <td>To unify styles across our app so changes only need to be made in a single location</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/4bf5f4ef2e6d0d0f93f68f9f6055fa1e4b9e50df#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R6-R25">Change (Line 6)</a> & <a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/4bf5f4ef2e6d0d0f93f68f9f6055fa1e4b9e50df#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R24-R25">Usage (Line 24)</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/4bf5f4ef2e6d0d0f93f68f9f6055fa1e4b9e50df#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R6-R25">Change</a> (Line 6) & <a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/4bf5f4ef2e6d0d0f93f68f9f6055fa1e4b9e50df#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R24-R25">Usage</a> (Line 24)</td>
     </tr>
     <tr>
       <td>Rename Variable</td>

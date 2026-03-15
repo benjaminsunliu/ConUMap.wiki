@@ -267,6 +267,11 @@ Participants have been approached during @Hack's career fair. In total, 14 respo
 <img width="1195" height="786" alt="image" src="https://github.com/user-attachments/assets/d9dc4349-b8dc-4e7c-aee1-02795b959f24" /><br>
 <img width="1191" height="792" alt="image" src="https://github.com/user-attachments/assets/c6e4e2a1-3be1-427a-9e39-706412fcea13" /><br>
 <img width="1211" height="562" alt="image" src="https://github.com/user-attachments/assets/384045f7-2d4a-4997-b67f-298f17548bb1" /><br>
+<img width="1185" height="523" alt="image" src="https://github.com/user-attachments/assets/f025c1d8-73c1-4c25-8020-6c99701ea541" /> <br>
+<img width="1170" height="444" alt="image" src="https://github.com/user-attachments/assets/ccef380b-e6c9-48e2-856c-cd392347d6a6" /><br>
+<img width="1190" height="452" alt="image" src="https://github.com/user-attachments/assets/d3ec4c2b-e2fd-4d4c-85cf-1c8b229875f7" /><br>
+<img width="1177" height="451" alt="image" src="https://github.com/user-attachments/assets/93101404-68f9-4c8f-ae43-7a049bbad09e" /><br>
+<img width="1196" height="636" alt="image" src="https://github.com/user-attachments/assets/2f0d4ae1-fcff-463c-bc18-bd1de4363bfd" /><br>
 
 ## Analysis and actions- First Wave of Usability Testing
 As discussed above, 14 people have participated in the First Wave of Usability testing. This is a good sample size since not all participants will be contacted; indeed the survey is a Convenience-style survey where users can inform us of their interest to get involved in the second wave. More importantly, out of all participants from the First Wave, only Concordia Students who agree to be contacted will be brought in for the Second Wave of Tests. Later, in person meetings will be arranged to conduct the Second Wave with each selected participant. <br>

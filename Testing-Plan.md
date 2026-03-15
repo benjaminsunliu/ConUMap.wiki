@@ -140,7 +140,7 @@ We have explored the following methods for running maestro tests:
 
 [AT1.01.01](https://github.com/benjaminsunliu/ConUMap/issues/82)
 
-https://github.com/user-attachments/assets/ccb85178-019f-4cbe-bdab-2f33a5571aca
+https://github.com/user-attachments/assets/61062c39-e83c-4c4c-bf25-a2da05ce6d36
 
 ## US1.02 Distinguish campus buildings from city buildings
 

@@ -250,6 +250,10 @@ For this stage of testing, a small sample of Concordia students (survey responde
 
 ## Metrics
 *List the metrics that you will use along with a description/definition.*
+
+For the first wave of testing we will be collecting qualitative data about our application via a google forms survey.
+
+For the second wave of testing (which will be moderated) we will collect the following metrics:
 - Measure the time it takes for a user to find directions
 - Measure the amount of crashes and lags that happen while the user is navigating
 - Overall user satisfaction at each stage of the task at hand

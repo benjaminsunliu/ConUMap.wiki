@@ -9,6 +9,8 @@ Finally, create a chart showing the evolution of each metric over the Sprints._
 
 ## Birds Eye View
 
+This is an overview of all the quality metrics for the app, updated after each sprint.
+
 ### Official Documentation Size
 
 ![alt text](./assets/quality-measurements/image-1.png)

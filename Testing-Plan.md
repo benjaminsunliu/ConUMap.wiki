@@ -176,13 +176,13 @@ During our last PO meeting, our Product Owner encouraged us to look into Online 
 [1] ]B. Krawczyk, “Moderated usability testing: All you need to know - LogRocket Blog,” LogRocket Blog, Aug. 05, 2024. https://blog.logrocket.com/ux-design/moderated-usability-testing/ 
 
 * **Lyssna**
-<img width="702" height="306" alt="image" src="https://github.com/user-attachments/assets/932a3300-959e-4dd8-8850-8971bf1275db" /><br>
+<br><img width="702" height="306" alt="image" src="https://github.com/user-attachments/assets/932a3300-959e-4dd8-8850-8971bf1275db" /><br>
 Lyssna is a popular usability testing tool used by startups. It supports moderated online usability testing. Besides Testing, it has a Recruitment feature, where testers are found and recruited on the site.
 <br><img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/f3a0c020-297d-46d1-81eb-35ba437d1c52" /><br>
 <img width="336" height="296" alt="image" src="https://github.com/user-attachments/assets/5d0b108f-b21e-4018-84f1-4a8ff2163c9f" /><br>
 
 * **Maze**
-<img width="80" height="34" alt="image" src="https://github.com/user-attachments/assets/3d1ae9d7-32b9-49cb-b0e4-f55c638f070e" /><br>
+<br><img width="80" height="34" alt="image" src="https://github.com/user-attachments/assets/3d1ae9d7-32b9-49cb-b0e4-f55c638f070e" /><br>
 <img width="592" height="465" alt="image" src="https://github.com/user-attachments/assets/3b72280e-a3fd-4601-95d3-2f0aafcc69ac" /><br>
 Maze is another Research and Usability Platform, which, unlike Lyssna, provides services up-to-date with current technologies— namely with its Maze AI service. Similar to the previous platform, a free tier is indeed offered, yet it is even more restricted and doesn’t allow moderated usability testing (the latter is only available for Enterprise plans). One of its best marketed points is that it’s a rapid testing platform which supports various UI&UX tools such as Figma, Adobe, etc and provides Maze Experiments, survey-styled follow-ups created with the platform’s Maze AI.<br>
 
@@ -190,7 +190,7 @@ Maze is another Research and Usability Platform, which, unlike Lyssna, provides 
 <img width="328" height="194" alt="image" src="https://github.com/user-attachments/assets/92c66a0a-be64-407b-a8a9-a2f5e8d4a134" /><br>
 
 * **UseBerry**
-<img width="540" height="307" alt="image" src="https://github.com/user-attachments/assets/efc75753-14de-483d-b96a-2ef37632bed8" /><br>
+<br><img width="540" height="307" alt="image" src="https://github.com/user-attachments/assets/efc75753-14de-483d-b96a-2ef37632bed8" /><br>
 UseBerry is a platform similar to Lyssna. A main difference it has is that it offers mostly unmoderated testing. Besides testing, the platform offers Five-Second-Tests, tests that last five seconds in order to better assess the tested product's visual clarity and the user’s intuition in using it.<br>
 <img width="320" height="98" alt="image" src="https://github.com/user-attachments/assets/f1fbaa65-333f-48a0-9e7a-9d410a93206c" /><br>
 <img width="325" height="114" alt="image" src="https://github.com/user-attachments/assets/e753a496-38f8-4d91-93a1-5623e643b093" /><br>

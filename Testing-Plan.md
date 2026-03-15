@@ -169,7 +169,7 @@ https://github.com/user-attachments/assets/6664868b-bf72-45e8-b79a-feaf489c135a
 
 # Usability Testing
 
-The three main types of usability testing under consideration are moderated, semi-moderated, and non-moderated. According to research, it has been shown that moderated usability testing, meaning usability testing conducted with a user in the presence of a moderator who notes down comments, pain points, and any other user interaction that is noticed, is generally regarded as the best way to determine if a product will be successful with future users. According to people in the industry, moderated usability testing is one of the strongest tools a UX Designer can have [1]. Unlike non-moderated testing, UX Designers can go deep into user research and get a glimpse of their thinking throughout each task. Unmoderated testing has the advantage of being more scalable and easier to perform, but it doesn’t offer as many insights and makes it harder to adapt one’s product to the intended population [1]. Therefore, we think it is logical for us to plan for a moderated testing setting and find ways to do so.
+The three main types of usability testing under consideration are moderated, semi-moderated, and non-moderated. According to research, it has been shown that moderated usability testing, meaning usability testing conducted with a user in the presence of a moderator who notes down comments, pain points, and any other user interaction that is noticed, is generally regarded as the best way to determine if a product will be successful with future users. According to people in the industry, moderated usability testing is one of the strongest tools a UX Designer can have [1]. Unlike non-moderated testing, UX Designers can go deep into user research and get a glimpse of their thinking throughout each task. Non-moderated testing does have the advantage of being more scalable and easier to perform, but it doesn’t offer as many insights and makes it harder to adapt one’s product to the intended population [1]. Therefore, we think it is logical for us to plan for a moderated testing setting and find ways to do so.
 
 During our last PO meeting, our Product Owner encouraged us to look into Online Usability Testing and explore the option. Hence, we have found multiple online tools that support online Usability Testing. Below are the best tools we have discovered (ranked best by popularity and positive reviews). Each will be briefly introduced, have its pros and cons presented, and lastly, an overall conclusion on the tool to be used will be made.
 
@@ -260,13 +260,7 @@ For this stage of testing, a small sample of Concordia students (survey responde
 
 ## Test results- First Wave of Usability Testing
 Google Forms questions can be accessed here: https://docs.google.com/forms/d/1PR-ibX5Zxbr6jFmCiALPqGBr55MC-1-no5BHwbL7RQc/edit <br>
-Participants have been approached during @Hack's career fair. In total, 14 responses have been collected which is a good sample size for the First Wave of Usability. Below are the graphs and statistics obtained from a quick dry-run of the navigation functionalities:<br>
-<img width="1174" height="466" alt="image" src="https://github.com/user-attachments/assets/e6128b99-290d-44a3-8231-72c9483518e0" /><br>
-<img width="1192" height="452" alt="image" src="https://github.com/user-attachments/assets/147241d2-de62-4f99-906f-b62441871d9d" /><br>
-<img width="1184" height="447" alt="image" src="https://github.com/user-attachments/assets/325a2697-5118-41ee-9f4c-1650269259d1" /><br>
-<img width="1195" height="786" alt="image" src="https://github.com/user-attachments/assets/d9dc4349-b8dc-4e7c-aee1-02795b959f24" /><br>
-<img width="1191" height="792" alt="image" src="https://github.com/user-attachments/assets/c6e4e2a1-3be1-427a-9e39-706412fcea13" /><br>
-<img width="1211" height="562" alt="image" src="https://github.com/user-attachments/assets/384045f7-2d4a-4997-b67f-298f17548bb1" /><br>
+Participants have been approached during @Hack's career fair. In total, 14 responses have been collected which is a good sample size for the First Wave of Usability. 
 
 ## Analysis and actions- First Wave of Usability Testing
 As discussed above, 14 people have participated in the First Wave of Usability testing. This is a good sample size since not all participants will be contacted; indeed the survey is a Convenience-style survey where users can inform us of their interest to get involved in the second wave. More importantly, out of all participants from the First Wave, only Concordia Students who agree to be contacted will be brought in for the Second Wave of Tests. Later, in person meetings will be arranged to conduct the Second Wave with each selected participant. <br>

@@ -17,32 +17,32 @@
     <tr>
       <td>Rename Variable</td>
       <td>Variable names such as <code>g</code> are unreadable and require extra effort to understand. Renaming it to gestureState makes it more obvious</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/2adf4fee4f893061ffea2bb8aceb430d284344fb#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R61-R67">Change</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/2adf4fee4f893061ffea2bb8aceb430d284344fb#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R61-R67">Change</a> (lines 61-67 <code>building-info-popup.tsx</code>)</td>
     </tr>
     <tr>
       <td>Function Caching</td>
       <td>To reduce the number of recomputations of functions, we moved them to useCallbacks</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/9e32500260b08a4a9703395ff1a708e24368f333#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R32-R46">Change</a>. <a href="https://react.dev/reference/react/useCallback"> <code>useCallback</code></a> hook lets us cache a function definition between re-renders</td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/78/changes/9e32500260b08a4a9703395ff1a708e24368f333#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R32-R46">Change</a> (Lines 32, 41, 63). <a href="https://react.dev/reference/react/useCallback"> <code>useCallback</code></a> hook lets us cache a function definition between re-renders</td>
     </tr>
     <tr>
       <td>Move Definition</td>
       <td>Two heavily used type definitions that were placed in a component file were moved to our type definition file for easier maintainability</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/75/changes/e203b06b783d3d30b63fb42e160eea45c3dfd68a#diff-1fb0bd88d9814781ebdb836523b95a960d2effd768f7f338d82c60708c1c717dR16-R21">Extraction</a> & <a href="https://github.com/benjaminsunliu/ConUMap/pull/75/changes/e203b06b783d3d30b63fb42e160eea45c3dfd68a#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3L109-L115">Removal</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/75/changes/e203b06b783d3d30b63fb42e160eea45c3dfd68a#diff-1fb0bd88d9814781ebdb836523b95a960d2effd768f7f338d82c60708c1c717dR16-R21">Extraction</a> (Lines 16-21 of <code>mapTypes.ts</code>) & <a href="https://github.com/benjaminsunliu/ConUMap/pull/75/changes/e203b06b783d3d30b63fb42e160eea45c3dfd68a#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3L109-L115">Removal</a> (Lines 109-114 of <code>map-viewer.tsx</code>)</td>
     </tr>
     <tr>
       <td>Dead Code</td>
       <td>Removing unused imports helps keep the code readable</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/138b89a96c4373e67dbce65517d103535b3034e8#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L2">Change</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/138b89a96c4373e67dbce65517d103535b3034e8#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L2">Change</a> (Line 2)</td>
     </tr>
     <tr>
       <td>Change value to reference</td>
       <td>To unify styles across our app so changes only need to be made in a single location</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/39d6f4442bb655be402f5f3b0c67d474bf3b318d#diff-e266bec56ac932c8c0a110dbe572b7552bf0ca146d5033572074018d1b61033a">Extraction</a> & <a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/39d6f4442bb655be402f5f3b0c67d474bf3b318d#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L33-L40">Removal</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/39d6f4442bb655be402f5f3b0c67d474bf3b318d#diff-e266bec56ac932c8c0a110dbe572b7552bf0ca146d5033572074018d1b61033a">Extraction</a> (Lines 44-49 & 90-95 of <code>theme.ts</code>) & <a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/39d6f4442bb655be402f5f3b0c67d474bf3b318d#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L33-L40">Removal</a> (Lines 33-39 of <code>campus-toggle.tsx</code>)</td>
     </tr>
     <tr>
       <td>Rename Variable</td>
       <td>Fix a typo in a variable name so that future refactoring will remain consistent with naming throughout the repo</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/ecaea101ca9d89aa2922cf1c062ad23156025b5a#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L39">Change</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/79/changes/ecaea101ca9d89aa2922cf1c062ad23156025b5a#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L39">Change</a> (Lines 39, 41, 45, 47 of <code>campus-toggle.tsx</code>)</td>
     </tr>
   </tbody>
 </table>

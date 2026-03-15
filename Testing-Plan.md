@@ -276,6 +276,13 @@ Participants have been approached during @Hack's career fair. In total, 14 respo
 ## Analysis and actions- First Wave of Usability Testing
 As discussed above, 14 people have participated in the First Wave of Usability testing. This is a good sample size since not all participants will be contacted; indeed the survey is a Convenience-style survey where users can inform us of their interest to get involved in the second wave. More importantly, out of all participants from the First Wave, only Concordia Students who agree to be contacted will be brought in for the Second Wave of Tests. Later, in person meetings will be arranged to conduct the Second Wave with each selected participant. <br>
 What we can infer from the survey results: <br>
+A good portion of the responders (42.9%) were Concordia students familiar with the campus, the other 57.9% were outsiders unfamiliar with the campus. Indeed, conducting a provisionary First Wave of testing during a Hackathon proved to be a great idea since we received unbiased participants who can truly assess if our app is clear and makes the campus easier to navigate.<br>
+The search feature being the first thing the user sees on the home screen once they open the app, makes it obvious as to why 57.1% of users tried interacting with it first. We can infer that the refactoring of Feature 2 has proven itself successful since our goal was to prompt the user to search for a building/class to later receive navigation options.<br>
+Many responders found our app easy to use and intuitive (low ambiguity, high affordance). As a matter of fact, 85.7% of participants understood how to navigate the map right away. On a scale of 1 to 5 where 5 is the highest, 7 responders ranked our app a 4/5 for usability and 6 responders gave it a 5/5. Only one responder ranked it with a usability score of 3.<br>
+When it comes to improvements, the users would like to see navigations through the tunnel (some of Concordia's buildings are accessible underground, and it is quite a popular route for many students during the winter months). Such improvements could be addressed in later sprints.<br>
+Overall, 78.6% stated that they are highly likely to use ConUMaps to navigate on campus. A mere 14.3% disagreed and 7.1% were undecided. Based on such statistics, we can consider our app successful and desirable amongst the users.<br>
+
+Lastly, 6 participants agreed to be part of the second wave of testing. Having recorded their personal emails, we will reach out to each one of them to book in person appointments for the most rigorous round of Usability Testing, the Second Wave.
 
 
 ## Test results- Second Wave of Usability Testing

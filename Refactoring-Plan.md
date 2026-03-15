@@ -115,17 +115,17 @@
   <tr>
     <td>Replace Inline Code with Function Call</td>
     <td>Replaced usage of <code>replace</code> with <code>replaceAll</code> when using the global regex flag to ensure correct global replacements</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L148-R150">Change</a></td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L148-R150">Change</a> (Lines 148-150 of <code>building-info-popup.tsx</code>)</td>
   </tr>
   <tr>
     <td>Restrict Modification Permissions to Component Props</td>
     <td>Added readonly to component props to prevent unintended mutation and improve code safety</td>
     <td>
       <ul>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R35">CampusToggle Component</a></li>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-a23667b8e4c0693d2d0395ce2bae38d13a641f031fda3d041619e725f4492a3eR16">LocationModal Component</a></li>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-190c0e1d534f243d67a3d53e377d400f684e85155e9f2040dd792a4278a5de48R15">IconSymbol (IOS) Component</a></li>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-93956349bec42ed2d3c55ea64ce687e76781df6fb512ff87a832ef07ebc065dcR41">IconSymbol Component</a></li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R35">CampusToggle Component</a> (line 35)</li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-a23667b8e4c0693d2d0395ce2bae38d13a641f031fda3d041619e725f4492a3eR16">LocationModal Component</a>(Line 16)</li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-190c0e1d534f243d67a3d53e377d400f684e85155e9f2040dd792a4278a5de48R15">IconSymbol (IOS) Component</a> (Line 15)</li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/BASE..4edee4c5e9307d29398181f122a621dc4d267bd5#diff-93956349bec42ed2d3c55ea64ce687e76781df6fb512ff87a832ef07ebc065dcR41">IconSymbol Component</a> (Line 41)</li>
       </ul>
     </td>
   </tr>
@@ -134,8 +134,8 @@
     <td>Added type declarations for previously untyped modules to improve type safety and maintainability</td>
     <td>
       <ul>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/876129476c033fe18757e655d5b2eaf0b19bbdb8#diff-9efb80932fa01dbeb52d8a75aa0ecaa1cfbab21ae8cbee7fec50c68b2e3284a4R3"><code>react-native-switch-selector</code> module</a></li>
-        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/876129476c033fe18757e655d5b2eaf0b19bbdb8#diff-98f0d704b0e4df307f4d90213bc415ce208d333a4b000524a8426ca733dd35a2R1">png modules</a></li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/876129476c033fe18757e655d5b2eaf0b19bbdb8#diff-9efb80932fa01dbeb52d8a75aa0ecaa1cfbab21ae8cbee7fec50c68b2e3284a4R3"><code>react-native-switch-selector</code> module</a> (all of <code>react-native-switch-selector.d.ts</code>)</li>
+        <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/876129476c033fe18757e655d5b2eaf0b19bbdb8#diff-98f0d704b0e4df307f4d90213bc415ce208d333a4b000524a8426ca733dd35a2R1">png modules</a> (all of <code>types.d.ts</code>)</li>
       </ul>
     </td>
   </tr>
@@ -143,67 +143,67 @@
     <td>Remove Dead Code</td>
     <td>Removed an unnecessary theme provider wrapper to simplify component hierarchy</td>
     <td>
-      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#diff-a297596ca5a79abd3db7509592a07106f1c27c02ee55895a4dee8bcce9f7da57L17">Change</a> &
+      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#diff-a297596ca5a79abd3db7509592a07106f1c27c02ee55895a4dee8bcce9f7da57L17">Change</a> (Line 17 of <code>_layout.tsx</code>) &
       <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/7d48a0536ef94b1fc6412091e7b6a34d3a4df967#r2875183163">Justification</a>
     </td>
   </tr>
   <tr>
-    <td>Moving Logic</td>
+    <td>Remove Duplication</td>
     <td>Simplified the useColorScheme hook implementation to reduce unnecessary usage of <code>?? "light"</code> in multiple places</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-501fc4d7c71de5e2fc8392c3a7bc5f5edf7c806919b8174acd383d0ee7576086L1-R6">Wrap useColorScheme</a> to simplify code such as <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L23-R23">this</a></td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-501fc4d7c71de5e2fc8392c3a7bc5f5edf7c806919b8174acd383d0ee7576086L1-R6">Wrap useColorScheme</a> (all of <code>use-color-scheme.ts</code>) to simplify code such as <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/493f6ddb0119cf2c69ac7bb85eb56408ba7b7494#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L23-R23">this</a> (Line 23 of <code>building-selection.tsx</code>)</td>
   </tr>
   <tr>
-    <td>Replace Magic Number with Symbolic Constant</td>
-    <td>Renamed magic constants and replaced them with an enum to improve readability and maintainability</td>
+    <td>Rename/Retype Variable</td>
+    <td>Renamed magic constants (LOY and SGW) and replaced them with an enum Campus to improve readability and maintainability</td>
     <td>
-      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/76971a6ba7c9e998ae61bd6c77831c5d8a7a93d6#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L18">Addition of Enum</a> &
-      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/76971a6ba7c9e998ae61bd6c77831c5d8a7a93d6#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R76">Example Usage</a>
+      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/76971a6ba7c9e998ae61bd6c77831c5d8a7a93d6#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9L18">Addition of Enum</a> (Lines 14-17 of <code>campus-toggle.tsx</code>) &
+      <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/76971a6ba7c9e998ae61bd6c77831c5d8a7a93d6#diff-5d6ac7afaea6ba21f6ef258ae43119b27084bb1a4b80d95380e1b032b82879b9R76">Example Usage</a> (Line 76 of <code>campus-toggle.tsx</code>)
     </td>
   </tr>
   <tr>
     <td>Redistribution of Building Data</td>
-    <td>Merge different building information and divide buildings into files</td>
+    <td>Merge different building information and divide buildings into files for easier maintainability and searchability of data</td>
     <td>
-      Extraction of data merge logic to a script: <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-6dc4d7d314d4b2eb123c3c9df370aa0224e2b80416dd43a6a1eb0367e1823632R21">Addition</a>, <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-c364cd27c8b468a3875bda1341ed1e2e9c7856649f05b42b46a31a6a160f5c3cL4">Removal</a>. <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0">New data under <code>data/buildings/&lt;building_code&gt;.json</code></a>
+      Extraction of data merge logic to a script: <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-6dc4d7d314d4b2eb123c3c9df370aa0224e2b80416dd43a6a1eb0367e1823632R21">Addition</a> (all of <code>building-aggregation.ts</code>), <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0#diff-c364cd27c8b468a3875bda1341ed1e2e9c7856649f05b42b46a31a6a160f5c3cL4">Removal</a> (all of <code>mapData.ts</code>). <a href="https://github.com/benjaminsunliu/ConUMap/pull/100/changes/3870e0b3203362d15df28f6dbf257e79bcd1bca0">New data under <code>data/buildings/&lt;building_code&gt;.json</code></a>
     </td>
   </tr>
   <tr>
     <td>Remove Dead Code</td>
     <td>Removed unnecessary tests that did not provide additional coverage or value</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/files#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL258-L289">Removal due to addressed</a> : <a href="https://github.com/benjaminsunliu/ConUMap/pull/100#discussion_r2814141129">comment</a></td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/100/files#diff-a96fb4e3f92ad33aee97530c00f97c7b977a1760dd6e9bd6aaf430be6126c61dL258-L289">Removal due to addressed</a> (Lines 258-289 of <code>map-viewer.test.js</code>) : <a href="https://github.com/benjaminsunliu/ConUMap/pull/100#discussion_r2814141129">comment</a></td>
   </tr>
   <tr>
-    <td>Logic Extraction</td>
-    <td>Extract current building prioritization of current building logic</td>
+    <td>Function Extraction</td>
+    <td>Extract current building prioritization of current building logic into its own function</td>
     <td>
-    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes/6a2c6d513a5e742dc45e2c4e77dcf8bfdbed8a17#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L49-L58">Removal</a> |
-    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes/6a2c6d513a5e742dc45e2c4e77dcf8bfdbed8a17#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R22-R38">Extraction</a>
+    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes/6a2c6d513a5e742dc45e2c4e77dcf8bfdbed8a17#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8L49-L58">Removal</a> (Lines 49-58 of <code>building-selection.tsx</code>) |
+    <a href="https://github.com/benjaminsunliu/ConUMap/pull/115/changes/6a2c6d513a5e742dc45e2c4e77dcf8bfdbed8a17#diff-fb1797de82e6333056902a7ea7a97bbff99ec4deac24c00692418b599d91e8f8R22-R38">Extraction</a> (Lines 22-39 of <code>building-selection.tsx</code>)
     </td>
   </tr>
   <tr>
-    <td>Move definition</td>
-    <td>Extracted popup to create a generic popup component to be able to reuse</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR23">Change</a> & Usages Examples:
+    <td>Class (React Component) Extraction</td>
+    <td>Extracted popup to create a generic popup component to be able to reuse. A component is equivalent to a class in the react framework</td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR23">Change (all of <code>popup.tsx</code>)</a> & Usages Examples:
     <ul>
-      <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-8f2854bc5b227684a6db53b203cc26d0a4db17342b5b5e73dfd9ccd8c87e9845R83">Routes Information Popup</a></li>
-      <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R116">Building Information Popup</a></li>
+      <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-8f2854bc5b227684a6db53b203cc26d0a4db17342b5b5e73dfd9ccd8c87e9845R83">Routes Information Popup</a> (Line 83 of <code>routes-info-popup.tsx</code>)</li>
+      <li><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64R116">Building Information Popup</a> (Line 116 of <code>building-info-popup.tsx</code>)</li>
     </ul>
     </td>
   </tr>
   <tr>
-    <td>Remove Dead Code</td>
-    <td>Removed duplicate style sheet</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L287">Removal</a> due to extraction to <a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR114">General Info Popup</a></td>
+    <td>Remove Duplicate Code</td>
+    <td>Removed leftover duplicate style sheet from generic popup extraction</td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L287">Removal</a> (Lines 287-306 of <code>building-info-popup.tsx</code>) due to extraction to <a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-46659e1a450786848fa03810db12c75355b89b5fb52ab6968585e0e4fbf2a25fR114">General Info Popup</a></td>
   </tr>
   <tr>
     <td>Extract Type</td>
-    <td>Extracted type definition to seperate file</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10">Change</a></td>
+    <td>Extracted type definition to seperate file to be reused in other places if needed</td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes#diff-41d1e2e3dc31aa1ec4eeb42f492f9843ea7781c3d2ce2260a9ebcb9f8632a63dR10">Change</a> (Line 10 of <code>buildingTypes.ts</code>, was originally defined in <code>routes-info-popup.tsx</code>)</td>
   </tr>
   <tr>
     <td>Remove Dead Code</td>
-    <td>Removed unused imports</td>
-    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes/1347858bde4d0e999c9eb1da97a1c96fb69bc26c#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L6">Change</a></td>
+    <td>Removed unused imports of Scrollview</td>
+    <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/101/changes/1347858bde4d0e999c9eb1da97a1c96fb69bc26c#diff-7ea12ea135ab01b0860de25c2f4bfaa34b0f1ce810564cdfee4a9d50b51dbc64L6">Change</a> (Line 6 and 5 of <code>building-info-popup.tsx</code> and <code>routes-info-popup.tsx</code> respectively)</td>
   </tr>
 </tbody>
 </table>

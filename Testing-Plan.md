@@ -260,7 +260,13 @@ For this stage of testing, a small sample of Concordia students (survey responde
 
 ## Test results- First Wave of Usability Testing
 Google Forms questions can be accessed here: https://docs.google.com/forms/d/1PR-ibX5Zxbr6jFmCiALPqGBr55MC-1-no5BHwbL7RQc/edit <br>
-Participants have been approached during @Hack's career fair. In total, 14 responses have been collected which is a good sample size for the First Wave of Usability. 
+Participants have been approached during @Hack's career fair. In total, 14 responses have been collected which is a good sample size for the First Wave of Usability. Below are the graphs and statistics obtained from a quick dry-run of the navigation functionalities:<br>
+<img width="1174" height="466" alt="image" src="https://github.com/user-attachments/assets/e6128b99-290d-44a3-8231-72c9483518e0" /><br>
+<img width="1192" height="452" alt="image" src="https://github.com/user-attachments/assets/147241d2-de62-4f99-906f-b62441871d9d" /><br>
+<img width="1184" height="447" alt="image" src="https://github.com/user-attachments/assets/325a2697-5118-41ee-9f4c-1650269259d1" /><br>
+<img width="1195" height="786" alt="image" src="https://github.com/user-attachments/assets/d9dc4349-b8dc-4e7c-aee1-02795b959f24" /><br>
+<img width="1191" height="792" alt="image" src="https://github.com/user-attachments/assets/c6e4e2a1-3be1-427a-9e39-706412fcea13" /><br>
+<img width="1211" height="562" alt="image" src="https://github.com/user-attachments/assets/384045f7-2d4a-4997-b67f-298f17548bb1" /><br>
 
 ## Analysis and actions- First Wave of Usability Testing
 As discussed above, 14 people have participated in the First Wave of Usability testing. This is a good sample size since not all participants will be contacted; indeed the survey is a Convenience-style survey where users can inform us of their interest to get involved in the second wave. More importantly, out of all participants from the First Wave, only Concordia Students who agree to be contacted will be brought in for the Second Wave of Tests. Later, in person meetings will be arranged to conduct the Second Wave with each selected participant. <br>

@@ -167,6 +167,25 @@ https://github.com/user-attachments/assets/1c142e8c-de9e-4945-99d1-8032fae4060e
 
 https://github.com/user-attachments/assets/6664868b-bf72-45e8-b79a-feaf489c135a
 
+## US2.03 : Support SGW ↔ Loyola directions using Google API
+
+[AT2.03.01](https://github.com/benjaminsunliu/ConUMap/issues/92)
+
+
+https://github.com/user-attachments/assets/d963a4df-6f24-4535-9a68-3b6922ee7a4b
+
+
+
+https://github.com/user-attachments/assets/dba70e8d-3631-4e4a-871d-6b0c984dae07
+
+## US2.05: Support Concordia Shuttle Service
+
+[AT2.05.01](https://github.com/benjaminsunliu/ConUMap/issues/95)
+
+https://github.com/user-attachments/assets/8ac19a65-d7ca-4a5c-96af-c448347132e3
+
+
+
 # Usability Testing
 
 The three main types of usability testing under consideration are moderated, semi-moderated, and non-moderated. According to research, it has been shown that moderated usability testing, meaning usability testing conducted with a user in the presence of a moderator who notes down comments, pain points, and any other user interaction that is noticed, is generally regarded as the best way to determine if a product will be successful with future users. According to people in the industry, moderated usability testing is one of the strongest tools a UX Designer can have [1]. Unlike non-moderated testing, UX Designers can go deep into user research and get a glimpse of their thinking throughout each task. Non-moderated testing does have the advantage of being more scalable and easier to perform, but it doesn’t offer as many insights and makes it harder to adapt one’s product to the intended population [1]. Therefore, we think it is logical for us to plan for a moderated testing setting and find ways to do so.

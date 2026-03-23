@@ -237,7 +237,7 @@
     <tr>
       <td>Move Function</td>
       <td>The internal logic of the old fetchDirections was moved into the fetch method of the strategy classes</td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/501465b05da8868a81f03ca1314fb94bf1df206e#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR419-R426">Change</a>(Line 425)</td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/501465b05da8868a81f03ca1314fb94bf1df206e#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR419-R426">Change</a> (Line 425) of <code>directions.ts</code></td>
     </tr>
     <tr>
   </tbody>

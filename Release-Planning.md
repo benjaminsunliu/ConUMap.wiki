@@ -277,9 +277,21 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 
 ## Tasks and Story Point Allocation
 
+The following tables illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
+
+<img width="544" height="730" alt="image" src="https://github.com/user-attachments/assets/0df012d9-d923-41ef-ac97-4b490e6c3dfa" />
+<img width="548" height="717" alt="image" src="https://github.com/user-attachments/assets/5ffc5e79-951e-4566-8e30-00b85693d0c8" />
+<img width="549" height="719" alt="image" src="https://github.com/user-attachments/assets/4e20b1be-9e40-4ecd-b11d-bec327721629" />
+<img width="641" height="83" alt="image" src="https://github.com/user-attachments/assets/f5980f57-0bcd-4483-ab10-a2ad6676474f" />
+
 ## Burndown Chart
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/90540476-fc79-4a26-9814-986044da6f75" />
+
+This burndown chart represents the progress of remaining story points over time throughout Sprint 5.
 
 ## Velocity
+
+During this sprint, we have planned a grand total of 85 story points, and we have completed 46 story points. The burndown chart illustrates slow velocity, but we have accomplished all the big features that blocked many other small tasks from progressing (indicated by the sprint summary tables). We have many 1 and 2 value issues that can now be tackled simultaneously without (or almost) any blockers. Velocity might have been slow, but the gained value is really high. Going forward, even with the addition of next sprint's features, we should be able to tackle the remaining tasks at a high velocity.
 
 ## Sprint 5 Retrospective
 Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/177)

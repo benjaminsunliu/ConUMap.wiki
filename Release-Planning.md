@@ -272,3 +272,60 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Review PRs within 12 hours of opening and tag the reviewers to remind them
 - Break large tasks into smaller ones
 - Set clearer roadmap timelines 
+
+# Sprint Summary - Sprint 5
+
+## Tasks and Story Point Allocation
+
+## Burndown Chart
+
+## Velocity
+
+## Sprint 5 Retrospective
+Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/177)
+
+### Keep doing
+- Strong team communication and regular updates via channels
+- Collaborative discussions and helping each other with implementation decisions
+- Keeping everyone informed about who is doing what and who is available
+- Providing early feedback (especially on UI/UX when possible)
+- Splitting ATs into E2E tests (with story points) and what the PO signs
+- Testing everything that we push with various unit/integration tests
+- Coordinating tasks and delegating when blocked/unable to work
+- Using the sprint planning channels that we had previously
+- Not waiting for other tasks to be fully complete before starting on others
+- Clarifying requirements with the PO earlier and **more frequently**
+- Adding more descriptions of what is expected for each task/issue
+
+### Start doing
+- Setting clear start dates, deadlines, and expectations for tasks
+- Reviewing PRs and responding to feedback **on the same day**
+- Defining task requirements and acceptance criteria more clearly upfront
+- Ensuring PRs are fully tested and complete before requesting review
+- Planning around dependencies to avoid blocked or idle team members
+
+### Stop doing
+- Leaving PRs open for extended periods (multiple days or weeks)
+- Delaying responses during PR review cycles (causing long back-and-forth)
+- Working on tasks without clear scope or expectations
+- Letting blocking tasks stall overall team progress
+
+### Do more of
+- Working in parallel even while blocked
+- Prioritizing and completing blocking tasks early
+- Tagging reviewers and checking PR statuses daily
+- Adding to the wiki throughout the sprint
+
+### Do less of
+- Spending too much time at the start of the sprint not doing enough work
+- Letting morale drops decrease productivity
+
+### Action Items
+- Review PRs within same day (or max 24h) and act on feedback immediately or communicate if that is not possible
+- Set a time limit for PRs (e.g., no PR open > 2–3 days without action)
+- Break large tasks into smaller, well-defined units with clear ownership
+- Add start/end dates and deadlines to all tasks
+- Ensure PRs meet checklist requirements and are fully tested before submission
+- Prioritize and complete blocking features first
+- Improve sprint planning by staying aware of dependencies
+- Do smaller, incremental PR review passes instead of large delayed ones

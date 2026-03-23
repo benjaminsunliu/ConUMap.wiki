@@ -208,6 +208,41 @@
 </tbody>
 </table>
 
+# Sprint 5
+**Update in progress**
+<table style="width: 100%;">
+  <thead>
+    <tr>
+      <th style="width: 30%;">Refactoring Type</th>
+      <th style="width: 35%;">Reason</th>
+      <th style="width: 35%;">Commit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Rename Variable</td>
+      <td>Several local variables (r, durSecs, stepDurSecs, td) were lengthened for clarity within the normalizeRoute method. </td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/501465b05da8868a81f03ca1314fb94bf1df206e#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR196-R204">Change</a> (Lines 197, 198, 201, 204) of <code>directions.ts</code>.</td>
+    </tr>
+    <tr>
+      <td>Replace Loop with Pipeline</td>
+      <td>Instead of manually indexing the results to build the final object, this was replaced with a functional transformation.</td>
+      <td><a href="The manual indexing of results to build the final object was replaced with a functional transformation.">Change</a> (Lines 447-449).  in <code>directions.ts</code></td>
+    </tr>
+    <tr>
+      <td>Extract Class</td>
+      <td>The logic for API interaction and request construction was moved out of the global function into a dedicated class structure. The abstract class GoogleRoutesStrategy now encapsulates the buildRequestBody and fetch logic that was previously inline in the main function. The RouteStrategy interface encapsulates the fetch logic.</td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/501465b05da8868a81f03ca1314fb94bf1df206e#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR297">Extraction</a> (Lines 290-292, 297-318, 320-374) of <code>directions.ts</code></td>
+    </tr>
+    <tr>
+      <td>Move Function</td>
+      <td>The internal logic of the old fetchDirections was moved into the fetch method of the strategy classes</td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/501465b05da8868a81f03ca1314fb94bf1df206e#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR419-R426">Change</a>(Line 425)</td>
+    </tr>
+    <tr>
+  </tbody>
+</table>
+
 **TO BE UPDATED**
 
 \*For each Sprint, list the commits containing refactoring information. The commit links should point exactly to the lines where the refactoring took place, as shown in the Table below. You should also provide a brief explanation about the reason(s) you performed each refactoring.

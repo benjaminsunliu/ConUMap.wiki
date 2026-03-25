@@ -240,6 +240,11 @@
       <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/501465b05da8868a81f03ca1314fb94bf1df206e#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR419-R426">Change</a> (Line 425) of <code>directions.ts</code></td>
     </tr>
     <tr>
+    <tr>
+      <td>Replace Constructor with Factory</td>
+      <td>Different transportation modes were found using a lookup (MODE_MAP). This has been replaced by a RouteStrategy interface and several concrete implementations (WalkingRouteStrategy, TransitRouteStrategy, etc.), which are created using a RouteStrategyFactory.</td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/139/changes#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR376-R400">Strategy Classes</a> (Lines 376-400) and <a href=https://github.com/benjaminsunliu/ConUMap/pull/139/changes#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR403-R415>Factory</a> (Line 403) of <code>directions.ts</code></td>
+    </tr>
   </tbody>
 </table>
 

@@ -311,7 +311,7 @@ Lastly, 6 participants agreed to be part of the second wave of testing. Having r
 ## Second Wave of Usability Testing (Issues and Solutions identified)
 https://docs.google.com/document/d/1vK3lP-W4dGi659AWoX4kTGoRxSnlMk_XsBdcSyc9utU/edit?tab=t.iic0m1129ujz
 
-Following on the comments and recommendations given during the 3rd Deliverable, we have conducted a total of 4 different Usability Tests on top of testing done during Phase 1 and have collected Quantitative and Qualitative data.
+Following on the comments and recommendations given during the 3rd Deliverable, we have conducted a total of 4 different Usability Tests on top of testing done during Phase 1 and have collected Quantitative and Qualitative data. To add, in order to deliver more data for our last Deliverable, we have recruited a total of 25 participants for Usability Testing (Phase 2)
 
 <img width="1113" height="1427" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />
 <img width="1116" height="881" alt="image" src="https://github.com/user-attachments/assets/6a804693-c92e-4c9b-8ebe-6a3844595dac" />

@@ -248,6 +248,26 @@
   </tbody>
 </table>
 
+
+# Sprint 6
+**Update in progress**
+<table style="width: 100%;">
+  <thead>
+    <tr>
+      <th style="width: 30%;">Refactoring Type</th>
+      <th style="width: 35%;">Reason</th>
+      <th style="width: 35%;">Commit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Move Hardcoded Colors to Themes file</td>
+      <td> Some colors used for the indoor navigation view and path were hardcoded. </td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/58d593e3245454faaf46cb238373f0308f150d45">Commit</a> <code>theme.ts</code>.</td>
+    </tr>
+  </tbody>
+</table>
+
 **TO BE UPDATED**
 
 \*For each Sprint, list the commits containing refactoring information. The commit links should point exactly to the lines where the refactoring took place, as shown in the Table below. You should also provide a brief explanation about the reason(s) you performed each refactoring.
@@ -255,5 +275,3 @@ The complete list of refactoring types is available at
 https://refactoring.com/catalog/
 https://refactoring.guru/refactoring/catalog
 To keep track of your refactoring activity more effectively, you are advised to tag the commits including refactoring with [Refactoring] prefix in the commit message. Also, make sure that the link opens directly the file and the modified lines involved in the refactoring.
-
--

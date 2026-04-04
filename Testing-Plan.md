@@ -344,7 +344,7 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
  
 > Preference Usability Test (Floor Layout Test)
 
-<img width="1701" height="370" alt="image" src="https://github.com/user-attachments/assets/123e8989-dd94-46f7-8e55-90d483fccb31" />
+<img width="896" height="195" alt="image" src="https://github.com/user-attachments/assets/123e8989-dd94-46f7-8e55-90d483fccb31" />
 
 Most participants were able to complete the usability test, with a 92.3% success rate. Only 2 individuals were not able to fully complete the tasks, hence why the drop-off rate is 7.7%. Due to our Preference Usability Test presented a design that did not perform well with the users, resulting in a 48.3% misclick rate. Watching over the user sessions, it can be noticed that most of these misclicks indeed came from Design#1. Naturally, interpreting such results leads us to implement the other design, which drastically overperformed Design#2.
 <img width="1064" height="227" alt="image" src="https://github.com/user-attachments/assets/96b00c61-727c-4719-99a5-a036a2a12402" />
@@ -358,7 +358,7 @@ On average, it took users 66.7s to test both designs, meaning that for fairness,
 Even though Design#1 was the most popular and desired one, it still had room for improvement. Following a PO Feedback session, the PO recommended that we remove the instructions component and keep it simple to a user navigation line only. According to user feedback, deleting such a component wouldn’t affect the users much since most participants commented on the layout and colours. The instructions panel did not receive much user traction, and if removed, shouldn’t cause a loss for our app’s UX.
 
 A few user comments on Design#1
-<img width="1931" height="1484" alt="image" src="https://github.com/user-attachments/assets/9be07284-f4e3-4371-8cf5-c0093f81c345" />
+<img width="896" height="689" alt="image" src="https://github.com/user-attachments/assets/9be07284-f4e3-4371-8cf5-c0093f81c345" />
 
 > A/B Usability Testing (Accessing a Building’s  Floor Plans)
 

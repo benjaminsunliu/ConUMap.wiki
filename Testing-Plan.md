@@ -382,7 +382,7 @@ During our First Phase of testing, we have encountered multiple issues with the 
 A solution: we encouraged users to download the Maze Participate app in order to have screen recordings enabled for mobile testers.
 
 The following test was semi-moderated and allowed users to explore our app more to complete tasks. As a result, we obtained heatmaps to better assess which elements were the most interactive as well as the total average time taken to complete the full-scale usability path to compare the average time progression. The average time taken to complete the task was 96.1seconds and the overall usability score was 80.
-<img width="1303" height="854" alt="image" src="https://github.com/user-attachments/assets/6ec0c99b-73a8-473b-82d2-39458dbf5ac6" />
+<img width="896" height="587" alt="image" src="https://github.com/user-attachments/assets/6ec0c99b-73a8-473b-82d2-39458dbf5ac6" />
 
 > In-Person Guerrilla Testing
 

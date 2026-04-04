@@ -392,7 +392,7 @@ Following our Preference Usability Test, we implemented Design#1 with a slight c
 In accordance with our A/B Testing results, we implemented the Slider Design with a slight twist of having a drop-down menu to select the floors. Initially, it took users 10.8s to complete the task; with the latest design refactoring, it took users 8.5s, a 79% decrease, which improves our app usability and user experience. 
 
 Guerilla Testing Data
-<img width="2975" height="943" alt="image" src="https://github.com/user-attachments/assets/98c8e23b-39d6-4d54-bc3e-838e56c9a03d" />
+<img width="1362" height="431" alt="image" src="https://github.com/user-attachments/assets/98c8e23b-39d6-4d54-bc3e-838e56c9a03d" />
 <img width="1128" height="619" alt="image" src="https://github.com/user-attachments/assets/70300c93-4bf7-4165-a504-6043e8e50ce3" />
 <img width="842" height="501" alt="image" src="https://github.com/user-attachments/assets/89eaf186-1d49-44d5-a3f0-51e229a7736c" />
 <img width="1049" height="570" alt="image" src="https://github.com/user-attachments/assets/8ef9e945-59b1-4f49-accd-ac310b7e71c5" />

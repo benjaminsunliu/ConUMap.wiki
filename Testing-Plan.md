@@ -114,6 +114,18 @@ This link shows all issues that:
 
 * belong to the Release 2 milestone
 
+### Release 3 Acceptance Tests
+The list of acceptance tests signed off by the product owner for Release 3 can be accessed through the following GitHub filter:
+
+https://github.com/benjaminsunliu/ConUMap/issues?q=label%3A%22acceptance%20test%22+is%3Aclosed+milestone%3A%22Release%203%22
+
+This link shows all issues that:
+
+* are labelled acceptance test
+
+* are closed
+
+* belong to the Release 3 milestone
 
 # End-2-End Tests
 
@@ -184,6 +196,20 @@ https://github.com/user-attachments/assets/dba70e8d-3631-4e4a-871d-6b0c984dae07
 
 https://github.com/user-attachments/assets/8ac19a65-d7ca-4a5c-96af-c448347132e3
 
+## US3.02 : Find the schedules of my courses and their classrooms
+
+[AT3.02.01](https://github.com/benjaminsunliu/ConUMap/issues/110)
+
+
+https://github.com/user-attachments/assets/12165cb2-0b61-4f9e-9366-40003b06ee8a
+
+
+## US3.03 : Generate directions to my next class (based on the current time)
+
+[AT3.03.01](https://github.com/benjaminsunliu/ConUMap/issues/114)
+
+
+https://github.com/user-attachments/assets/e9b2000b-c605-4367-80a9-c81abc25b913
 
 
 # Usability Testing

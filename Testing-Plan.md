@@ -339,18 +339,18 @@ https://docs.google.com/document/d/1vK3lP-W4dGi659AWoX4kTGoRxSnlMk_XsBdcSyc9utU/
 
 Following on the comments and recommendations given during the 3rd Deliverable, we have conducted a total of 4 different Usability Tests on top of testing done during Phase 1 and have collected Quantitative and Qualitative data. To add, in order to deliver more data for our last Deliverable, we have recruited a total of 25 participants for Usability Testing (Phase 2)
 
-<img width="1113" height="1427" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />
-<img width="1116" height="881" alt="image" src="https://github.com/user-attachments/assets/6a804693-c92e-4c9b-8ebe-6a3844595dac" />
+<img width="278" height="356" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />
+<img width="279" height="220" alt="image" src="https://github.com/user-attachments/assets/6a804693-c92e-4c9b-8ebe-6a3844595dac" />
 <br>
 
 ### Preference Usability Test (Floor Layout Test)
 
-<img width="896" height="195" alt="image" src="https://github.com/user-attachments/assets/123e8989-dd94-46f7-8e55-90d483fccb31" />
+<img width="217" height="49" alt="image" src="https://github.com/user-attachments/assets/123e8989-dd94-46f7-8e55-90d483fccb31" />
 
 Most participants were able to complete the usability test, with a 92.3% success rate. Only 2 individuals were not able to fully complete the tasks, hence why the drop-off rate is 7.7%. Due to our Preference Usability Test presented a design that did not perform well with the users, resulting in a 48.3% misclick rate. Watching over the user sessions, it can be noticed that most of these misclicks indeed came from Design#1. Naturally, interpreting such results leads us to implement the other design, which drastically overperformed Design#2.
 <br>
 
-<img width="1064" height="227" alt="image" src="https://github.com/user-attachments/assets/96b00c61-727c-4719-99a5-a036a2a12402" />
+<img width="266" height="57" alt="image" src="https://github.com/user-attachments/assets/96b00c61-727c-4719-99a5-a036a2a12402" />
 Analyzing the results, we find that indeed, Design#1 had better user engagement, as we can see by the heatmaps showing that users selected the correct elements to interact with to complete their navigation task.
 <br>
 

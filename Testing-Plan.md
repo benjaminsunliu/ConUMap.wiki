@@ -417,8 +417,16 @@ Guerilla Testing Data:
 <img width="1049" height="570" alt="image" src="https://github.com/user-attachments/assets/8ef9e945-59b1-4f49-accd-ac310b7e71c5" /> <br>
 The “dry-run” usability testing refers to our Phase 1 Usability testing. As discussed during the last deliverable, we have divided our Usability Testing plan into two phases. During the first phase, some participants had the chance to experiment with our early design prototype on Expo Go. The recorded average time has been unfortunately approximated, ergo we know for a fact that more than two minutes were taken per user. To make a proper estimation as engineers, we have set the average time to 120seconds in order to better illustrate the weaknesses of our early prototype. We could have not included such a data point, yet we believe that adding it better illustrates our app’s progression. Indeed, such an estimation is a direct correlation from our Deliverable 3 Usability Test being restricted to qualitative data only.
 
+### In-Person Guerilla Testing Footage
+We have compiled some clips taken from the recordings of the in-person guerilla testing. The full recordings were what we used to calculate completion times for various tasks. Only short clips are shown because of the limit on file upload sizes.
 
+https://github.com/user-attachments/assets/1bb5d92a-34fa-492e-8a63-a9fd56b90eab
 
+https://github.com/user-attachments/assets/9e9aee6d-a6ef-4015-9f23-85aa04fe490f
+
+https://github.com/user-attachments/assets/975f7867-bbaf-4e1f-8e9e-0d9006f10bbb
+
+https://github.com/user-attachments/assets/b28131a7-a1e6-48b1-b949-a307f3cf7bd2
 
 
 

@@ -285,6 +285,12 @@
         <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/200/changes/a5c8d06536f90e99499c00c0fa45cdbf939526da#diff-32bf30937c1d46d11a3a0cc14038d7110e84c334457018bf81f187d4567b8967">Commit</a> <code>indoorStepInstructions.ts</code>.
       </td>
     </tr>
+    <tr>
+      <td>Refactor Indoor Next/Prev Buttons to use Command Pattern</td>
+        <td> Refactored the indoor Next/Prev buttons to use a command-style pattern so the same controls can switch between floor navigation and step navigation without coupling the UI to mode-specific logic. The screen now creates mode-specific command objects, while the control component simply renders and executes them. <a href="https://github.com/benjaminsunliu/ConUMap/pull/216">PR #216</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/d1fb6d0b3ac45212c43c18454dc756e61dc53739#diff-5e98260f84b45d25705c90e21987bebd6df63d6f3b31d57bc807960ce038dd6b">Commit</a> <code>indoorNavigationCommand.ts</code>.
+      </td>
+    </tr>
 
   </tbody>
 </table>

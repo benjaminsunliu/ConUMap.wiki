@@ -371,7 +371,7 @@ For the second wave of testing (which will be moderated) we will collect the fol
 - Heatmaps
 - User’s ability to perform tasks autonomously (track the number of times they ask questions or require assistance– note down the question as well)
 
-### Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment) \*testing will happen in person
+**Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment) \*testing will happen in person**
 
 ## Test results- First Wave of Usability Testing (Conducted on March 7th)
 

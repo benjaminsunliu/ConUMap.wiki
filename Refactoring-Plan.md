@@ -262,13 +262,14 @@
   <tbody>
     <tr>
       <td>Move Hardcoded Colors to Themes file</td>
-      <td> Some colors used for the indoor navigation view and path were hardcoded. A suggestion was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a></td>
+      <td> Some colors used for the indoor navigation view and path were hardcoded. A suggestion was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a> to move these color values into the <code>theme.ts</code> file. This improves maintainability, consistency, and makes it easier to update styling across the application. </td>
       <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/58d593e3245454faaf46cb238373f0308f150d45">Commit</a> <code>theme.ts</code>.
       </td>
     </tr>
     <tr>
       <td>Rename variables related to floor switching</td>
-        <td> When the indoor navigation UI was initially designed, next and prev buttons were intended for steps of indoor navigation, but was changed to allow viewing different floors. The remark was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a></td>
+        <td> When the indoor navigation UI was initially designed, next and prev buttons were intended for steps of indoor navigation, but was changed to allow viewing different floors. The remark was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a> to rename the related variables so that their names accurately reflect their updated responsibility. 
+        This improves code readability and reduces potential confusion for future developers.</td>
         <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/1fac1c29ecce5168ca44b650c337fe5421075138">Commit</a> <code>[buildingCode].tsx</code>.
       </td>
     </tr>

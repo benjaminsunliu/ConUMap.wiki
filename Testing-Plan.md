@@ -405,8 +405,8 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 
 **Solutions to the issues of the Preference Usability Test:**
 
-1. Increase the font size for accessibility
-2. Since our PO recommended that we remove it altogether to reduce visual clutter, we decided that removing the Instructions window would prevent unwanted interactions from the user and increase efficiency
+1. Increase the font size for accessibility. [Change Link](https://github.com/benjaminsunliu/ConUMap/pull/198/changes#diff-867a2a88b6705438b975de0e72e64abda7213e29280fe8ef8b3df894ea879f9a)
+2. Since our PO recommended that we remove it altogether to reduce visual clutter, we decided that removing the Instructions window would prevent unwanted interactions from the user and increase efficiency [TODO: link]()
 
 **Issues recorded during A/B Testing (feature to view indoor floor plans: multiple buttons for each floor VS slider floor selector):**
 
@@ -417,7 +417,7 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 **Solutions:**
 
 1. Not Applicable since we went with the efficient design instead (Design#2)
-2. Some users noted in comments that they liked the slider but wished to have a 3rd option to better select the floors-- a user reported that they had a hand injury and that the buttons design was horrific for them and that the slider was a better, yet they suggested buttons or a dropdown to navigate floors within the slider. For simplicity, we refactored the chosen design to contain buttons: Previous and Next Floor to ease floor navigation.
+2. Some users noted in comments that they liked the slider but wished to have a 3rd option to better select the floors-- a user reported that they had a hand injury and that the buttons design was horrific for them and that the slider was a better, yet they suggested buttons or a dropdown to navigate floors within the slider. For simplicity, we refactored the chosen design to contain buttons: Previous and Next Floor to ease floor navigation. This solution was implemented as part of the integration of indoor floor selection therefore the link shows the improvement as part of multiple other files. [File link](https://github.com/benjaminsunliu/ConUMap/pull/198/changes#diff-f4bef104893bff50831a2f4072735ade291a96c084f15196ad4f2735e5540237) & [PR summary link to look at the output UI](https://github.com/benjaminsunliu/ConUMap/pull/198#issue-4184006438)
 3. Add an indoor navigation container near the floor plans view for direct access to navigation tools
 
 **Issues found during the in-person guerrilla Usability Testing:**
@@ -436,7 +436,7 @@ Since unrefactored designs shown previously have also been used, the comments ab
 
 **Solutions:**
 
-1. Set important POIs as visible by default and let the user use the selector to further enhance their visibility
+1. Set important POIs as visible by default and let the user use the selector to further enhance their visibility. [Change Link](https://github.com/benjaminsunliu/ConUMap/pull/200/changes/3567953a8a347f09bbfad6fd07319aa82e44b146#diff-e0df713f004172275e2f3b857a487d097fcfe1acd8056c55cae63685096b3e8eR18-R20)
 2. This issue links back to the A/B Test -> by adding a navigator view within the floor plan viewer, users should locate the feature faster and with ease
 
 <img width="278" height="356" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />

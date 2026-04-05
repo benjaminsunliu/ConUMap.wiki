@@ -291,6 +291,24 @@
         <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/d1fb6d0b3ac45212c43c18454dc756e61dc53739#diff-5e98260f84b45d25705c90e21987bebd6df63d6f3b31d57bc807960ce038dd6b">Commit</a> <code>indoorNavigationCommand.ts</code>.
       </td>
     </tr>
+    <tr>
+      <td>Extract Function</td>
+        <td> Extracted common logic for navigation into <code>navigate</code> function. This function is then called in <code>navigateToBuilding</code> and the new funciton <code>navigateToPOI</code> <a href="https://github.com/benjaminsunliu/ConUMap/pull/197">PR #197</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/097b58cd24413ed89ef210f20e64b56e6515604c#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R522">Commit</a> <code>(Lines 522-543, 559, 570) map-viewer.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Change Function Declaration</td>
+        <td> Changed the function signature of focusBuilding to go from a BuildingInfo object to a pair of coordinate. This was to make it more generic and so that it could be reused for POI as well as Buildings.<a href="https://github.com/benjaminsunliu/ConUMap/pull/197">PR #197</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/097b58cd24413ed89ef210f20e64b56e6515604c#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R345">Commit</a> <code>(Lines 345, 375, 416, 672) map-viewer.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Extract Function</td>
+        <td> Extracted all pre routings steps such as clearing variables and animations to a seperate function so it can be used in routing for POI and Buildings<a href="https://github.com/benjaminsunliu/ConUMap/pull/197">PR #197</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/0fd59e2a5378c1037e6e7f3477db8ed925fdbdea#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R428">Commit</a> <code>(Lines 429-441, 417, 425) map-viewer.tsx</code>.
+      </td>
+    </tr>
 
   </tbody>
 </table>

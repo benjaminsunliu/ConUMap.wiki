@@ -261,6 +261,18 @@ https://github.com/user-attachments/assets/12165cb2-0b61-4f9e-9366-40003b06ee8a
 
 https://github.com/user-attachments/assets/e9b2000b-c605-4367-80a9-c81abc25b913
 
+## US4.01 : User can locate rooms on a specific floor)
+
+[AT4.01.01](https://github.com/benjaminsunliu/ConUMap/issues/140)
+
+https://github.com/user-attachments/assets/4f9b950e-c26f-4cbf-bfa5-36c1184c2980
+
+## US4.06 : User can view directions between rooms in different buildings and campuses
+
+[AT4.06.01](https://github.com/benjaminsunliu/ConUMap/issues/151)
+
+https://github.com/user-attachments/assets/5423d476-02b1-4466-a3f1-81e8dcb6cebf
+
 ## US5.01 : Show the outdoor points of interest within range
 
 [AT5.01.01](https://github.com/benjaminsunliu/ConUMap/issues/187)

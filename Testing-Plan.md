@@ -3,12 +3,14 @@
 We will provide the description of unit testing activities and the testing report on a sprint-by-sprint basis to maintain a timeline of how testing has evolved over the course of development.
 
 ## Sprints 1 & 2
+
 Unit testing was conducted using Jest. The tests cover the main interactive components of the app:
-* **MapViewer** - renders the map, markers, clusters and polygons and also handles interactions like pressing and dragging the map.
-* **LocationModal** - displayed when the location settings are not enabled
-* **LocationButton** - allows the user to center or request location
-* **CampusToggle** - switches between the SGW and Loyola campuses
-* **BuildingInfoPopup** - displays information on the selected building
+
+- **MapViewer** - renders the map, markers, clusters and polygons and also handles interactions like pressing and dragging the map.
+- **LocationModal** - displayed when the location settings are not enabled
+- **LocationButton** - allows the user to center or request location
+- **CampusToggle** - switches between the SGW and Loyola campuses
+- **BuildingInfoPopup** - displays information on the selected building
 
 The renderCluster function could not be unit-tested directly because it is defined within the MapViewer component and is not exported. The behaviour was verified manually and indirectly by testing the MapViewer component.
 
@@ -17,17 +19,21 @@ The total number of tests is shown below.
 <img width="289" height="77" alt="Screenshot 2026-02-09 at 2 37 24 PM" src="https://github.com/user-attachments/assets/ace8620a-06ce-498c-8650-355e6b9267f4" />
 
 ## Sprint 3
+
 We continued using Jest with Typescript for our unit testing. Testing was expanded to cover the components:
-* **BuildingSelection** - Allows the user to enter a start and end location for navigation
-* **HighlightUserBuilding** - Testing the specific functionality that highlight the building the user is currently in
-* **GetBuildingPolygons** - Tests a utility functions that queries our data to get the outlines of buildings
+
+- **BuildingSelection** - Allows the user to enter a start and end location for navigation
+- **HighlightUserBuilding** - Testing the specific functionality that highlight the building the user is currently in
+- **GetBuildingPolygons** - Tests a utility functions that queries our data to get the outlines of buildings
 
 The total number of tests is shown below:
 
 <img src="./assets/testing/sprint3-total-tests.png" height="77"/>
 
 ## Sprint 4
+
 The unit tests we added matched the components used in the newly-implemented features this sprint. They were:
+
 - **building-info-popup.tsx** - Popup showing building, info. Functionalities to set building as start and destination were added and tested
 - **building-selection.tsx** - Building selection for navigation were added and tested
 - **routes-info-popup.tsx** - Navigation popup for directions of different modes was added and tested
@@ -38,6 +44,19 @@ The unit tests we added matched the components used in the newly-implemented fea
 The total number of tests is shown below:
 
 <img width="268" height="87" alt="image" src="https://github.com/user-attachments/assets/51e80222-6cc7-49a0-af6b-55d83d4bab62" />
+
+## Sprint 5
+
+Continuing with our standard testing philosophy, we added tests _for every single feature_ added this sprint to achieve our coverage goals and high acceptance criteria for a feature to be considered as **complete**.
+
+The components that were tested were:
+
+- **Indoor navigation viwer** - Our main component for viewing floors and navigating inside concordia buildings.
+- **Shuttle integraton with our current map viewer** - Thouroughly tested integration of the live shuttle data integration with the rest of our application.
+- **Concordia API Connection** - The connection to the Concordia API for getting classes for a particular student using their Concordia Credentials.
+- **Calendar view** - The main view for displaying all classes a particular is currently taking as well as the integration with navigating to the next class.
+
+![sprint 5 total tests](./assets/testing/sprint5-total-tests.png)
 
 # Test Code Coverage
 
@@ -79,72 +98,77 @@ Coverage Report:
 - Line Coverage: 94.6%
 - Total Number of Unit Tests: 173
 
-
 Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and external integrations
 
 # Acceptance Testing
 
-Acceptance testing is used to verify that implemented features meet the requirements defined by the Product Owner.                         
+Acceptance testing is used to verify that implemented features meet the requirements defined by the Product Owner.
 
 For each feature, an acceptance test issue is created and labelled as an acceptance test. Each issue clearly describes the user acceptance flow and acceptance criteria that must be satisfied for the feature to be considered complete.
 
 ### Release 1 Acceptance Tests
+
 The list of acceptance tests signed off by the product owner for Release 1 can be accessed through the following GitHub filter:
 
 https://github.com/benjaminsunliu/ConUMap/issues?q=label%3A%22acceptance%20test%22+is%3Aclosed+milestone%3A%22Release%201%22
 
 This link shows all issues that:
 
-* are labelled acceptance test
+- are labelled acceptance test
 
-* are closed
+- are closed
 
-* belong to the Release 1 milestone
+- belong to the Release 1 milestone
 
 ### Release 2 Acceptance Tests
+
 The list of acceptance tests signed off by the product owner for Release 2 can be accessed through the following GitHub filter:
 
 https://github.com/benjaminsunliu/ConUMap/issues?q=label%3A%22acceptance%20test%22+is%3Aclosed+milestone%3A%22Release%202%22
 
 This link shows all issues that:
 
-* are labelled acceptance test
+- are labelled acceptance test
 
-* are closed
+- are closed
 
-* belong to the Release 2 milestone
+- belong to the Release 2 milestone
 
 ### Release 3 Acceptance Tests
+
 The list of acceptance tests signed off by the product owner for Release 3 can be accessed through the following GitHub filter:
 
 https://github.com/benjaminsunliu/ConUMap/issues?q=label%3A%22acceptance%20test%22+is%3Aclosed+milestone%3A%22Release%203%22
 
 This link shows all issues that:
 
-* are labelled acceptance test
+- are labelled acceptance test
 
-* are closed
+- are closed
 
-* belong to the Release 3 milestone
+- belong to the Release 3 milestone
 
 # End-2-End Tests
 
 End-to-end testing was conducted using Maestro. The user acceptance flow and acceptance criteria are defined in the corresponding Acceptance Test issues. The recordings below show the execution of our end-to-end tests.
 
 ## Running Maestro Tests / Automation Research
+
 We have explored the following methods for running maestro tests:
+
 - Run Maestro locally on a developer machine:
->This is the simplest way of running the maestro tests. A developer runs the React Native app on an emulator or simulator and executes Maestro flows with the CLI. It is useful for initial experimentation, debugging and acceptable for our current requirements of just uploading videos of the tests, but it is not automated at the team level yet.
+
+  > This is the simplest way of running the maestro tests. A developer runs the React Native app on an emulator or simulator and executes Maestro flows with the CLI. It is useful for initial experimentation, debugging and acceptable for our current requirements of just uploading videos of the tests, but it is not automated at the team level yet.
 
 - Run Maestro CLI inside GitHub Actions
->This is a more realistic next step if we want CI automation without adopting cloud infrastructure right away. In this setup, GitHub Actions would build the app, boot an emulator or simulator, then run maestro test as part of the pipeline and upload artifacts. This keeps everything inside our existing CI, but it also means that we have to manage device setup and the extra complexity that comes with mobile runners. Currently we have not found an acceptable way to do this.
+  > This is a more realistic next step if we want CI automation without adopting cloud infrastructure right away. In this setup, GitHub Actions would build the app, boot an emulator or simulator, then run maestro test as part of the pipeline and upload artifacts. This keeps everything inside our existing CI, but it also means that we have to manage device setup and the extra complexity that comes with mobile runners. Currently we have not found an acceptable way to do this.
 
 [Maestro Workflows](https://github.com/mobile-dev-inc/Maestro/tree/main/.github/workflows)
 
 [Maestro CLI](https://docs.maestro.dev/maestro-cli)
 
 - Use GitHub Actions to trigger Maestro Cloud
-> A simpler option to automate our maestro tests would be to use Maestro Cloud. The workflow would still build the React Native app in GitHub Actions, but instead of running tests on self-managed emulators, it would upload the app and flows to Maestro Cloud for execution. The problem with this is that it seems to be paid. However, there is a free trial option that we can try just to show the automation.
+  > A simpler option to automate our maestro tests would be to use Maestro Cloud. The workflow would still build the React Native app in GitHub Actions, but instead of running tests on self-managed emulators, it would upload the app and flows to Maestro Cloud for execution. The problem with this is that it seems to be paid. However, there is a free trial option that we can try just to show the automation.
 
 [Maestro Cloud](https://maestro.dev/cloud)
 
@@ -166,8 +190,7 @@ https://github.com/user-attachments/assets/872a1968-f722-478a-9ae3-5ee79ad98946
 
 https://github.com/user-attachments/assets/bf9c8f00-1019-44bf-9e1a-bc4da8ae42f8
 
-## US1.04 Show pop-up additional building information 
-
+## US1.04 Show pop-up additional building information
 
 [AT1.04.01](https://github.com/benjaminsunliu/ConUMap/issues/85)
 
@@ -183,10 +206,7 @@ https://github.com/user-attachments/assets/6664868b-bf72-45e8-b79a-feaf489c135a
 
 [AT2.03.01](https://github.com/benjaminsunliu/ConUMap/issues/92)
 
-
 https://github.com/user-attachments/assets/d963a4df-6f24-4535-9a68-3b6922ee7a4b
-
-
 
 https://github.com/user-attachments/assets/dba70e8d-3631-4e4a-871d-6b0c984dae07
 
@@ -200,17 +220,13 @@ https://github.com/user-attachments/assets/8ac19a65-d7ca-4a5c-96af-c448347132e3
 
 [AT3.02.01](https://github.com/benjaminsunliu/ConUMap/issues/110)
 
-
 https://github.com/user-attachments/assets/12165cb2-0b61-4f9e-9366-40003b06ee8a
-
 
 ## US3.03 : Generate directions to my next class (based on the current time)
 
 [AT3.03.01](https://github.com/benjaminsunliu/ConUMap/issues/114)
 
-
 https://github.com/user-attachments/assets/e9b2000b-c605-4367-80a9-c81abc25b913
-
 
 # Usability Testing
 
@@ -218,27 +234,27 @@ The three main types of usability testing under consideration are moderated, sem
 
 During our last PO meeting, our Product Owner encouraged us to look into Online Usability Testing and explore the option. Hence, we have found multiple online tools that support online Usability Testing. Below are the best tools we have discovered (ranked best by popularity and positive reviews). Each will be briefly introduced, have its pros and cons presented, and lastly, an overall conclusion on the tool to be used will be made.
 
-[1] ]B. Krawczyk, “Moderated usability testing: All you need to know - LogRocket Blog,” LogRocket Blog, Aug. 05, 2024. https://blog.logrocket.com/ux-design/moderated-usability-testing/ 
+[1] ]B. Krawczyk, “Moderated usability testing: All you need to know - LogRocket Blog,” LogRocket Blog, Aug. 05, 2024. https://blog.logrocket.com/ux-design/moderated-usability-testing/
 
-* **Lyssna**
-<br><img width="702" height="306" alt="image" src="https://github.com/user-attachments/assets/932a3300-959e-4dd8-8850-8971bf1275db" /><br>
-Lyssna is a popular usability testing tool used by startups. It supports moderated online usability testing. Besides Testing, it has a Recruitment feature, where testers are found and recruited on the site.
-<br><img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/f3a0c020-297d-46d1-81eb-35ba437d1c52" /><br>
-<img width="336" height="296" alt="image" src="https://github.com/user-attachments/assets/5d0b108f-b21e-4018-84f1-4a8ff2163c9f" /><br>
+- **Lyssna**
+  <br><img width="702" height="306" alt="image" src="https://github.com/user-attachments/assets/932a3300-959e-4dd8-8850-8971bf1275db" /><br>
+  Lyssna is a popular usability testing tool used by startups. It supports moderated online usability testing. Besides Testing, it has a Recruitment feature, where testers are found and recruited on the site.
+  <br><img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/f3a0c020-297d-46d1-81eb-35ba437d1c52" /><br>
+  <img width="336" height="296" alt="image" src="https://github.com/user-attachments/assets/5d0b108f-b21e-4018-84f1-4a8ff2163c9f" /><br>
 
-* **Maze**
-<br><img width="80" height="34" alt="image" src="https://github.com/user-attachments/assets/3d1ae9d7-32b9-49cb-b0e4-f55c638f070e" /><br>
-<img width="592" height="465" alt="image" src="https://github.com/user-attachments/assets/3b72280e-a3fd-4601-95d3-2f0aafcc69ac" /><br>
-Maze is another Research and Usability Platform, which, unlike Lyssna, provides services up-to-date with current technologies— namely with its Maze AI service. Similar to the previous platform, a free tier is indeed offered, yet it is even more restricted and doesn’t allow moderated usability testing (the latter is only available for Enterprise plans). One of its best marketed points is that it’s a rapid testing platform which supports various UI&UX tools such as Figma, Adobe, etc and provides Maze Experiments, survey-styled follow-ups created with the platform’s Maze AI.<br>
+- **Maze**
+  <br><img width="80" height="34" alt="image" src="https://github.com/user-attachments/assets/3d1ae9d7-32b9-49cb-b0e4-f55c638f070e" /><br>
+  <img width="592" height="465" alt="image" src="https://github.com/user-attachments/assets/3b72280e-a3fd-4601-95d3-2f0aafcc69ac" /><br>
+  Maze is another Research and Usability Platform, which, unlike Lyssna, provides services up-to-date with current technologies— namely with its Maze AI service. Similar to the previous platform, a free tier is indeed offered, yet it is even more restricted and doesn’t allow moderated usability testing (the latter is only available for Enterprise plans). One of its best marketed points is that it’s a rapid testing platform which supports various UI&UX tools such as Figma, Adobe, etc and provides Maze Experiments, survey-styled follow-ups created with the platform’s Maze AI.<br>
 
 <img width="319" height="146" alt="image" src="https://github.com/user-attachments/assets/2d466132-13cb-4ad9-8a65-e2bdaca6da89" /><br>
 <img width="328" height="194" alt="image" src="https://github.com/user-attachments/assets/92c66a0a-be64-407b-a8a9-a2f5e8d4a134" /><br>
 
-* **UseBerry**
-<br><img width="540" height="307" alt="image" src="https://github.com/user-attachments/assets/efc75753-14de-483d-b96a-2ef37632bed8" /><br>
-UseBerry is a platform similar to Lyssna. A main difference it has is that it offers mostly unmoderated testing. Besides testing, the platform offers Five-Second-Tests, tests that last five seconds in order to better assess the tested product's visual clarity and the user’s intuition in using it.<br>
-<img width="320" height="98" alt="image" src="https://github.com/user-attachments/assets/f1fbaa65-333f-48a0-9e7a-9d410a93206c" /><br>
-<img width="325" height="114" alt="image" src="https://github.com/user-attachments/assets/e753a496-38f8-4d91-93a1-5623e643b093" /><br>
+- **UseBerry**
+  <br><img width="540" height="307" alt="image" src="https://github.com/user-attachments/assets/efc75753-14de-483d-b96a-2ef37632bed8" /><br>
+  UseBerry is a platform similar to Lyssna. A main difference it has is that it offers mostly unmoderated testing. Besides testing, the platform offers Five-Second-Tests, tests that last five seconds in order to better assess the tested product's visual clarity and the user’s intuition in using it.<br>
+  <img width="320" height="98" alt="image" src="https://github.com/user-attachments/assets/f1fbaa65-333f-48a0-9e7a-9d410a93206c" /><br>
+  <img width="325" height="114" alt="image" src="https://github.com/user-attachments/assets/e753a496-38f8-4d91-93a1-5623e643b093" /><br>
 
 Conclusion:
 Due to the nature of our product, that is, it being a campus navigation app, purely relying on a Figma clickable prototype for usability testing will not be truly representative of the experience and frustrations our users might experience while using ConUMaps.
@@ -247,7 +263,7 @@ Interestingly, companies like Apple have conducted active moderated usability te
 
 We will be performing Usability Tests in two waves: Exploratory Usability Testing and Full Usability Testing. In both, the moderator will start an instance and have the tester download the ExpoGo app and scan a QR code to begin testing.
 
-[2] “Achieving Greater Accuracy for Map Software with In-market Raters,” Appen.com, 2020. https://www.appen.com/case-studies/greater-map-software-accuracy 
+[2] “Achieving Greater Accuracy for Map Software with In-market Raters,” Appen.com, 2020. https://www.appen.com/case-studies/greater-map-software-accuracy
 
 **--> We will conduct two waves of active guerilla-type semi-moderated and moderated testing respectively**
 
@@ -255,14 +271,14 @@ We will be performing Usability Tests in two waves: Exploratory Usability Testin
 
 We have the privilege to have access to @Hack CTF’s participant base of 1008 students from various universities across all provinces. Testing with such a user base is really interesting since the competition participants are required to navigate from one campus building to another, and some, not knowing how to navigate, could greatly benefit by using ConUMaps, actually testing it in real time to reach a goal. Missing out on such an opportunity would be disappointing. This is why we plan on having two separate sets of usability tests.<br><img width="625" height="347" alt="image" src="https://github.com/user-attachments/assets/3255c969-9594-40b1-8966-29fdc1df4a9d" /> <br><br>
 
-
 <img width="662" height="64" alt="image" src="https://github.com/user-attachments/assets/014281f7-5276-4e6c-b353-ddf73746484a" /><br>
 The following will be a semi-moderated usability test conducted during the @Hack CTF competition. Users will be encouraged to download ExpoGo, scan the QR code, and explore the app. They will be prompted for feedback on the layout and design, and will be encouraged to use it during the event. Each user will have to fill out a survey about their experience and will be given an email to reach out to if they notice any bugs.
 This preliminary usability testing will help us gather insight and help us improve and prepare our app for the full, thorough usability testing (2nd Wave).
 
-*By filling out the survey, the testers will also inform us of their intent to participate in our second set of usability tests. This will help us recruit future testers and potential users. It is important to note that this first set of tests will target a larger audience, as opposed to the last set of usability tests, which would select a few participants.
+\*By filling out the survey, the testers will also inform us of their intent to participate in our second set of usability tests. This will help us recruit future testers and potential users. It is important to note that this first set of tests will target a larger audience, as opposed to the last set of usability tests, which would select a few participants.
 
 ### User Group Characteristics- 1st Wave of testing
+
 Students from Canadian universities (Concordia, UofT, etc) of different genders and ages (19-25). The latter are @Hack CTF attendees, based on past statistics, 80% of participants are Concordia University students. Nevertheless, we expect not all participants to be familiar with Concordia's campus as detailed in the Research section above.
 
 <img width="458" height="49" alt="image" src="https://github.com/user-attachments/assets/0280620b-9684-46c5-a64b-c4eaa92cf10c" />
@@ -271,44 +287,49 @@ This one is the rigorous part of our Usability Testing endeavors. Selected users
 
 Later, all data will be mapped into Miro and analyzed for analytics.
 Some tasks the users will be prompted to perform will be as follows:<br>
-* Switch from the Loyola campus to the SGW campus
-* Find the Hall Building
-* View the Hall Building opening hours
-* Get directions to the Hall building
-* Select the walking navigation option
-* Select the Concordia Shuttle navigation option
-* Select the Accessibility Navigation parameter
-* Start the navigation
 
-* Open the Class Schedule in the app
-* View the directions to your next class
+- Switch from the Loyola campus to the SGW campus
+- Find the Hall Building
+- View the Hall Building opening hours
+- Get directions to the Hall building
+- Select the walking navigation option
+- Select the Concordia Shuttle navigation option
+- Select the Accessibility Navigation parameter
+- Start the navigation
 
-* Search for the following classroom: MB 3.210
-* View navigation routes
-* Select the Bus navigation option
-* Start the classroom navigation
-*at this stage, the moderator will follow the user and observe how they use the app to navigate indoors and outdoors
+- Open the Class Schedule in the app
+- View the directions to your next class
+
+- Search for the following classroom: MB 3.210
+- View navigation routes
+- Select the Bus navigation option
+- Start the classroom navigation
+  \*at this stage, the moderator will follow the user and observe how they use the app to navigate indoors and outdoors
 
 ### User Group Characteristics- 2nd Wave of testing
+
 During the first wave of testing, participants filled out a survey where they indicated whether they were a Concordia student and if they wished to partake in further tests.
 For this stage of testing, a small sample of Concordia students (survey responders) will be selected. In-person meetings will later be scheduled for monitored usability testing.
 
 ## Metrics
-*List the metrics that you will use along with a description/definition.*
+
+_List the metrics that you will use along with a description/definition._
 
 For the first wave of testing we will be collecting qualitative data about our application via a google forms survey.
 
 For the second wave of testing (which will be moderated) we will collect the following metrics:
+
 - Measure the time it takes for a user to find directions
 - Measure the amount of misclicks and lags that happen while the user is navigating-> from Maze Recordings
 - Overall user satisfaction at each stage of the task at hand
-- Overall task success rate 
+- Overall task success rate
 - Heatmaps
 - User’s ability to perform tasks autonomously (track the number of times they ask questions or require assistance– note down the question as well)
 
-### Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment)  *testing will happen in person
+### Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment) \*testing will happen in person
 
 ## Test results- First Wave of Usability Testing (Conducted on March 7th)
+
 Google Forms questions can be accessed here: https://docs.google.com/forms/d/1PR-ibX5Zxbr6jFmCiALPqGBr55MC-1-no5BHwbL7RQc/edit <br>
 Participants have been approached during @Hack's career fair. In total, 14 responses have been collected which is a good sample size for the First Wave of Usability. Below are the graphs and statistics obtained from a quick dry-run of the navigation functionalities:<br>
 <img width="587" height="233" alt="image" src="https://github.com/user-attachments/assets/e6128b99-290d-44a3-8231-72c9483518e0" /><br>
@@ -324,6 +345,7 @@ Participants have been approached during @Hack's career fair. In total, 14 respo
 <img width="598" height="318" alt="image" src="https://github.com/user-attachments/assets/2f0d4ae1-fcff-463c-bc18-bd1de4363bfd" /><br>
 
 ## Analysis and actions- First Wave of Usability Testing
+
 As discussed above, 14 people have participated in the First Wave of Usability testing. This is a good sample size since not all participants will be contacted; indeed the survey is a Convenience-style survey where users can inform us of their interest to get involved in the second wave. More importantly, out of all participants from the First Wave, only Concordia Students who agree to be contacted will be brought in for the Second Wave of Tests. Later, in person meetings will be arranged to conduct the Second Wave with each selected participant. <br>
 What we can infer from the survey results: <br>
 A good portion of the responders (42.9%) were Concordia students familiar with the campus, the other 57.9% were outsiders unfamiliar with the campus. Indeed, conducting a provisionary First Wave of testing during a Hackathon proved to be a great idea since we received unbiased participants who can truly assess if our app is clear and makes the campus easier to navigate.<br>
@@ -334,55 +356,55 @@ Overall, 78.6% stated that they are highly likely to use ConUMaps to navigate on
 
 Lastly, 6 participants agreed to be part of the second wave of testing. Having recorded their personal emails, we will reach out to each one of them to book in person appointments for the most rigorous round of Usability Testing, the Second Wave.
 
-
 ## Second Wave of Usability Testing (Issues and Solutions identified)
+
 https://docs.google.com/document/d/1vK3lP-W4dGi659AWoX4kTGoRxSnlMk_XsBdcSyc9utU/edit?tab=t.iic0m1129ujz
 
 Following on the comments and recommendations given during the 3rd Deliverable, we have conducted a total of 4 different Usability Tests on top of testing done during Phase 1 and have collected Quantitative and Qualitative data. To add, in order to deliver more data for our last Deliverable, we have recruited a total of 25 participants for Usability Testing (Phase 2)
 
 **Overview of Issues identified for each Usability Test Conducted, followed by the Solutions:**
-*more details about each test can be found below
+\*more details about each test can be found below
 
 **Issues identified during the Preference Usability Test (floor layout design):**
-1. Users preferred the detailed design, yet some wished to receive a larger font for the classrooms because they found the current one too small to read (written comments that were reported).
-2. Few misclicks occurred, however to further from the heat maps we noticed that some users tried interacting with the Instructions pop-up. 
 
+1. Users preferred the detailed design, yet some wished to receive a larger font for the classrooms because they found the current one too small to read (written comments that were reported).
+2. Few misclicks occurred, however to further from the heat maps we noticed that some users tried interacting with the Instructions pop-up.
 
 **Solutions to the issues of the Preference Usability Test:**
+
 1. Increase the font size for accessibility
 2. Since our PO recommended that we remove it altogether to reduce visual clutter, we decided that removing the Instructions window would prevent unwanted interactions from the user and increase efficiency
 
-
 **Issues recorded during A/B Testing (feature to view indoor floor plans: multiple buttons for each floor VS slider floor selector):**
+
 1. The “Buttons design” (Design#1) had multiple UX issues, but due to it being the least efficient design (read the results section to see why), we will not be tackling its issues
 2. The slider design was harder to manipulate than we thought initially. It was extremely sensitive, and some users– even though the slider design performed best– wanted to see changes
 3. Having multiple views just to trigger the Indoor Navigation made some users frustrated (taking too much time)
 
-
-
 **Solutions:**
+
 1. Not Applicable since we went with the efficient design instead (Design#2)
 2. Some users noted in comments that they liked the slider but wished to have a 3rd option to better select the floors-- a user reported that they had a hand injury and that the buttons design was horrific for them and that the slider was a better, yet they suggested buttons or a dropdown to navigate floors within the slider. For simplicity, we refactored the chosen design to contain buttons: Previous and Next Floor to ease floor navigation.
 3. Add an indoor navigation container near the floor plans view for direct access to navigation tools
 
-
 **Issues found during the in-person guerrilla Usability Testing:**
-1. The tests have gone smoothly; some users were even anticipating steps which showed how intuitive our design was. Users were filmed with permission such that we could rewatch the test to note down the time taken per task as well as notice discrepancies. Only one issue has been mentioned and recorded: outdoor POI markers were a bit too large and covered the building markers; users found it difficult to use. 
 
+1. The tests have gone smoothly; some users were even anticipating steps which showed how intuitive our design was. Users were filmed with permission such that we could rewatch the test to note down the time taken per task as well as notice discrepancies. Only one issue has been mentioned and recorded: outdoor POI markers were a bit too large and covered the building markers; users found it difficult to use.
 
 **Solution:**
-1. Make the POI outdoor markers a bit smaller and have building markers overlay on top of them
 
+1. Make the POI outdoor markers a bit smaller and have building markers overlay on top of them
 
 **Issues recorded during the Maze full-scale usability test:**
 Since unrefactored designs shown previously have also been used, the comments above are equally applicable for this test. Hence, only new issues will be reported below as the previous ones have a set-out plan to be addressed.
+
 1. Some users seemed to take a lot of time to locate the indoor POI selector
 2. Users took longer to trigger the indoor search, some misclicked and were stuck in the floor viewer
 
 **Solutions:**
+
 1. Set important POIs as visible by default and let the user use the selector to further enhance their visibility
 2. This issue links back to the A/B Test -> by adding a navigator view within the floor plan viewer, users should locate the feature faster and with ease
-
 
 <img width="278" height="356" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />
 <img width="279" height="220" alt="image" src="https://github.com/user-attachments/assets/6a804693-c92e-4c9b-8ebe-6a3844595dac" />
@@ -403,7 +425,7 @@ Analyzing the results, we find that indeed, Design#1 had better user engagement,
 <img width="301" height="230" alt="image" src="https://github.com/user-attachments/assets/cbb4fa58-1954-46ca-81d9-ab6cb17a5050" />
 <br>
 
-By observing user session recordings, we can find multiple misclicks of the user tapping on the classroom layout to obtain the missing information, even though such parts were not interactive. 
+By observing user session recordings, we can find multiple misclicks of the user tapping on the classroom layout to obtain the missing information, even though such parts were not interactive.
 <img width="400" height="288" alt="image" src="https://github.com/user-attachments/assets/fc9b4377-f0f5-440d-946a-fac003d98cff" />
 <br>
 
@@ -418,7 +440,7 @@ A few user comments on Design#1
 <br>
 <img width="448" height="344" alt="image" src="https://github.com/user-attachments/assets/9be07284-f4e3-4371-8cf5-c0093f81c345" />
 
-### A/B Usability Testing (Accessing a Building’s  Floor Plans)
+### A/B Usability Testing (Accessing a Building’s Floor Plans)
 
 To better decide on the design to implement for the Building Floor Plan Access, we have conducted A/B usability testing to assign test users on two different design paths to determine which one performs the best.
 
@@ -439,10 +461,11 @@ Although it has a success rate of 100%, implying that all users were able to und
 On the other hand, when it comes to the second design, the Slider, it has been recorded that users had an easier experience interacting with it. Indeed, this design obtained a higher usability score compared to the first design, that is, a total usability score of 94, and a total average time of roughly 50% of the time recorded for the button design (10.8s compared to 20.7s) <br>
 <img width="568" height="297" alt="image" src="https://github.com/user-attachments/assets/1be57d37-f42a-412e-9d55-789f928d63ab" />
 <br>
-Observing such results, we infer that the Slider design is the one to be implemented. However, the latter has room for improvement, namely its 11% misclick rate. To add, certain users enjoyed the slider, but wished to have a centralized drop-down menu design instead. Upon further consideration, implementing such a change would increase efficiency. Indeed, instead of sliding a bar to select a floor, users would receive a drop-down design that would reduce the scrolling a user would need to do to select a floor. A drop-down menu is more user-friendly than a slider, making it an ideal design improvement to implement. *Usability Testing results for the drop-down menu (centralized button) option are documented under the 3rd usability test.
+Observing such results, we infer that the Slider design is the one to be implemented. However, the latter has room for improvement, namely its 11% misclick rate. To add, certain users enjoyed the slider, but wished to have a centralized drop-down menu design instead. Upon further consideration, implementing such a change would increase efficiency. Indeed, instead of sliding a bar to select a floor, users would receive a drop-down design that would reduce the scrolling a user would need to do to select a floor. A drop-down menu is more user-friendly than a slider, making it an ideal design improvement to implement. \*Usability Testing results for the drop-down menu (centralized button) option are documented under the 3rd usability test.
 <br>
 
 ### Full-Scale Usability Testing with Maze (“exploration”)
+
 During our First Phase of testing, we have encountered multiple issues with the platform: screen recording wouldn’t be enabled automatically for users testing on a mobile device and Maze doesn’t support app prototypes, meaning that with a website implementation, some users with smaller screens had a zoomed-out interface which increased misclicks and made navigation harder.
 A solution: we encouraged users to download the Maze Participate app in order to have screen recordings enabled for mobile testers.
 
@@ -453,8 +476,7 @@ The following test was semi-moderated and allowed users to explore our app more 
 
 Following our Preference Usability Test, we implemented Design#1 with a slight correction advised by our PO. As a result, it has been recorded that users took on average 24.7seconds, a 135% decrease compared to the initial time taken by users during the first set of testing (33.35). With fewer components to observe and interact with, users took less time to complete the task, increasing the overall efficiency of ConUMaps.
 
-
-In accordance with our A/B Testing results, we implemented the Slider Design with a slight twist of having a drop-down menu to select the floors. Initially, it took users 10.8s to complete the task; with the latest design refactoring, it took users 8.5s, a 79% decrease, which improves our app usability and user experience. 
+In accordance with our A/B Testing results, we implemented the Slider Design with a slight twist of having a drop-down menu to select the floors. Initially, it took users 10.8s to complete the task; with the latest design refactoring, it took users 8.5s, a 79% decrease, which improves our app usability and user experience.
 
 Guerilla Testing Data:
 <img width="681" height="216" alt="image" src="https://github.com/user-attachments/assets/98c8e23b-39d6-4d54-bc3e-838e56c9a03d" />
@@ -464,6 +486,7 @@ Guerilla Testing Data:
 The “dry-run” usability testing refers to our Phase 1 Usability testing. As discussed during the last deliverable, we have divided our Usability Testing plan into two phases. During the first phase, some participants had the chance to experiment with our early design prototype on Expo Go. The recorded average time has been unfortunately approximated, ergo we know for a fact that more than two minutes were taken per user. To make a proper estimation as engineers, we have set the average time to 120seconds in order to better illustrate the weaknesses of our early prototype. We could have not included such a data point, yet we believe that adding it better illustrates our app’s progression. Indeed, such an estimation is a direct correlation from our Deliverable 3 Usability Test being restricted to qualitative data only.
 
 ### In-Person Guerilla Testing Footage
+
 We have compiled some clips taken from the recordings of the in-person guerilla testing. The full recordings were what we used to calculate completion times for various tasks. Only short clips are shown because of the limit on file upload sizes.
 
 https://github.com/user-attachments/assets/1bb5d92a-34fa-492e-8a63-a9fd56b90eab
@@ -474,42 +497,42 @@ https://github.com/user-attachments/assets/975f7867-bbaf-4e1f-8e9e-0d9006f10bbb
 
 https://github.com/user-attachments/assets/b28131a7-a1e6-48b1-b949-a307f3cf7bd2
 
-
-
-
-
-
 # Performance Testing
+
 Performance testing is used to evaluate the speed, responsiveness, and stability of the mobile application during user interactions such as building search, route generation, and navigation between campuses.
 
 Tools Researched
 
-* React Native Performance Monitor
-* React Developer Tools
-* Firebase Performance Monitoring
+- React Native Performance Monitor
+- React Developer Tools
+- Firebase Performance Monitoring
 
 ### Selected Tools
+
 React Native Performance Monitor and React Developer Tools (Profiler)
 
 These tools were selected because they provide real-time monitoring of UI performance and component rendering behaviour during user interactions.
+
 ### Metrics Evaluated
-* Frame Rate (FPS)
+
+- Frame Rate (FPS)
 
   Measures the smoothness of UI updates by tracking how many frames are rendered per second. It displays the performance of both the JavaScript thread and the native UI thread.
 
-* React Component Rendering Time
+- React Component Rendering Time
 
   Measured using the React DevTools Profiler to analyze how long components take to render during user interactions.
-* Layout and Passive Effects Execution Time
+
+- Layout and Passive Effects Execution Time
 
   Evaluates the time spent executing layout effects and passive effects, which represent side effects triggered after the rendering process.
-
 
 <img width="1077" height="544" alt="Screenshot 2026-03-08 at 8 02 34 PM" src="https://github.com/user-attachments/assets/236ac31e-fd6a-4e09-8204-348bb2c12412" />
 
 Building Selection Interaction
-* Render duration: 12.4ms
-* Layout effects duration: 0.1ms
-* Passive effects duration: 0.8ms
+
+- Render duration: 12.4ms
+- Layout effects duration: 0.1ms
+- Passive effects duration: 0.8ms
 
 These results indicate efficient component rendering and responsive UI performance.

@@ -80,31 +80,64 @@ This is an overview of all the quality metrics for the app, updated after each s
 
 No new issues were merged into master and no issues in master were fixed either so the statistics are the same as above. Specific issues were addressed during PR reviews and never made it to master.
 
-| Improvement Effort | Reference |
-| ------------------ | --------- |
+| Improvement Effort                                            | Reference                                                                                                     |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | Fix technical debt of catastrophic backtracking vulnerability | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/a525d276547bd3d61e2f3688edf6e0f39703f35f) |
-| Remove dead code | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/431db5da68426f9c10e9483bba24d30e21939d3e) |
+| Remove dead code                                              | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/431db5da68426f9c10e9483bba24d30e21939d3e) |
 | Update package depedancies to keep vulnerabilities up to date | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/60da9f3d7df0814fcfd31e61cce86f3f4492fa3a) |
-| Address cognitive complexity in ternary operator | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/c62c62f142a3fe11d93cec01b6ef522dc15a97ba) |
-| Remove mutability of objects code dept | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/124/changes/6ece32e1de45e98d82640f97f0efed58e588435c) |
+| Address cognitive complexity in ternary operator              | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/100/changes/c62c62f142a3fe11d93cec01b6ef522dc15a97ba) |
+| Remove mutability of objects code dept                        | [COMMIT](https://github.com/benjaminsunliu/ConUMap/pull/124/changes/6ece32e1de45e98d82640f97f0efed58e588435c) |
 
 ## Sprint 4
+
 <img width="831" height="544" alt="image" src="https://github.com/user-attachments/assets/ec8e6fcc-ab26-4794-a4d4-1a796c7627a4" />
 
 - Size: 8062 new lines
 - Duplication: 0.0%
 - Documentation: 3.6%
 - Complexity:
->Cyclomatic: 503
->Cognitive: 268
+  > Cyclomatic: 503
+  > Cognitive: 268
 - Technical Debt:
->Reliability Issues: 0 min
->Maintainability Issues: 5 min
+  > Reliability Issues: 0 min
+  > Maintainability Issues: 5 min
 - Security Hotspots: 0
 - 1 Code Smells
 
 # Release 2
+
 During this release, we have adopted a more proactive approach to addressing Sonar Issues. For all PR's, we solved and address all issues before merging. This resulted in no new issues being merged into our master branch. We have also done a PR dedicacted to solving all issues from Release 1.
 
-In future releases, we plan on keeping this approach to avoid accumulating issues and to keep our repo clean, safe and maintainable. 
+In future releases, we plan on keeping this approach to avoid accumulating issues and to keep our repo clean, safe and maintainable.
 
+## Sprint 5
+
+![alt text](./assets/quality-measurements/image-7.png)
+
+- Size: 9,380 lines
+- Duplication: 0.0%
+- Documentation: 4.2%
+- Complexity:
+  > Cyclomatic: 624
+  > Cognitive: 342
+- Technical Debt:
+  > Reliability Issues: 0 min
+  > Maintainability Issues: 8 min
+- Security Hotspots: 0
+- 2 Code Smells
+
+## Sprint 6
+
+![alt text](./assets/quality-measurements/image-6.png)
+
+- Size: 9,380 lines
+- Duplication: 0.6%
+- Documentation: 2.7%
+- Complexity:
+  > Cyclomatic: 1,356
+  > Cognitive: 753
+- Technical Debt:
+  > Reliability Issues: 0 min
+  > Maintainability Issues: 8 min
+- Security Hotspots: 0
+- 2 Code Smells

@@ -346,23 +346,35 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 **Issues identified during the Preference Usability Test (floor layout design):**
 1. Users preferred the detailed design, yet some wished to receive a larger font for the classrooms because they found the current one too small to read (written comments that were reported).
 2. Few misclicks occurred, however to further from the heat maps we noticed that some users tried interacting with the Instructions pop-up. 
-Solutions to the issues of the Preference Usability Test:
+<br/>
+**Solutions to the issues of the Preference Usability Test:**
 1. Increase the font size for accessibility
 2. Since our PO recommended that we remove it altogether to reduce visual clutter, we decided that removing the Instructions window would prevent unwanted interactions from the user and increase efficiency
-
+<br/>
 **Issues recorded during A/B Testing (feature to view indoor floor plans: multiple buttons for each floor VS slider floor selector):**
 1. The “Buttons design” (Design#1) had multiple UX issues, but due to it being the least efficient design (read the results section to see why), we will not be tackling its issues
 2. The slider design was harder to manipulate than we thought initially. It was extremely sensitive, and some users– even though the slider design performed best– wanted to see changes
 3. Having multiple views just to trigger the Indoor Navigation made some users frustrated (taking too much time)
+<br/>
 **Solutions:**
 1. Not Applicable since we went with the efficient design instead (Design#2)
 2. Some users noted in comments that they liked the slider but wished to have a 3rd option to better select the floors-- a user reported that they had a hand injury and that the buttons design was horrific for them and that the slider was a better, yet they suggested buttons or a dropdown to navigate floors within the slider. For simplicity, we refactored the chosen design to contain buttons: Previous and Next Floor to ease floor navigation.
 3. Add an indoor navigation container near the floor plans view for direct access to navigation tools
-
-Issues found during the in-person guerrilla Usability Testing:
+<br/>
+**Issues found during the in-person guerrilla Usability Testing:**
 1. The tests have gone smoothly; some users were even anticipating steps which showed how intuitive our design was. Users were filmed with permission such that we could rewatch the test to note down the time taken per task as well as notice discrepancies. Only one issue has been mentioned and recorded: outdoor POI markers were a bit too large and covered the building markers; users found it difficult to use. 
+<br/>
 ** Solution: **
 1. Make the POI outdoor markers a bit smaller and have building markers overlay on top of them
+<br/>
+**Issues recorded during the Maze full-scale usability test:**
+Since unrefactored designs shown previously have been also used, the comments above are equally applicable for this test. Hence, only new issues will be reported below as the previous ones have a set-out plan to be addressed.
+1. Some users seemed to take a lot of time to locate the indoor POI selector
+2. Users took longer to trigger the indoor search, some misclicked and were stuck in the floor viewer
+<br/>
+**Solutions:**
+1. Set important POIs as visible by default and let the user use the selector to further enhance their visibility
+2. This issue links back to the A/B Test -> by adding a navigator view within the floor plan viewer, users should locate the feature faster and with ease
 
 
 <img width="278" height="356" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />

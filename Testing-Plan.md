@@ -58,6 +58,19 @@ The components that were tested were:
 
 ![sprint 5 total tests](./assets/testing/sprint5-total-tests.png)
 
+## Sprint 6
+
+We continued this sprint by testing the remaining features. Every single feature and test was autotmated.
+
+The key components were:
+
+- **Fastest path algorithm for indoor data** - The fundamental path navigation feature for indoor maps
+- **Floor & Room selection** - viewing and selecting floors for users who want to see a specific rooom
+- **Hybrid indoor and outdoor navigation** - Key component that needed integration testing with all of our previous features
+- **Outdoor & Indoor POI** - all the points of interests that needed to be shown the users both inside and outside a building.
+
+![sprint 6 total tests](./assets/testing/sprint-6-total-tests.png)
+
 # Test Code Coverage
 
 As above, the code coverage report is delivered sprint-by-sprint.
@@ -99,6 +112,26 @@ Coverage Report:
 - Total Number of Unit Tests: 173
 
 Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and external integrations
+
+## Sprint 5
+
+#### Line, Branch & Function coverage
+
+![total coverage numbers](./assets/testing/sprint5-coverage-numbers.png)
+
+#### All files coverage
+
+![all file coverage](./assets/testing/sprint5-coverage-report.png)
+
+## Sprint 6
+
+#### Line, Branch & Function coverage
+
+![total coverage numbers](./assets/testing/sprint6-coverage-numbers.png)
+
+#### All files coverage
+
+![Line coverage](./assets/testing/sprint6-line-coverage.png)
 
 # Acceptance Testing
 

@@ -345,20 +345,21 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 
 ### Preference Usability Test (Floor Layout Test)
 
-<img width="217" height="49" alt="image" src="https://github.com/user-attachments/assets/123e8989-dd94-46f7-8e55-90d483fccb31" />
+<img width="434" height="98" alt="image" src="https://github.com/user-attachments/assets/123e8989-dd94-46f7-8e55-90d483fccb31" />
 
 Most participants were able to complete the usability test, with a 92.3% success rate. Only 2 individuals were not able to fully complete the tasks, hence why the drop-off rate is 7.7%. Due to our Preference Usability Test presented a design that did not perform well with the users, resulting in a 48.3% misclick rate. Watching over the user sessions, it can be noticed that most of these misclicks indeed came from Design#1. Naturally, interpreting such results leads us to implement the other design, which drastically overperformed Design#2.
 <br>
 
-<img width="266" height="57" alt="image" src="https://github.com/user-attachments/assets/96b00c61-727c-4719-99a5-a036a2a12402" />
+<img width="325" height="35" alt="image" src="https://github.com/user-attachments/assets/9a97689f-84f8-49dd-afbf-4dfa839d0fda" />
+
 Analyzing the results, we find that indeed, Design#1 had better user engagement, as we can see by the heatmaps showing that users selected the correct elements to interact with to complete their navigation task.
 <br>
 
-<img width="603" height="461" alt="image" src="https://github.com/user-attachments/assets/cbb4fa58-1954-46ca-81d9-ab6cb17a5050" />
+<img width="301" height="230" alt="image" src="https://github.com/user-attachments/assets/cbb4fa58-1954-46ca-81d9-ab6cb17a5050" />
 <br>
 
 By observing user session recordings, we can find multiple misclicks of the user tapping on the classroom layout to obtain the missing information, even though such parts were not interactive. 
-<img width="800" height="575" alt="image" src="https://github.com/user-attachments/assets/fc9b4377-f0f5-440d-946a-fac003d98cff" />
+<img width="400" height="288" alt="image" src="https://github.com/user-attachments/assets/fc9b4377-f0f5-440d-946a-fac003d98cff" />
 <br>
 
 On average, it took users 66.7s to test both designs, meaning that for fairness, we can assume that each took on average 33.35s. A total usability score of 77 has been recorded due to the high misclick rate of the first design and the 7.7% drop-off.
@@ -370,7 +371,7 @@ Even though Design#1 was the most popular and desired one, it still had room for
 
 A few user comments on Design#1
 <br>
-<img width="896" height="689" alt="image" src="https://github.com/user-attachments/assets/9be07284-f4e3-4371-8cf5-c0093f81c345" />
+<img width="448" height="344" alt="image" src="https://github.com/user-attachments/assets/9be07284-f4e3-4371-8cf5-c0093f81c345" />
 
 ### A/B Usability Testing (Accessing a Building’s  Floor Plans)
 
@@ -379,16 +380,16 @@ To better decide on the design to implement for the Building Floor Plan Access, 
 For both designs, users had to use a “View Floor Plans” button. Interestingly, implementing a “View Floor Plans” button in the information pop-up of a building has proven to be a great choice of implementation since all users selected the element with no fault at a 0% misclick rate.
 
 Heatmap illustrating the influx of users properly interacting with the View Floor Plans button
-<img width="525" height="531" alt="image" src="https://github.com/user-attachments/assets/50e81135-6fb2-4443-99f4-73586a559d65" />
+<img width="262" height="265" alt="image" src="https://github.com/user-attachments/assets/50e81135-6fb2-4443-99f4-73586a559d65" />
 <br>
 Comparing both results, the button layout and the slider layout, we noticed that the majority of users had a significantly more positive experience using the slider compared to the group who used the button layout to view all floor plans of a building.
-<img width="1178" height="311" alt="image" src="https://github.com/user-attachments/assets/2db2b0cb-e8e7-45d2-bccd-5b2d8820568c" />
+<img width="589" height="156" alt="image" src="https://github.com/user-attachments/assets/2db2b0cb-e8e7-45d2-bccd-5b2d8820568c" />
 <br>
 Although it has a success rate of 100%, implying that all users were able to understand and complete the assigned navigation task, it is noticeable that this design has a very high misclick rate of 66%. Moreover, it has obtained a calculated usability score of 73 with an average time of 20.7s to complete the task.
 <br>
 <img width="585" height="301" alt="image" src="https://github.com/user-attachments/assets/3cd6d49f-4847-4166-8580-1eb28803cce2" />
 <br>
-<img width="896" height="169" alt="image" src="https://github.com/user-attachments/assets/94ccf45d-e7d1-4c69-add9-12cc7e7e40e6" />
+<img width="448" height="85" alt="image" src="https://github.com/user-attachments/assets/94ccf45d-e7d1-4c69-add9-12cc7e7e40e6" />
 <br>
 On the other hand, when it comes to the second design, the Slider, it has been recorded that users had an easier experience interacting with it. Indeed, this design obtained a higher usability score compared to the first design, that is, a total usability score of 94, and a total average time of roughly 50% of the time recorded for the button design (10.8s compared to 20.7s) <br>
 <img width="568" height="297" alt="image" src="https://github.com/user-attachments/assets/1be57d37-f42a-412e-9d55-789f928d63ab" />
@@ -401,7 +402,7 @@ During our First Phase of testing, we have encountered multiple issues with the 
 A solution: we encouraged users to download the Maze Participate app in order to have screen recordings enabled for mobile testers.
 
 The following test was semi-moderated and allowed users to explore our app more to complete tasks. As a result, we obtained heatmaps to better assess which elements were the most interactive as well as the total average time taken to complete the full-scale usability path to compare the average time progression. The average time taken to complete the task was 96.1seconds and the overall usability score was 80.
-<img width="896" height="587" alt="image" src="https://github.com/user-attachments/assets/6ec0c99b-73a8-473b-82d2-39458dbf5ac6" /><br>
+<img width="448" height="294" alt="image" src="https://github.com/user-attachments/assets/6ec0c99b-73a8-473b-82d2-39458dbf5ac6" /><br>
 
 ### In-Person Guerrilla Testing
 
@@ -411,10 +412,10 @@ Following our Preference Usability Test, we implemented Design#1 with a slight c
 In accordance with our A/B Testing results, we implemented the Slider Design with a slight twist of having a drop-down menu to select the floors. Initially, it took users 10.8s to complete the task; with the latest design refactoring, it took users 8.5s, a 79% decrease, which improves our app usability and user experience. 
 
 Guerilla Testing Data:
-<img width="1362" height="431" alt="image" src="https://github.com/user-attachments/assets/98c8e23b-39d6-4d54-bc3e-838e56c9a03d" />
-<img width="1128" height="619" alt="image" src="https://github.com/user-attachments/assets/70300c93-4bf7-4165-a504-6043e8e50ce3" />
-<img width="842" height="501" alt="image" src="https://github.com/user-attachments/assets/89eaf186-1d49-44d5-a3f0-51e229a7736c" />
-<img width="1049" height="570" alt="image" src="https://github.com/user-attachments/assets/8ef9e945-59b1-4f49-accd-ac310b7e71c5" /> <br>
+<img width="681" height="216" alt="image" src="https://github.com/user-attachments/assets/98c8e23b-39d6-4d54-bc3e-838e56c9a03d" />
+<img width="564" height="310" alt="image" src="https://github.com/user-attachments/assets/70300c93-4bf7-4165-a504-6043e8e50ce3" />
+<img width="421" height="251" alt="image" src="https://github.com/user-attachments/assets/89eaf186-1d49-44d5-a3f0-51e229a7736c" />
+<img width="525" height="285" alt="image" src="https://github.com/user-attachments/assets/8ef9e945-59b1-4f49-accd-ac310b7e71c5" /> <br>
 The “dry-run” usability testing refers to our Phase 1 Usability testing. As discussed during the last deliverable, we have divided our Usability Testing plan into two phases. During the first phase, some participants had the chance to experiment with our early design prototype on Expo Go. The recorded average time has been unfortunately approximated, ergo we know for a fact that more than two minutes were taken per user. To make a proper estimation as engineers, we have set the average time to 120seconds in order to better illustrate the weaknesses of our early prototype. We could have not included such a data point, yet we believe that adding it better illustrates our app’s progression. Indeed, such an estimation is a direct correlation from our Deliverable 3 Usability Test being restricted to qualitative data only.
 
 ### In-Person Guerilla Testing Footage

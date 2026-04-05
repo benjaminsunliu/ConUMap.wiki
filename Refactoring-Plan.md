@@ -262,9 +262,29 @@
   <tbody>
     <tr>
       <td>Move Hardcoded Colors to Themes file</td>
-      <td> Some colors used for the indoor navigation view and path were hardcoded. </td>
-      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/58d593e3245454faaf46cb238373f0308f150d45">Commit</a> <code>theme.ts</code>.</td>
+      <td> Some colors used for the indoor navigation view and path were hardcoded. A suggestion was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a></td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/58d593e3245454faaf46cb238373f0308f150d45">Commit</a> <code>theme.ts</code>.
+      </td>
     </tr>
+    <tr>
+      <td>Rename variables related to floor switching</td>
+        <td> When the indoor navigation UI was initially designed, next and prev buttons were intended for steps of indoor navigation, but was changed to allow viewing different floors. The remark was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/1fac1c29ecce5168ca44b650c337fe5421075138">Commit</a> <code>[buildingCode].tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Extract magic values to named constants</td>
+        <td> Angle threshold values used to determine navigation instructions were extracted into named constants to improve readability and maintainability. <a href="https://github.com/benjaminsunliu/ConUMap/pull/200">PR #200</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/200/changes/a5c8d06536f90e99499c00c0fa45cdbf939526da#diff-32bf30937c1d46d11a3a0cc14038d7110e84c334457018bf81f187d4567b8967">Commit</a> <code>indoorStepInstructions.ts</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Replace hardcoded edge-type strings with constants</td>
+        <td> Hardcoded string literals representing edge types were replaced with a typed constant to improve type safety and prevent typos. <a href="https://github.com/benjaminsunliu/ConUMap/pull/200">PR #200</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/200/changes/a5c8d06536f90e99499c00c0fa45cdbf939526da#diff-32bf30937c1d46d11a3a0cc14038d7110e84c334457018bf81f187d4567b8967">Commit</a> <code>indoorStepInstructions.ts</code>.
+      </td>
+    </tr>
+
   </tbody>
 </table>
 

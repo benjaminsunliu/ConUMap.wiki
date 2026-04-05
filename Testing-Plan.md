@@ -300,9 +300,10 @@ For the first wave of testing we will be collecting qualitative data about our a
 
 For the second wave of testing (which will be moderated) we will collect the following metrics:
 - Measure the time it takes for a user to find directions
-- Measure the amount of crashes and lags that happen while the user is navigating
+- Measure the amount of misclicks and lags that happen while the user is navigating-> from Maze Recordings
 - Overall user satisfaction at each stage of the task at hand
-- Overall task success rate across participants
+- Overall task success rate 
+- Heatmaps
 - User’s ability to perform tasks autonomously (track the number of times they ask questions or require assistance– note down the question as well)
 
 ### Overall, for both waves of active moderated guerilla Usability Testing conducted, the following tools will be used: Miro (moderator will note down observations), ExpoGo (to test the app), Google Forms (feedback and recruitment)  *testing will happen in person
@@ -339,6 +340,12 @@ https://docs.google.com/document/d/1vK3lP-W4dGi659AWoX4kTGoRxSnlMk_XsBdcSyc9utU/
 
 Following on the comments and recommendations given during the 3rd Deliverable, we have conducted a total of 4 different Usability Tests on top of testing done during Phase 1 and have collected Quantitative and Qualitative data. To add, in order to deliver more data for our last Deliverable, we have recruited a total of 25 participants for Usability Testing (Phase 2)
 
+**Overview of Issues identified for each Usability Test Conducted, followed by the Solutions:**
+*more details about each test can be found below
+
+Issues identified during the Preference Test:
+
+
 <img width="278" height="356" alt="image" src="https://github.com/user-attachments/assets/a09c44cb-6523-4faa-afb5-9022723f1764" />
 <img width="279" height="220" alt="image" src="https://github.com/user-attachments/assets/6a804693-c92e-4c9b-8ebe-6a3844595dac" />
 <br>
@@ -350,7 +357,7 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 Most participants were able to complete the usability test, with a 92.3% success rate. Only 2 individuals were not able to fully complete the tasks, hence why the drop-off rate is 7.7%. Due to our Preference Usability Test presented a design that did not perform well with the users, resulting in a 48.3% misclick rate. Watching over the user sessions, it can be noticed that most of these misclicks indeed came from Design#1. Naturally, interpreting such results leads us to implement the other design, which drastically overperformed Design#2.
 <br>
 
-<img width="325" height="35" alt="image" src="https://github.com/user-attachments/assets/9a97689f-84f8-49dd-afbf-4dfa839d0fda" />
+<img width="650" height="70" alt="image" src="https://github.com/user-attachments/assets/9a97689f-84f8-49dd-afbf-4dfa839d0fda" />
 
 Analyzing the results, we find that indeed, Design#1 had better user engagement, as we can see by the heatmaps showing that users selected the correct elements to interact with to complete their navigation task.
 <br>

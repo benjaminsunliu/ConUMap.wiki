@@ -159,6 +159,26 @@ The Facade pattern was implemented to streamline how the CalendarScreen handles 
 
 ![Facade uml](assets/software-architecture/Facade.drawio.png)
 
+### **[Factory Method](https://refactoring.guru/design-patterns/factory-method)**:
+The Factory Method pattern wasn't implemented exactly as the GoF expects as with its textbook definition. This is due to some of the limitations of our design and React itself. So, we took inspiration from [this article](https://medium.com/@nikunj.kareliya/factory-design-pattern-using-a-data-driven-approach-in-unity-c-ddc0ea0d45f9) and after a short [discussion](https://github.com/benjaminsunliu/ConUMap/discussions/215) decided on our implementation.
+
+First, the limitations set by React is that since we want to create a factory for a specific component, there is no way to extend components via functional React, so we had to suffice with the generic React.ReactElement as our abstract "product".
+
+Second, our created react elements need some state from the parent component that they are rendered within so we used a parametrized [createMarker](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/indoor-map/indoor-poi/default-marker-factory.tsx#L23) function which passes the state to whichever marker it creates. 
+
+Third, since we only have one concrete factory (for now, allows us to easily extend the code later), and we didn't recognize any shared generic functionality of a MarkerFactory, we decided to make it an interface instead of an abstract class (also JavaScript doesn't have abstract classes)
+
+**Links**
+
+- [default-marker-factory.tsx](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/indoor-map/indoor-poi/default-marker-factory.tsx) (lines 14-16) as our interface factory 
+- [default-marker-factory.tsx](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/indoor-map/indoor-poi/default-marker-factory.tsx) (the rest of the lines) as our concrete factory
+- [default-poi-marker.tsx](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/indoor-map/indoor-poi/default-poi-marker.tsx) as our concrete "product"
+- [building-floor.tsx](https://github.com/benjaminsunliu/ConUMap/blob/master/components/map/indoor-map/building-floor.tsx#L49) (line 49) is where the factory is used
+
+**UML**
+
+![Factory UML](assets/software-architecture/Factory.png)
+
 ## Potential Libraries
 
 - Storage:

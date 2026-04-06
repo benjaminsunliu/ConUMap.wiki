@@ -505,13 +505,11 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 
 1. The “Buttons design” (Design#1) had multiple UX issues, but due to it being the least efficient design (read the results section to see why), we will not be tackling its issues
 2. The slider design was harder to manipulate than we thought initially. It was extremely sensitive, and some users– even though the slider design performed best– wanted to see changes
-3. Having multiple views just to trigger the Indoor Navigation made some users frustrated (taking too much time)
 
 **Solutions:**
 
 1. Not Applicable since we went with the efficient design instead (Design#2)
 2. Some users noted in comments that they liked the slider but wished to have a 3rd option to better select the floors-- a user reported that they had a hand injury and that the buttons design was horrific for them and that the slider was a better, yet they suggested buttons or a dropdown to navigate floors within the slider. For simplicity, we refactored the chosen design to contain buttons: Previous and Next Floor to ease floor navigation. This solution was implemented as part of the integration of indoor floor selection therefore the link shows the improvement as part of multiple other files. [File link](https://github.com/benjaminsunliu/ConUMap/pull/198/changes#diff-f4bef104893bff50831a2f4072735ade291a96c084f15196ad4f2735e5540237) & [PR summary link to look at the output UI](https://github.com/benjaminsunliu/ConUMap/pull/198#issue-4184006438)
-3. Add an indoor navigation container near the floor plans view for direct access to navigation tools
 
 **Issues found during the in-person guerrilla Usability Testing:**
 
@@ -587,7 +585,7 @@ Although it has a success rate of 100%, implying that all users were able to und
 On the other hand, when it comes to the second design, the Slider, it has been recorded that users had an easier experience interacting with it. Indeed, this design obtained a higher usability score compared to the first design, that is, a total usability score of 94, and a total average time of roughly 50% of the time recorded for the button design (10.8s compared to 20.7s) <br>
 <img width="568" height="297" alt="image" src="https://github.com/user-attachments/assets/1be57d37-f42a-412e-9d55-789f928d63ab" />
 <br>
-Observing such results, we infer that the Slider design is the one to be implemented. However, the latter has room for improvement, namely its 11% misclick rate. To add, certain users enjoyed the slider, but wished to have a centralized drop-down menu design instead. Upon further consideration, implementing such a change would increase efficiency. Indeed, instead of sliding a bar to select a floor, users would receive a drop-down design that would reduce the scrolling a user would need to do to select a floor. A drop-down menu is more user-friendly than a slider, making it an ideal design improvement to implement. \*Usability Testing results for the drop-down menu (centralized button) option are documented under the 3rd usability test.
+Observing such results, we infer that the Slider design is the one to be implemented. However, the latter has room for improvement, namely its 11% misclick rate. To add, certain users enjoyed the slider, but wished to have a faster way of navigating. Upon further consideration, implementing a next and previous floor button would increase efficiency. Indeed, instead of sliding a bar to select a floor, users would next and previous button design that would reduce the scrolling a user would need to do to select a floor.
 <br>
 
 ### Full-Scale Usability Testing with Maze (“exploration”)

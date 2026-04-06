@@ -104,7 +104,7 @@ No new issues were merged into master and no issues in master were fixed either 
 - Security Hotspots: 0
 - 1 Code Smells
 
-# Release 2
+### Release 2
 
 During this release, we have adopted a more proactive approach to addressing Sonar Issues. For all PR's, we solved and address all issues before merging. This resulted in no new issues being merged into our master branch. We have also done a PR dedicacted to solving all issues from Release 1.
 

@@ -104,7 +104,7 @@ No new issues were merged into master and no issues in master were fixed either 
 - Security Hotspots: 0
 - 1 Code Smells
 
-### Release 2
+## Release 2
 
 During this release, we have adopted a more proactive approach to addressing Sonar Issues. For all PR's, we solved and address all issues before merging. This resulted in no new issues being merged into our master branch. We have also done a PR dedicacted to solving all issues from Release 1.
 
@@ -147,3 +147,11 @@ Technical Debt:
 Security Hotspots: 0
 
 0 Code Smells
+
+## Release 3
+During this release, we have kept the same proactive approach to addressing Sonar Issues. For all PR's, we solved and address all issues before merging. This resulted in no new issues being merged into our master branch.
+
+As a result we end the release with no issues.
+This approach helped us avoid accumulating issues and to keep our repo clean, safe and maintainable.
+
+

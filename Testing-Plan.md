@@ -309,6 +309,11 @@ https://github.com/user-attachments/assets/b0feb0bf-4206-4ec6-89a7-c3f333fe0f97
 
 [AT4.04.01](https://github.com/benjaminsunliu/ConUMap/issues/158)
 
+
+https://github.com/user-attachments/assets/d9558d0e-4d84-4db2-a63c-c2a71a87ed2f
+
+
+
 ## US4.05 : Be able to show directions between rooms in different floors
 
 [AT4.05.01](https://github.com/benjaminsunliu/ConUMap/issues/155)

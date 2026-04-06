@@ -305,6 +305,10 @@ https://github.com/user-attachments/assets/5ca70def-5333-4a2f-b1c5-80641c4d46fb
 
 https://github.com/user-attachments/assets/b0feb0bf-4206-4ec6-89a7-c3f333fe0f97
 
+## US4.04 : Highlight indoor points of interest
+
+[AT4.04.01](https://github.com/benjaminsunliu/ConUMap/issues/158)
+
 ## US4.05 : Be able to show directions between rooms in different floors
 
 [AT4.05.01](https://github.com/benjaminsunliu/ConUMap/issues/155)

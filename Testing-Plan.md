@@ -133,6 +133,20 @@ Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and exter
 
 ![Line coverage](./assets/testing/sprint6-line-coverage.png)
 
+<img width="885" height="118" alt="image" src="https://github.com/user-attachments/assets/a588dbc6-71da-4190-8e81-e89ad2593a14" />
+
+<img width="1750" height="545" alt="image" src="https://github.com/user-attachments/assets/67540f9a-9867-414f-8b91-050b131e9cfc" />
+
+Statement Coverage: 92.72%
+Branch Coverage: 84.72%
+Function Coverage: 93.66%
+Line Coverage: 93.12%
+Total Number of Unit Tests: 410
+
+
+Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and external integrations
+
+
 # Acceptance Testing
 
 Acceptance testing is used to verify that implemented features meet the requirements defined by the Product Owner.

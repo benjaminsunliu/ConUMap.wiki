@@ -276,6 +276,16 @@ https://github.com/user-attachments/assets/e9b2000b-c605-4367-80a9-c81abc25b913
 
 https://github.com/user-attachments/assets/4f9b950e-c26f-4cbf-bfa5-36c1184c2980
 
+## US4.02 : Show shortest indoor path
+
+[AT4.02.01](https://github.com/benjaminsunliu/ConUMap/issues/145)
+
+
+
+https://github.com/user-attachments/assets/5ca70def-5333-4a2f-b1c5-80641c4d46fb
+
+
+
 ## US4.05 : Be able to show directions between rooms in different floors
 
 [AT4.05.01](https://github.com/benjaminsunliu/ConUMap/issues/155)

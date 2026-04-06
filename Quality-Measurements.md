@@ -128,16 +128,16 @@ In future releases, we plan on keeping this approach to avoid accumulating issue
 
 ## Sprint 6
 
-![alt text](./assets/quality-measurements/image-6.png)
+<img width="1142" height="678" alt="image" src="https://github.com/user-attachments/assets/538a298d-aa3f-43ef-ad3d-5cd274b39a35" />
 
-- Size: 9,380 lines
-- Duplication: 0.6%
-- Documentation: 2.7%
-- Complexity:
-  > Cyclomatic: 1,356
-  > Cognitive: 753
-- Technical Debt:
-  > Reliability Issues: 0 min
-  > Maintainability Issues: 8 min
-- Security Hotspots: 0
-- 2 Code Smells
+Size: 24082 new lines
+Duplication: 0.6%
+Documentation: 2.8%
+Complexity:
+Cyclomatic: 1346
+Cognitive: 741
+Technical Debt:
+Reliability Issues: 0 min
+Maintainability Issues: 0 min
+Security Hotspots: 0
+0 Code Smells

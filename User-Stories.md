@@ -36,4 +36,4 @@ https://github.com/benjaminsunliu/ConUMap/issues/25)
 - [US1.04 - Show pop-up additional building information](https://github.com/benjaminsunliu/ConUMap/issues/9)
 
 # Completed
-**TBD**
+All Epics have been completed !!

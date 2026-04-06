@@ -205,6 +205,8 @@ We have explored the following methods for running maestro tests:
 
 [Maestro Cloud](https://maestro.dev/cloud)
 
+# Epic 1
+
 ## US1.01 Support both SGW and Loyola campus maps
 
 [AT1.01.01](https://github.com/benjaminsunliu/ConUMap/issues/82)
@@ -229,6 +231,8 @@ https://github.com/user-attachments/assets/bf9c8f00-1019-44bf-9e1a-bc4da8ae42f8
 
 https://github.com/user-attachments/assets/1c142e8c-de9e-4945-99d1-8032fae4060e
 
+# Epic 2
+
 ## US2.02 Use current building as start
 
 [AT2.02.01](https://github.com/benjaminsunliu/ConUMap/issues/93)
@@ -247,7 +251,10 @@ https://github.com/user-attachments/assets/dba70e8d-3631-4e4a-871d-6b0c984dae07
 
 [AT2.05.01](https://github.com/benjaminsunliu/ConUMap/issues/95)
 
-https://github.com/user-attachments/assets/8ac19a65-d7ca-4a5c-96af-c448347132e3
+
+https://github.com/user-attachments/assets/d1b04465-8381-48b9-b21f-63d0f8740564
+
+# Epic 3
 
 ## US3.02 : Find the schedules of my courses and their classrooms
 
@@ -261,17 +268,27 @@ https://github.com/user-attachments/assets/12165cb2-0b61-4f9e-9366-40003b06ee8a
 
 https://github.com/user-attachments/assets/e9b2000b-c605-4367-80a9-c81abc25b913
 
+# Epic 4
+
 ## US4.01 : User can locate rooms on a specific floor)
 
 [AT4.01.01](https://github.com/benjaminsunliu/ConUMap/issues/140)
 
 https://github.com/user-attachments/assets/4f9b950e-c26f-4cbf-bfa5-36c1184c2980
 
+## US4.05 : Be able to show directions between rooms in different floors
+
+[AT4.05.01](https://github.com/benjaminsunliu/ConUMap/issues/155)
+
+https://github.com/user-attachments/assets/3e5459e0-6947-4e0b-84e8-d7346ecd0f54
+
 ## US4.06 : User can view directions between rooms in different buildings and campuses
 
 [AT4.06.01](https://github.com/benjaminsunliu/ConUMap/issues/151)
 
 https://github.com/user-attachments/assets/5423d476-02b1-4466-a3f1-81e8dcb6cebf
+
+# Epic 5
 
 ## US5.01 : Show the outdoor points of interest within range
 

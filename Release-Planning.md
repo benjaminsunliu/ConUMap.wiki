@@ -349,12 +349,12 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 The following tables illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
 
 ## Burndown Chart
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/5e65ad6f-a37d-4672-bcea-d85a300bc581" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e3bc662a-baf5-42f7-b77a-18c57c02ea58" />
 
 This burndown chart represents the progress of remaining story points over time throughout Sprint 6.
 
 ## Velocity
 
-During this sprint, we have planned a grand total of **48 story points** split into **26 issues**, and we have **completed 41 story points**. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. 
+During this sprint, we have planned a grand total of **48 story points** split into **26 issues**, and we have **completed 44 story points**. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. 
 
 Despite the slowed down pace, by the end of the sprint, we completed every task required by the project's scope minus some of the E2E tests. This was due to us finishing the final features near the end of the sprint, leaving us with a small time frame to complete the development of our remaining E2E tests.

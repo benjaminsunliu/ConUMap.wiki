@@ -232,7 +232,7 @@ The workflow is ran on push to master and when a PR is opened. This helps reduce
 During one pull request, the workflow failed upon opening, which revealed a hidden issue that had been introduced. This issue would likely have been much harder to detect through manual testing alone:
 https://github.com/benjaminsunliu/ConUMap/pull/191#pullrequestreview-4026328206
 
-The main limitations of this workflow are that it runs only on iOS and requires a relatively long execution time (approximately 30 minutes per run). An android version of the workflow was tested and did work, but was not kept because it would've used been too expensive to keep.
+The main limitations of this workflow are that it runs only on iOS and requires a relatively long execution time (approximately 30 minutes per run). An android version of the workflow was tested and did work, but was not kept because it would've been too expensive to keep.
 
 ![alt text](./assets/testing/actions.png)
 

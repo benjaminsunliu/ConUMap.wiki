@@ -309,6 +309,18 @@
         <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/0fd59e2a5378c1037e6e7f3477db8ed925fdbdea#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R428">Commit</a> <code>(Lines 429-441, 417, 425) map-viewer.tsx</code>.
       </td>
     </tr>
+    <tr>
+      <td>Move function/component definition</td>
+        <td> Moved the definition of functions responsible for rendering the indoor POI markers to a separate file for separations of concern and as a pre-step to the factory pattern refactoring</td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/218/changes/de45a1a229657d4a98bd940b6fa4991a0c3abe4c#diff-1669fd2df55308b826890e11ee2a63a2a1433756e6014354e49ccae9ec572626L242">Commit</a> <code>map-viewer.tsx</code> (Lines 242-472) moved to <code>indoor-marker.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Replace manual rendering with Factory Method</td>
+        <td> The previous way of rendering the different POI markers tried to render all of them at once and only kept the ones that succeeded. This could be improved and so we decided to use a variation of the factory method to slightly improve it. See Architecture for more details</td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/218/changes/8228c7e0f32bb1453b997defb7560aff46ab1272#diff-1669fd2df55308b826890e11ee2a63a2a1433756e6014354e49ccae9ec572626R53">Commit</a> <code>building-floor.tsx</code> (Lines 53) Factory Used </br> <code>default-poi-marker.tsx</code> and <code>default-marker-factory.tsx</code> added to implement the factory pattern.
+      </td>
+    </tr>
 
   </tbody>
 </table>

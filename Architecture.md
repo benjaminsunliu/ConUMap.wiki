@@ -179,7 +179,24 @@ Third, since we only have one concrete factory (for now, allows us to easily ext
 
 ![Factory UML](assets/software-architecture/Factory.png)
 
+### **[Command](https://refactoring.guru/design-patterns/command)**:
+The Command pattern was implemented to decouple the indoor navigation UI from the logic executed when the Next and Previous buttons are pressed. Instead of embedding conditional logic inside the IndoorNavigationControls component, each button action is encapsulated as a command object containing a label, an executability flag, and an execute() function.
 
+This design allows the same UI controls to support different behaviors depending on the navigation mode. In floor mode, commands switch floors, while in step mode, they advance navigation steps. The component simply renders the commands and invokes execute() when pressed.
+
+Since this is a React/TypeScript application, we used lightweight typed objects instead of a full class hierarchy. This keeps the implementation simple while still preserving the intent of the Command pattern: encapsulating a request as an object and separating the UI from the action logic.
+
+The pattern is adapted to React native and differs slightly from the textbook GoF. However, it still does come with many of the benefits:
+
+- The control component no longer decides behavior. It just invokes commands in components/map/indoor-navigation-controls.tsx (line 31) and components/map/indoor-navigation-controls.tsx (line 49).
+- The screen creates the mode-specific behavior in one place at app/(tabs)/(map)/[buildingCode].tsx:268 (line 268).
+- The command objects encapsulate execute, canExecute, and label in utils/indoorNavigationCommands.ts (line 3), which is enough to decouple the buttons from floor-vs-step logic.
+
+**Links**
+https://github.com/benjaminsunliu/ConUMap/pull/216
+
+**UML**
+![alt text](assets/software-architecture/command.png)
 
 ## Potential Libraries
 

@@ -218,6 +218,24 @@ We have explored the following methods for running maestro tests:
   > A simpler option to automate our maestro tests would be to use Maestro Cloud. The workflow would still build the React Native app in GitHub Actions, but instead of running tests on self-managed emulators, it would upload the app and flows to Maestro Cloud for execution. The problem with this is that it seems to be paid. However, there is a free trial option that we can try just to show the automation.
 
 [Maestro Cloud](https://maestro.dev/cloud)
+![alt text](/assets/testing/maestroCloud.png)
+
+## Automated Maestro E2E Workflow
+In our current setup, the end-to-end workflow begins when code is pushed to the repository, which triggers the GitHub Actions pipeline. The workflow builds the React Native application, boots an iOS simulator, installs the application, and executes the Maestro test suite automatically. During execution, a screen recording and detailed test reports are generated and uploaded as artifacts for review. This ensures that the user acceptance flow is validated consistently and that evidence of test execution is available for demonstration and debugging purposes. This automated pipeline reflects the intended continuous integration process for validating critical user flows and has actually shown to be helpful in catching bugs. 
+
+![alt text](/assets/testing/e2eFlow.png)
+![alt text](/assets/testing/htmlReport.png)
+
+
+The workflow is ran on push to master and when a PR is opened. This helps reduce the usage while still catching issues early. 
+
+During one pull request, the workflow failed upon opening, which revealed a hidden issue that had been introduced. This issue would likely have been much harder to detect through manual testing alone:
+https://github.com/benjaminsunliu/ConUMap/pull/191#pullrequestreview-4026328206
+
+The main limitations of this workflow are that it runs only on iOS and requires a relatively long execution time (approximately 30 minutes per run). An android version of the workflow was tested and did work, but was not kept because it would've used been too expensive to keep.
+
+![alt text](/assets/testing/actions.png)
+
 
 # Epic 1
 

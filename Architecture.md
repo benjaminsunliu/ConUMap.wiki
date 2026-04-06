@@ -179,6 +179,8 @@ Third, since we only have one concrete factory (for now, allows us to easily ext
 
 ![Factory UML](assets/software-architecture/Factory.png)
 
+
+
 ## Potential Libraries
 
 - Storage:

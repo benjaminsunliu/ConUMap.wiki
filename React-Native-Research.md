@@ -5,7 +5,7 @@ The goal of React Native is to simply write code once that applies to multiple p
 ## Components
 The framework separates components (building blocks) into two categories: Core and Native components. Native components are platform-backed by the same views for each platform, therefore the app feel and look the same across platforms. Then within these Native components there are ready-to-use Core components. For example, a React Native View represents an Android ViewGroup, an iOS UIView and a Web div.
 
-![react native components diagram](/Research/diagram_react-native-components_dark.svg)
+![react native components diagram](./Research/diagram_react-native-components_dark.svg)
 
 ## Development Using Expo
 You need have to have the Expo Go app downloaded on your phone.

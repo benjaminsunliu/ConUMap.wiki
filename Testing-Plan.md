@@ -137,11 +137,11 @@ Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and exter
 
 <img width="1750" height="545" alt="image" src="https://github.com/user-attachments/assets/67540f9a-9867-414f-8b91-050b131e9cfc" />
 
-Statement Coverage: 92.72%
-Branch Coverage: 84.72%
-Function Coverage: 93.66%
-Line Coverage: 93.12%
-Total Number of Unit Tests: 410
+- Statement Coverage: 92.72%
+- Branch Coverage: 84.72%
+- Function Coverage: 93.66%
+- Line Coverage: 93.12%
+- Total Number of Unit Tests: 410
 
 
 Uncovered areas: mostly UI edge cases, map/platform-specific behavior, and external integrations

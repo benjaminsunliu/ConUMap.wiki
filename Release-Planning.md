@@ -1,3 +1,6 @@
+**Before anything**
+With this [link](https://liveconcordia-my.sharepoint.com/:x:/g/personal/y_jordan_live_concordia_ca/IQAIJ1RERJ1bQYGc8UOxr8qlAbrkwBr-CTwJAoHhBlSLg6E?e=Djasvc), while using a Concordia University account, you can view the Excel sheet that has every Sprint Summary table made during the development of this project.
+
 # Sprint Summary - Sprint 1
 
 Sprint 1 focused on setting up the structure and the tools for our project. In order to do so, the team has set up the developing environment, organized the documentation in the Github Wiki and planning out our next Sprint.
@@ -348,16 +351,20 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 
 The following tables illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
 
+<img width="756" height="621" alt="image" src="https://github.com/user-attachments/assets/e60e74bc-8d2f-4c2b-a0bb-3b69bcaab560" />
+<img width="757" height="423" alt="image" src="https://github.com/user-attachments/assets/6f1ad488-c3d4-4284-b023-6b8ac5f07e60" />
+
+
 ## Burndown Chart
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e3bc662a-baf5-42f7-b77a-18c57c02ea58" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2c705eb4-81cd-44d9-8049-26556a079c05" />
 
 This burndown chart represents the progress of remaining story points over time throughout Sprint 6.
 
 ## Velocity
 
-During this sprint, we have planned a grand total of **48 story points** split into **26 issues**, and we have **completed 44 story points**. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. 
+During this sprint, we have planned a grand total of **48 story points** split into **27 issues**, and we have **completed all 48 story points** :tada:. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. Regardless, we made sure to stay near the ideal line.
 
-Despite the slowed down pace, by the end of the sprint, we completed every task required by the project's scope minus some of the E2E tests. This was due to us finishing the final features near the end of the sprint, leaving us with a small time frame to complete the development of our remaining E2E tests.
+Despite the slowed down pace, by the end of the sprint, we completed every task required by the project's scope and their associated E2E tests. We are proud to announce that our project is complete. 👍 
 
 ## Sprint 6 Retrospective
 Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/208)

@@ -233,6 +233,12 @@ https://github.com/user-attachments/assets/1c142e8c-de9e-4945-99d1-8032fae4060e
 
 # Epic 2
 
+## US2.01 Select start and destination buildings
+
+[AT2.01.01](https://github.com/benjaminsunliu/ConUMap/issues/91)
+
+https://github.com/user-attachments/assets/806ae503-dc04-4117-85d8-a342c71e87f8
+
 ## US2.02 Use current building as start
 
 [AT2.02.01](https://github.com/benjaminsunliu/ConUMap/issues/93)
@@ -247,14 +253,25 @@ https://github.com/user-attachments/assets/d963a4df-6f24-4535-9a68-3b6922ee7a4b
 
 https://github.com/user-attachments/assets/dba70e8d-3631-4e4a-871d-6b0c984dae07
 
+## US2.04 Support multiple transportation modes
+
+[AT2.04.01](https://github.com/benjaminsunliu/ConUMap/issues/94)
+
+https://github.com/user-attachments/assets/24bba704-be8d-4b3a-b99f-427b57d6fc55
+
 ## US2.05: Support Concordia Shuttle Service
 
 [AT2.05.01](https://github.com/benjaminsunliu/ConUMap/issues/95)
 
-
 https://github.com/user-attachments/assets/d1b04465-8381-48b9-b21f-63d0f8740564
 
 # Epic 3
+
+## US3.01 : Connect to Concordia API
+
+[AT3.01.01](https://github.com/benjaminsunliu/ConUMap/issues/106)
+
+https://github.com/user-attachments/assets/410a3f24-a014-4e3a-a909-8e411bc62da7
 
 ## US3.02 : Find the schedules of my courses and their classrooms
 

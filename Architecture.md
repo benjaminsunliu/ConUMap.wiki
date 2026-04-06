@@ -193,7 +193,7 @@ The pattern is adapted to React native and differs slightly from the textbook Go
 - The command objects encapsulate execute, canExecute, and label in utils/indoorNavigationCommands.ts (line 3), which is enough to decouple the buttons from floor-vs-step logic.
 
 **Links**
-https://github.com/benjaminsunliu/ConUMap/pull/216
+- Refactoring PR: https://github.com/benjaminsunliu/ConUMap/pull/216
 
 **UML**
 ![alt text](assets/software-architecture/command.png)

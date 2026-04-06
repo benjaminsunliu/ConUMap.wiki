@@ -19,11 +19,18 @@ One bug was found this sprint and closed
 
 Bug 1: Swapping directions on the search bar resets to your current location instead of the original destination [here](https://github.com/benjaminsunliu/ConUMap/issues/134)
 
-**TO BE UPDATED**
+# Sprint 5
 
-*For each release you will include 3 links with the bug reports for each Sprint.
-In GitHub you can simply add the following suffix to your project url
-issues?q=label%3Abug+is%3Aclosed+milestone%3A"Sprint+3"
-where label indicates the label you use for bug-related issues (typically bug)
-is indicates the status of the bug (open or closed)
-milestone indicates the Sprint*
+Bugs form Sprint 4 were closed
+
+Bug 1: Test regarding the shuttle schedule module were not mocking time, causing the tests to be flaky (aka work during the week but not the weekend) [here](https://github.com/benjaminsunliu/ConUMap/pull/172)
+
+# Sprint 6
+
+Bugs from Sprint 5 and 6 were closed
+
+Bug 1: The coordinates for the SGW shuttle bus stop were off enough to just point in the middle of a building near Hall [here](https://github.com/benjaminsunliu/ConUMap/pull/209)
+
+Bug 2: The entrance of the Hall building was completely missaligned. This was showing that the entrance was on the other side of the building where there is a parking and no entrance whatsoever [here](https://github.com/benjaminsunliu/ConUMap/issues/210)
+
+

@@ -351,9 +351,8 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 
 The following tables illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
 
-<img width="756" height="621" alt="image" src="https://github.com/user-attachments/assets/e60e74bc-8d2f-4c2b-a0bb-3b69bcaab560" />
-<img width="757" height="423" alt="image" src="https://github.com/user-attachments/assets/6f1ad488-c3d4-4284-b023-6b8ac5f07e60" />
-
+<img width="688" height="726" alt="Capture d’écran 2026-04-05 233249" src="https://github.com/user-attachments/assets/09e90ea9-5a48-41dc-a3a0-eefa23384d32" />
+<img width="688" height="366" alt="image" src="https://github.com/user-attachments/assets/a9e89308-a59b-473c-aab6-84a35b07531b" />
 
 ## Burndown Chart
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2c705eb4-81cd-44d9-8049-26556a079c05" />
@@ -362,7 +361,7 @@ This burndown chart represents the progress of remaining story points over time 
 
 ## Velocity
 
-During this sprint, we have planned a grand total of **48 story points** split into **27 issues**, and we have **completed all 48 story points** :tada:. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. Regardless, we made sure to stay near the ideal line.
+During this sprint, we have planned a grand total of **50 story points** split into **27 issues**, and we have **completed all 50 story points** :tada:. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. Regardless, we made sure to stay near the ideal line.
 
 Despite the slowed down pace, by the end of the sprint, we completed every task required by the project's scope and their associated E2E tests. We are proud to announce that our project is complete. 👍 
 

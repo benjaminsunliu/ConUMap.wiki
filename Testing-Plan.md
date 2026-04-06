@@ -480,7 +480,7 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 **Solutions to the issues of the Preference Usability Test:**
 
 1. Increase the font size for accessibility. [Change Link](https://github.com/benjaminsunliu/ConUMap/pull/198/changes#diff-867a2a88b6705438b975de0e72e64abda7213e29280fe8ef8b3df894ea879f9a)
-2. Since our PO recommended that we refactor the steps, we decided that removing the outline and added the step numbers to prevent unwanted interactions from the user and increase efficiency [Change link](https://github.com/benjaminsunliu/ConUMap/pull/200/changes#diff-f4bef104893bff50831a2f4072735ade291a96c084f15196ad4f2735e5540237R120-R126) | [Image link](https://github.com/benjaminsunliu/ConUMap/pull/200#issue-4191810431)
+2. The container which included the current step instructions was blended with the background and its highlighted border was removed in order to decintivise the user from thinking its a clickable button and to prevent unwanted interactions from the user and increase efficiency [Change link](https://github.com/benjaminsunliu/ConUMap/pull/200/changes#diff-f4bef104893bff50831a2f4072735ade291a96c084f15196ad4f2735e5540237R120-R126) | [Image link](https://github.com/benjaminsunliu/ConUMap/pull/200#issue-4191810431)
 
 **Issues recorded during A/B Testing (feature to view indoor floor plans: multiple buttons for each floor VS slider floor selector):**
 

@@ -47,7 +47,7 @@ As above, the code coverage report is delivered sprint-by-sprint.
 
 **Line coverage:**
 
-<img width="1566" height="580" alt="Screenshot 2026-02-09 at 2 41 10 PM" src="https://github.com/user-attachments/assets/4c78b28f-650d-4504-84c7-cc5648f2de4a" />
+<img width="896" height="332" alt="Screenshot 2026-02-09 at 2 41 10 PM" src="https://github.com/user-attachments/assets/4c78b28f-650d-4504-84c7-cc5648f2de4a" />
 
 **Branch coverage:**
 
@@ -416,13 +416,6 @@ Guerilla Testing Data:
 <img width="842" height="501" alt="image" src="https://github.com/user-attachments/assets/89eaf186-1d49-44d5-a3f0-51e229a7736c" />
 <img width="1049" height="570" alt="image" src="https://github.com/user-attachments/assets/8ef9e945-59b1-4f49-accd-ac310b7e71c5" /> <br>
 The “dry-run” usability testing refers to our Phase 1 Usability testing. As discussed during the last deliverable, we have divided our Usability Testing plan into two phases. During the first phase, some participants had the chance to experiment with our early design prototype on Expo Go. The recorded average time has been unfortunately approximated, ergo we know for a fact that more than two minutes were taken per user. To make a proper estimation as engineers, we have set the average time to 120seconds in order to better illustrate the weaknesses of our early prototype. We could have not included such a data point, yet we believe that adding it better illustrates our app’s progression. Indeed, such an estimation is a direct correlation from our Deliverable 3 Usability Test being restricted to qualitative data only.
-
-
-
-
-
-
-
 
 
 # Performance Testing

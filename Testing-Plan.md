@@ -79,7 +79,7 @@ As above, the code coverage report is delivered sprint-by-sprint.
 
 **Line coverage:**
 
-<img width="1566" height="580" alt="Screenshot 2026-02-09 at 2 41 10 PM" src="https://github.com/user-attachments/assets/4c78b28f-650d-4504-84c7-cc5648f2de4a" />
+<img width="896" height="332" alt="Screenshot 2026-02-09 at 2 41 10 PM" src="https://github.com/user-attachments/assets/4c78b28f-650d-4504-84c7-cc5648f2de4a" />
 
 **Branch coverage:**
 
@@ -309,6 +309,11 @@ https://github.com/user-attachments/assets/b0feb0bf-4206-4ec6-89a7-c3f333fe0f97
 
 [AT4.04.01](https://github.com/benjaminsunliu/ConUMap/issues/158)
 
+
+https://github.com/user-attachments/assets/d9558d0e-4d84-4db2-a63c-c2a71a87ed2f
+
+
+
 ## US4.05 : Be able to show directions between rooms in different floors
 
 [AT4.05.01](https://github.com/benjaminsunliu/ConUMap/issues/155)
@@ -480,7 +485,7 @@ Following on the comments and recommendations given during the 3rd Deliverable, 
 **Solutions to the issues of the Preference Usability Test:**
 
 1. Increase the font size for accessibility. [Change Link](https://github.com/benjaminsunliu/ConUMap/pull/198/changes#diff-867a2a88b6705438b975de0e72e64abda7213e29280fe8ef8b3df894ea879f9a)
-2. Since our PO recommended that we remove it altogether to reduce visual clutter, we decided that removing the Instructions window would prevent unwanted interactions from the user and increase efficiency [TODO: link]()
+2. The container which included the current step instructions was blended with the background and its highlighted border was removed in order to decintivise the user from thinking its a clickable button and to prevent unwanted interactions from the user and increase efficiency [Change link](https://github.com/benjaminsunliu/ConUMap/pull/200/changes#diff-f4bef104893bff50831a2f4072735ade291a96c084f15196ad4f2735e5540237R120-R126) | [Image link](https://github.com/benjaminsunliu/ConUMap/pull/200#issue-4191810431)
 
 **Issues recorded during A/B Testing (feature to view indoor floor plans: multiple buttons for each floor VS slider floor selector):**
 
@@ -592,17 +597,13 @@ Guerilla Testing Data:
 <img width="525" height="285" alt="image" src="https://github.com/user-attachments/assets/8ef9e945-59b1-4f49-accd-ac310b7e71c5" /> <br>
 The “dry-run” usability testing refers to our Phase 1 Usability testing. As discussed during the last deliverable, we have divided our Usability Testing plan into two phases. During the first phase, some participants had the chance to experiment with our early design prototype on Expo Go. The recorded average time has been unfortunately approximated, ergo we know for a fact that more than two minutes were taken per user. To make a proper estimation as engineers, we have set the average time to 120seconds in order to better illustrate the weaknesses of our early prototype. We could have not included such a data point, yet we believe that adding it better illustrates our app’s progression. Indeed, such an estimation is a direct correlation from our Deliverable 3 Usability Test being restricted to qualitative data only.
 
-### In-Person Guerilla Testing Footage
 
-We have compiled some clips taken from the recordings of the in-person guerilla testing. The full recordings were what we used to calculate completion times for various tasks. Only short clips are shown because of the limit on file upload sizes.
 
-https://github.com/user-attachments/assets/1bb5d92a-34fa-492e-8a63-a9fd56b90eab
 
-https://github.com/user-attachments/assets/9e9aee6d-a6ef-4015-9f23-85aa04fe490f
 
-https://github.com/user-attachments/assets/975f7867-bbaf-4e1f-8e9e-0d9006f10bbb
 
-https://github.com/user-attachments/assets/b28131a7-a1e6-48b1-b949-a307f3cf7bd2
+
+
 
 # Performance Testing
 

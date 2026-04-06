@@ -1,3 +1,6 @@
+**Before anything**
+With this [link](https://liveconcordia-my.sharepoint.com/:x:/g/personal/y_jordan_live_concordia_ca/IQAIJ1RERJ1bQYGc8UOxr8qlAbrkwBr-CTwJAoHhBlSLg6E?e=Djasvc), while using a Concordia University account, you can view the Excel sheet that has every Sprint Summary table made during the development of this project.
+
 # Sprint Summary - Sprint 1
 
 Sprint 1 focused on setting up the structure and the tools for our project. In order to do so, the team has set up the developing environment, organized the documentation in the Github Wiki and planning out our next Sprint.
@@ -341,3 +344,75 @@ Full team retrospective discussion available [here](https://github.com/benjamins
 - Prioritize and complete blocking features first
 - Improve sprint planning by staying aware of dependencies
 - Do smaller, incremental PR review passes instead of large delayed ones
+
+# Sprint Summary - Sprint 6
+
+## Tasks and Story Point Allocation
+
+The following tables illustrates the tasks and the Story Points we assigned to them for the sprint. It also shows their status at the end of the Sprint.
+
+<img width="688" height="726" alt="Capture d’écran 2026-04-05 233249" src="https://github.com/user-attachments/assets/09e90ea9-5a48-41dc-a3a0-eefa23384d32" />
+<img width="688" height="366" alt="image" src="https://github.com/user-attachments/assets/a9e89308-a59b-473c-aab6-84a35b07531b" />
+
+## Burndown Chart
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2c705eb4-81cd-44d9-8049-26556a079c05" />
+
+This burndown chart represents the progress of remaining story points over time throughout Sprint 6.
+
+## Velocity
+
+During this sprint, we have planned a grand total of **50 story points** split into **27 issues**, and we have **completed all 50 story points** :tada:. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. Regardless, we made sure to stay near the ideal line.
+
+Despite the slowed down pace, by the end of the sprint, we completed every task required by the project's scope and their associated E2E tests. We are proud to announce that our project is complete. 👍 
+
+## Sprint 6 Retrospective
+Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/208)
+
+### Keep doing
+- Fast and efficient PR reviews
+- Strong and consistent team communication
+- Working in parallel on tasks
+- High sprint velocity and productivity
+- Early handling of blocking/important tasks
+- Clear task distribution (when done well)
+- Quick responsiveness during collaboration
+
+### Start doing
+- Involve everyone in sprint planning
+- Assign tasks based on individual strengths and expertise
+- Break down large tasks (5+ points) into smaller ones
+- Add tags/labels to tasks for clarity and ownership
+- Establish a shared schedule/timeline for deliverables
+- Improve communication visibility (avoid lost messages)
+- Plan sprints more realistically (not overload them)
+
+### Stop doing
+- Leaving too many tasks for the last sprints
+- Overloading sprints with unrealistic workloads
+- Creating designs/mockups without clear validated logic
+- Inconsistent updates (e.g., Wiki, status channels)
+
+### Do more of
+- Early progress at the start of the sprint
+- Collaboration and quick feedback loops
+- Parallel development across team members
+- Clear communication of status and expectations
+- Maintaining strong momentum throughout the sprint
+- Reviewing and merging PRs quickly
+
+### Do less of
+- Delayed PR reviews
+- Poor or inconsistent documentation updates (Wiki)
+- Weak planning or last-minute task accumulation
+- Communication gaps due to notification overload
+- Context switching caused by unclear priorities
+- Spending time on work that may be scrapped later
+
+### Action Items
+- Include all team members in sprint planning sessions
+- Break large tasks into smaller, manageable units
+- Assign tasks aligned with team members’ strengths
+- Use tags/labels for better task categorization
+- Set realistic sprint goals and limit scope
+- Improve documentation update consistency
+- Maintain regular and visible communication updates

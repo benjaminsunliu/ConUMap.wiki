@@ -248,6 +248,83 @@
   </tbody>
 </table>
 
+
+# Sprint 6
+**Update in progress**
+<table style="width: 100%;">
+  <thead>
+    <tr>
+      <th style="width: 30%;">Refactoring Type</th>
+      <th style="width: 35%;">Reason</th>
+      <th style="width: 35%;">Commit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Move Hardcoded Colors to Themes file</td>
+      <td> Some colors used for the indoor navigation view and path were hardcoded. A suggestion was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a> to move these color values into the <code>theme.ts</code> file. This improves maintainability, consistency, and makes it easier to update styling across the application. </td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/58d593e3245454faaf46cb238373f0308f150d45">Commit</a> <code>theme.ts</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Rename variables related to floor switching</td>
+        <td> When the indoor navigation UI was initially designed, next and prev buttons were intended for steps of indoor navigation, but was changed to allow viewing different floors. The remark was made through a comment from <a href="https://github.com/benjaminsunliu/ConUMap/pull/198">PR #198</a> to rename the related variables so that their names accurately reflect their updated responsibility. 
+        This improves code readability and reduces potential confusion for future developers.</td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/198/changes/1fac1c29ecce5168ca44b650c337fe5421075138">Commit</a> <code>[buildingCode].tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Extract magic values to named constants</td>
+        <td> Angle threshold values used to determine navigation instructions were extracted into named constants to improve readability and maintainability. <a href="https://github.com/benjaminsunliu/ConUMap/pull/200">PR #200</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/200/changes/a5c8d06536f90e99499c00c0fa45cdbf939526da#diff-32bf30937c1d46d11a3a0cc14038d7110e84c334457018bf81f187d4567b8967">Commit</a> <code>indoorStepInstructions.ts</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Replace hardcoded edge-type strings with constants</td>
+        <td> Hardcoded string literals representing edge types were replaced with a typed constant to improve type safety and prevent typos. <a href="https://github.com/benjaminsunliu/ConUMap/pull/200">PR #200</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/200/changes/a5c8d06536f90e99499c00c0fa45cdbf939526da#diff-32bf30937c1d46d11a3a0cc14038d7110e84c334457018bf81f187d4567b8967">Commit</a> <code>indoorStepInstructions.ts</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Refactor Indoor Next/Prev Buttons to use Command Pattern</td>
+        <td> Refactored the indoor Next/Prev buttons to use a command-style pattern so the same controls can switch between floor navigation and step navigation without coupling the UI to mode-specific logic. The screen now creates mode-specific command objects, while the control component simply renders and executes them. <a href="https://github.com/benjaminsunliu/ConUMap/pull/216">PR #216</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/commit/d1fb6d0b3ac45212c43c18454dc756e61dc53739#diff-5e98260f84b45d25705c90e21987bebd6df63d6f3b31d57bc807960ce038dd6b">Commit</a> <code>indoorNavigationCommand.ts</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Extract Function</td>
+        <td> Extracted common logic for navigation into <code>navigate</code> function. This function is then called in <code>navigateToBuilding</code> and the new funciton <code>navigateToPOI</code> <a href="https://github.com/benjaminsunliu/ConUMap/pull/197">PR #197</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/097b58cd24413ed89ef210f20e64b56e6515604c#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R522">Commit</a> <code>(Lines 522-543, 559, 570) map-viewer.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Change Function Declaration</td>
+        <td> Changed the function signature of focusBuilding to go from a BuildingInfo object to a pair of coordinate. This was to make it more generic and so that it could be reused for POI as well as Buildings.<a href="https://github.com/benjaminsunliu/ConUMap/pull/197">PR #197</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/097b58cd24413ed89ef210f20e64b56e6515604c#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R345">Commit</a> <code>(Lines 345, 375, 416, 672) map-viewer.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Extract Function</td>
+        <td> Extracted all pre routings steps such as clearing variables and animations to a seperate function so it can be used in routing for POI and Buildings<a href="https://github.com/benjaminsunliu/ConUMap/pull/197">PR #197</a></td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/197/changes/0fd59e2a5378c1037e6e7f3477db8ed925fdbdea#diff-926e9922061ae67c55d48f851a644c1a4b1be787d0608175d5bfc2cc84ece7a3R428">Commit</a> <code>(Lines 429-441, 417, 425) map-viewer.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Move function/component definition</td>
+        <td> Moved the definition of functions responsible for rendering the indoor POI markers to a separate file for separations of concern and as a pre-step to the factory pattern refactoring</td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/218/changes/de45a1a229657d4a98bd940b6fa4991a0c3abe4c#diff-1669fd2df55308b826890e11ee2a63a2a1433756e6014354e49ccae9ec572626L242">Commit</a> <code>map-viewer.tsx</code> (Lines 242-472) moved to <code>indoor-marker.tsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Replace manual rendering with Factory Method</td>
+        <td> The previous way of rendering the different POI markers tried to render all of them at once and only kept the ones that succeeded. This could be improved and so we decided to use a variation of the factory method to slightly improve it. See Architecture for more details</td>
+        <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/218/changes/8228c7e0f32bb1453b997defb7560aff46ab1272#diff-1669fd2df55308b826890e11ee2a63a2a1433756e6014354e49ccae9ec572626R53">Commit</a> <code>building-floor.tsx</code> (Lines 53) Factory Used </br> <code>default-poi-marker.tsx</code> and <code>default-marker-factory.tsx</code> added to implement the factory pattern.
+      </td>
+    </tr>
+
+  </tbody>
+</table>
+
 **TO BE UPDATED**
 
 \*For each Sprint, list the commits containing refactoring information. The commit links should point exactly to the lines where the refactoring took place, as shown in the Table below. You should also provide a brief explanation about the reason(s) you performed each refactoring.
@@ -255,5 +332,3 @@ The complete list of refactoring types is available at
 https://refactoring.com/catalog/
 https://refactoring.guru/refactoring/catalog
 To keep track of your refactoring activity more effectively, you are advised to tag the commits including refactoring with [Refactoring] prefix in the commit message. Also, make sure that the link opens directly the file and the modified lines involved in the refactoring.
-
--

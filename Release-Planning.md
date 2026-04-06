@@ -358,3 +358,55 @@ This burndown chart represents the progress of remaining story points over time 
 During this sprint, we have planned a grand total of **48 story points** split into **26 issues**, and we have **completed 44 story points**. The burndown chart illustrates a good velocity, we started the sprint really strong, but we seemed to have overestimated some of the tasks near the halfway mark of the sprint. The tasks were bigger and more complex, and it required extensive development time. 
 
 Despite the slowed down pace, by the end of the sprint, we completed every task required by the project's scope minus some of the E2E tests. This was due to us finishing the final features near the end of the sprint, leaving us with a small time frame to complete the development of our remaining E2E tests.
+
+## Sprint 6 Retrospective
+Full team retrospective discussion available [here](https://github.com/benjaminsunliu/ConUMap/discussions/208)
+
+### Keep doing
+- Fast and efficient PR reviews
+- Strong and consistent team communication
+- Working in parallel on tasks
+- High sprint velocity and productivity
+- Early handling of blocking/important tasks
+- Clear task distribution (when done well)
+- Quick responsiveness during collaboration
+
+### Start doing
+- Involve everyone in sprint planning
+- Assign tasks based on individual strengths and expertise
+- Break down large tasks (5+ points) into smaller ones
+- Add tags/labels to tasks for clarity and ownership
+- Establish a shared schedule/timeline for deliverables
+- Improve communication visibility (avoid lost messages)
+- Plan sprints more realistically (not overload them)
+
+### Stop doing
+- Leaving too many tasks for the last sprints
+- Overloading sprints with unrealistic workloads
+- Creating designs/mockups without clear validated logic
+- Inconsistent updates (e.g., Wiki, status channels)
+
+### Do more of
+- Early progress at the start of the sprint
+- Collaboration and quick feedback loops
+- Parallel development across team members
+- Clear communication of status and expectations
+- Maintaining strong momentum throughout the sprint
+- Reviewing and merging PRs quickly
+
+### Do less of
+- Delayed PR reviews
+- Poor or inconsistent documentation updates (Wiki)
+- Weak planning or last-minute task accumulation
+- Communication gaps due to notification overload
+- Context switching caused by unclear priorities
+- Spending time on work that may be scrapped later
+
+### Action Items
+- Include all team members in sprint planning sessions
+- Break large tasks into smaller, manageable units
+- Assign tasks aligned with team members’ strengths
+- Use tags/labels for better task categorization
+- Set realistic sprint goals and limit scope
+- Improve documentation update consistency
+- Maintain regular and visible communication updates

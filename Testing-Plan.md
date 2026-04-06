@@ -297,11 +297,13 @@ https://github.com/user-attachments/assets/4f9b950e-c26f-4cbf-bfa5-36c1184c2980
 
 [AT4.02.01](https://github.com/benjaminsunliu/ConUMap/issues/145)
 
-
-
 https://github.com/user-attachments/assets/5ca70def-5333-4a2f-b1c5-80641c4d46fb
 
+## US4.03 : Show directions for students with disabilities
 
+[AT4.03.01](https://github.com/benjaminsunliu/ConUMap/issues/148)
+
+https://github.com/user-attachments/assets/b0feb0bf-4206-4ec6-89a7-c3f333fe0f97
 
 ## US4.05 : Be able to show directions between rooms in different floors
 

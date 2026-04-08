@@ -226,8 +226,8 @@
     </tr>
     <tr>
       <td>Replace Loop with Pipeline</td>
-      <td>Instead of manually indexing the results to build the final object, this was replaced with a functional transformation.</td>
-      <td><a href="The manual indexing of results to build the final object was replaced with a functional transformation.">Change</a> (Lines 447-449).  in <code>directions.ts</code></td>
+      <td>Instead of manually indexing the results (i.e walking = results[0], transit = results[1], etc..) to build the final object, this was replaced with a functional transformation.</td>
+      <td><a href="https://github.com/benjaminsunliu/ConUMap/pull/139/changes#diff-e7b161ea7e27ad89691b7add8686d83a5d9006d6cc3231ca2550aff9ef50a0fbR447-R449">Change</a> (Lines 447-449). in <code>directions.ts</code></td>
     </tr>
     <tr>
       <td>Extract Class</td>
